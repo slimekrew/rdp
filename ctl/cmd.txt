@@ -1,24 +1,19 @@
-# id: probe-1797081813
+# id: probe-1797081897
 $ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
-$hosts = @(
- 'https://apkcombo.app/',
- 'https://apkcombo.com/',
- 'https://apkpure.net/',
- 'https://m.apkpure.com/',
- 'https://apk.support/',
- 'https://apkmonk.com/',
- 'https://apkfab.com/',
- 'https://androidapksfree.com/',
- 'https://apkmody.io/',
- 'https://www.apkmirror.com/',
- 'https://apksos.com/',
- 'https://apkgk.com/',
- 'https://apkdl.in/',
- 'https://apk.tw/',
- 'https://apkdone.com/',
- 'https://apk4free.net/'
+$pages = @(
+ 'https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/apk',
+ 'https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/xapk',
+ 'https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/'
 )
-foreach ($h in $hosts) {
-  $r = & curl.exe -sL -o NUL -A $ua --max-time 25 -w '%{http_code}' $h 2>$null
-  Write-Output ($r + '  ' + $h)
+foreach ($p in $pages) {
+  try {
+    $r = Invoke-WebRequest -Uri $p -UserAgent $ua -TimeoutSec 40 -UseBasicParsing
+    Write-Output ('---- ' + $p + '  len=' + $r.Content.Length)
+    $m = [regex]::Matches($r.Content, 'https://[a-z0-9.-]*apkcombo[^"''\s<>]*') | ForEach-Object { $_.Value } | Select-Object -Unique
+    foreach ($x in ($m | Select-Object -First 12)) { Write-Output ('  ' + $x) }
+    $v = [regex]::Matches($r.Content, '"[^"]*version[^"]*"\s*:\s*"[^"]*"') | Select-Object -First 5
+    foreach ($x in $v) { Write-Output ('  v: ' + $x.Value) }
+  } catch {
+    Write-Output ('---- ' + $p + '  ERR ' + $_.Exception.Message)
+  }
 }
