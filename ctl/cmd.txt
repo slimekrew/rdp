@@ -1,15 +1,16 @@
-# id: probe-1797081239
+# id: probe-1797081537
 $ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
 $tests = @(
   'https://d.apkpure.com/b/XAPK/com.mobile.legends?version=latest',
   'https://d.apkpure.com/b/APK/com.mobile.legends?version=latest',
   'https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/xapk',
-  'https://apkpure.com/mobile-legends-bang-bang/com.mobile.legends'
+  'https://apkpure.com/mobile-legends-bang-bang/com.mobile.legends',
+  'https://apkmirror.com/apk/moonton/mobile-legends-bang-bang/'
 )
-foreach ($u in $tests) {
-  $code = & curl.exe -sL -o NUL -w '%{http_code} %{size_download}' -A $ua -e 'https://apkpure.com/' --max-time 40 "$u" 2>$null
-  Write-Output ("curl  {0}  {1}" -f $code, $u)
-}
-# does the box still have a usable rustdesk id?
-Write-Output ("rustdesk id: " + ((& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null | Select-Object -First 1)))
-Write-Output ("litterbox reachable: " + (& curl.exe -s -o NUL -w '%{http_code}' --max-time 20 https://litterbox.catbox.moe/))
+foreach ($u in $tests) {{
+  $r = & curl.exe -sL -o NUL -w '%{{http_code}} %{{size_download}}' -A $ua -e 'https://apkpure.com/' --max-time 45 $u 2>$null
+  Write-Output ($r + '  ' + $u)
+}}
+Write-Output ('rustdesk-id: ' + ((& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null | Select-Object -First 1)))
+Write-Output ('litterbox: ' + (& curl.exe -s -o NUL -w '%{{http_code}}' --max-time 20 'https://litterbox.catbox.moe/'))
+Write-Output ('free-space-GB: ' + [math]::Round((Get-PSDrive C).Free/1GB,1))
