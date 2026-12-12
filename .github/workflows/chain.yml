@@ -1,0 +1,40 @@
+name: rdp chain
+
+# Hosted runners cap a job at 6h. This rotates one box into the next.
+# The RustDesk ID is pinned (224594103), so the number never changes -
+# only the box behind it. Cancel-then-dispatch keeps two boxes from
+# fighting over the same ID on the relay.
+
+on:
+  schedule:
+    - cron: "15 */5 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: rdp-chain
+  cancel-in-progress: false
+
+jobs:
+  chain:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rotate the runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="https://api.github.com/repos/${{ github.repository }}"
+
+          for id in $(gh api "$api/actions/workflows/main.yml/runs?status=in_progress" --jq '.workflow_runs[].id'); do
+            gh api -X POST "$api/actions/runs/$id/cancel" >/dev/null || true
+            echo "cancelled $id"
+          done
+
+          sleep 30
+
+          gh api -X POST "$api/actions/workflows/main.yml/dispatches" -f ref=main
+          echo "dispatched successor"
