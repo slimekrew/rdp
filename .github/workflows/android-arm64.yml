@@ -32,13 +32,30 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $sdk = 'C:\android'
           New-Item -ItemType Directory -Force -Path $sdk | Out-Null
-          Invoke-WebRequest -Uri 'https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip' -OutFile "$env:TEMP\clt.zip"
-          Expand-Archive "$env:TEMP\clt.zip" -DestinationPath "$env:TEMP\clt" -Force
+          Write-Host 'download...'
+          # curl is far faster than Invoke-WebRequest on a 150 MB zip
+          & curl.exe -sL --max-time 300 -o "$env:TEMP\clt.zip" 'https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip'
+          Write-Host "zip: $((Get-Item "$env:TEMP\clt.zip").Length) bytes"
+          Write-Host 'extract...'
+          # Expand-Archive stalls for minutes on this tree; the .NET call does not
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          [IO.Compression.ZipFile]::ExtractToDirectory("$env:TEMP\clt.zip", "$env:TEMP\clt")
+          Write-Host 'layout...'
           New-Item -ItemType Directory -Force -Path "$sdk\cmdline-tools" | Out-Null
+          if (Test-Path "$sdk\cmdline-tools\latest") { Remove-Item "$sdk\cmdline-tools\latest" -Recurse -Force }
           Move-Item "$env:TEMP\clt\cmdline-tools" "$sdk\cmdline-tools\latest" -Force
-          $sdkm = (Get-ChildItem "$sdk\cmdline-tools\latest" -Recurse -Filter sdkmanager.bat | Select-Object -First 1).FullName
-          if (-not $sdkm) { throw 'sdkmanager.bat missing after unpack' }
+          $sdkm = "$sdk\cmdline-tools\latest\bin\sdkmanager.bat"
+          if (-not (Test-Path $sdkm)) { throw 'sdkmanager.bat missing after unpack' }
           Write-Host "sdkmanager: $sdkm"
+          # cmdline-tools 12 wants java 11+; the runner carries several JDKs
+          $jdk17 = Get-ChildItem 'C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk' -Directory -ErrorAction SilentlyContinue |
+                     Where-Object { $_.Name -like '17*' -or $_.Name -like '21*' } | Sort-Object Name -Descending | Select-Object -First 1
+          if ($jdk17) {
+            $env:JAVA_HOME = $jdk17.FullName
+            $env:PATH = "$($jdk17.FullName)\bin;$env:PATH"
+            Write-Host "java: $($jdk17.Name)"
+          }
+          Add-Content $env:GITHUB_ENV "JAVA_HOME=$env:JAVA_HOME" -Encoding ascii
           Add-Content $env:GITHUB_ENV "ANDROID_SDK_ROOT=$sdk" -Encoding ascii
           Add-Content $env:GITHUB_ENV "ANDROID_HOME=$sdk" -Encoding ascii
           Add-Content $env:GITHUB_ENV "SDKMANAGER=$sdkm" -Encoding ascii
