@@ -14,25 +14,47 @@ jobs:
           $p = "$env:TEMP\rustdesk.msi"
           Invoke-WebRequest -Uri $rdUrl -OutFile $p
           Start-Process msiexec.exe -ArgumentList "/i", "`"$p`"", "/quiet", "/norestart" -Wait
-          Start-Sleep -Seconds 20
-          Write-Host "service: $((Get-Service RustDesk -ErrorAction SilentlyContinue).Status)"
-          Write-Host "get-id: $((& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null))"
+          Start-Sleep -Seconds 25
+          Write-Host "=== service ==="
+          Get-CimInstance Win32_Service -Filter "Name='RustDesk'" |
+            ForEach-Object { Write-Host "StartName=$($_.StartName) State=$($_.State) Path=$($_.PathName)" }
+          Write-Host "=== procs ==="
+          Get-CimInstance Win32_Process -Filter "Name='rustdesk.exe'" |
+            ForEach-Object { Write-Host "pid=$($_.ProcessId) session=$($_.SessionId) owner=$($_.GetOwner().User) cmd=$($_.CommandLine)" }
+          Write-Host "=== get-id ==="
+          Write-Host "raw: [$((& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null))]"
 
-      - name: Dump config locations
+      - name: Locate service config
         shell: powershell
         run: |
-          $roots = @(
-            "C:\Windows\ServiceProfiles",
-            "C:\Windows\System32\config\systemprofile",
-            $env:APPDATA,
-            $env:LOCALAPPDATA
-          )
-          foreach ($r in $roots) {
-            if (-not (Test-Path $r)) { continue }
-            Get-ChildItem -Path $r -Recurse -Filter *.toml -ErrorAction SilentlyContinue |
-              Where-Object { $_.FullName -like "*RustDesk*" } |
-              ForEach-Object {
-                Write-Host "=== FILE: $($_.FullName) ==="
-                Get-Content $_.FullName -ErrorAction SilentlyContinue | ForEach-Object { Write-Host "    $_" }
-              }
+          $hits = Get-ChildItem -Path "C:\ProgramData","C:\Windows\ServiceProfiles","C:\Windows\System32\config","C:\Users\runneradmin" -Recurse -Filter "RustDesk.toml" -ErrorAction SilentlyContinue
+          foreach ($f in $hits) {
+            Write-Host "=== FOUND: $($f.FullName) ==="
+            Get-Content $f.FullName | ForEach-Object { Write-Host "   $_" }
           }
+
+      - name: Try enc_id variants
+        shell: powershell
+        run: |
+          $targets = @(
+            "C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config",
+            "C:\Users\runneradmin\AppData\Roaming\RustDesk\config"
+          )
+          $b64 = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("224594103"))
+          Write-Host "b64 = $b64"
+          foreach ($d in $targets) {
+            if (-not (Test-Path $d)) { continue }
+            $f = Join-Path $d "RustDesk.toml"
+            if (-not (Test-Path $f)) { continue }
+            $lines = Get-Content $f
+            if ($lines -match "^enc_id") {
+              $lines = $lines -replace "^enc_id.*", "enc_id = '$b64'"
+            } else {
+              $lines = @("enc_id = '$b64'") + $lines
+            }
+            Set-Content -Path $f -Value $lines -Encoding ascii
+            Write-Host "wrote $f"
+          }
+          Get-Service RustDesk | Restart-Service -Force
+          Start-Sleep -Seconds 20
+          Write-Host "get-id after enc_id b64: [$((& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null))]"
