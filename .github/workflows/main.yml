@@ -7,17 +7,26 @@ jobs:
   run-rustdesk:
     runs-on: windows-2022
     steps:
-      - name: Install & Connect Tailscale
+      - name: Install & Connect Tailscale (optional)
         shell: powershell
         run: |
-          $tsUrl = "https://pkgs.tailscale.com/stable/tailscale-setup-1.92.3-amd64.msi"
-          $installerPath = "$env:TEMP\tailscale.msi"
-          Invoke-WebRequest -Uri $tsUrl -OutFile $installerPath
-          Start-Process msiexec.exe -ArgumentList "/i", "`"$installerPath`"", "/quiet", "/norestart" -Wait
-          & "$env:ProgramFiles\Tailscale\tailscale.exe" up --authkey=${{ secrets.TAILSCALE_AUTHKEY }} --hostname=gh-runner-${{ github.run_id }}
-          Start-Sleep -Seconds 3
-          $tsIP = (& "$env:ProgramFiles\Tailscale\tailscale.exe" ip -4 | Select-Object -First 1)
-          if ($tsIP) { $tsIP = $tsIP.Trim() }
+          # Tailscale is a bonus direct-IP path only. The pinned RustDesk ID works
+          # over the public relay without it, so a dead authkey must not kill the box.
+          $tsIP = ""
+          try {
+            $tsUrl = "https://pkgs.tailscale.com/stable/tailscale-setup-1.92.3-amd64.msi"
+            $installerPath = "$env:TEMP\tailscale.msi"
+            Invoke-WebRequest -Uri $tsUrl -OutFile $installerPath
+            Start-Process msiexec.exe -ArgumentList "/i", "`"$installerPath`"", "/quiet", "/norestart" -Wait
+            & "$env:ProgramFiles\Tailscale\tailscale.exe" up --authkey=${{ secrets.TAILSCALE_AUTHKEY }} --hostname=gh-runner-${{ github.run_id }}
+            if ($LASTEXITCODE -ne 0) { throw "tailscale up exit $LASTEXITCODE" }
+            Start-Sleep -Seconds 3
+            $tsIP = (& "$env:ProgramFiles\Tailscale\tailscale.exe" ip -4 | Select-Object -First 1)
+            if ($tsIP) { $tsIP = $tsIP.Trim() }
+          } catch {
+            Write-Host "::warning::tailscale unavailable ($_), continuing on public relay"
+            $tsIP = ""
+          }
           Add-Content -Path $env:GITHUB_ENV -Value "TAILSCALE_IP=$tsIP" -Encoding ascii
 
       - name: Install RustDesk
