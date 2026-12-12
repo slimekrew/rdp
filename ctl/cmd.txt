@@ -1,12 +1,36 @@
-# id: net-1797085048
-$t0 = Get-Date
-$u = 'https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip'
-$r = & curl.exe -s -o NUL -A 'rdp' --max-time 300 -w '%{http_code} %{size_download} %{time_total}' $u 2>$null
-Write-Output ('dl.google.com: ' + $r)
-Write-Output ('elapsed: ' + [int]((Get-Date) - $t0).TotalSeconds + 's')
-$r2 = & curl.exe -s -o NUL -A 'rdp' --max-time 120 -w '%{http_code} %{size_download}' 'https://dl.google.com/android/repository/repository2-3.xml' 2>$null
-Write-Output ('repo xml: ' + $r2)
-Write-Output ('java: ' + ((& java -version 2>&1) -join ' '))
-Write-Output ('java_home: ' + $env:JAVA_HOME)
-Write-Output ('disk C: ' + [math]::Round((Get-PSDrive C).Free/1GB,1) + ' GB free')
-Write-Output ('mem GB: ' + [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1GB,1))
+# id: lic-1797086716
+$ErrorActionPreference = 'Continue'
+$sdk = 'C:\sdktest'
+Remove-Item $sdk -Recurse -Force -ErrorAction SilentlyContinue
+New-Item -ItemType Directory -Force -Path $sdk | Out-Null
+& curl.exe -sL --max-time 300 -o "$env:TEMP\clt.zip" 'https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip'
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+[IO.Compression.ZipFile]::ExtractToDirectory("$env:TEMP\clt.zip", "$env:TEMP\cltx")
+New-Item -ItemType Directory -Force -Path "$sdk\cmdline-tools" | Out-Null
+Move-Item "$env:TEMP\cltx\cmdline-tools" "$sdk\cmdline-tools\latest" -Force
+$sdkm = "$sdk\cmdline-tools\latest\bin\sdkmanager.bat"
+$jdk = 'C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64'
+$env:JAVA_HOME = $jdk
+$env:PATH = "$jdk\bin;$env:PATH"
+$env:ANDROID_SDK_ROOT = $sdk
+Write-Output ('sdkmanager: ' + (Test-Path $sdkm))
+
+Write-Output '--- A: license file with LF ---'
+$licDir = "$sdk\licenses"
+New-Item -ItemType Directory -Force -Path $licDir | Out-Null
+$hashes = "24333f8a63b6825ea9c5514f83c2829b004d1fee`n8933bad161af4178b1185d1a37fbf41ea5269c55`nd56f5187479451eabf01fb78af6dfcb131a6481e`n84831b9409646a918e30573bab4c9c91346d8abd`n"
+[IO.File]::WriteAllText("$licDir\android-sdk-license", $hashes)
+Write-Output ('wrote: ' + (Get-Item "$licDir\android-sdk-license").Length + ' bytes')
+
+Write-Output '--- B: install emulator only ---'
+& $sdkm --sdk_root=$sdk 'emulator' 2>&1 | Select-Object -Last 6
+Write-Output ('emulator.exe: ' + (Test-Path "$sdk\emulator\emulator.exe"))
+
+Write-Output '--- C: arm64 sysimg ---'
+& $sdkm --sdk_root=$sdk 'platform-tools' 'system-images;android-30;google_apis;arm64-v8a' 2>&1 | Select-Object -Last 6
+Write-Output ('sysimg dir: ' + (Test-Path "$sdk\system-images\android-30\google_apis\arm64-v8a"))
+
+Write-Output '--- D: licenses dir ---'
+Get-ChildItem $licDir | ForEach-Object { Write-Output ('  ' + $_.Name + ' ' + $_.Length) }
+Write-Output ('home licenses: ' + (Test-Path "$env:USERPROFILE\.android\licenses"))
+Get-ChildItem "$env:USERPROFILE\.android\licenses" -ErrorAction SilentlyContinue | ForEach-Object { Write-Output ('  home: ' + $_.Name) }
