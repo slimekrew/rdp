@@ -160,7 +160,7 @@ jobs:
         shell: powershell
         run: |
           # accel off forces pure software emulation; there is no VT-x here.
-          $emu = "$env:ANDROID_SDK_ROOT\emulator\emulator.exe"
+          $emu = $env:EMULATOR
           $args = @(
             '-avd','mlbb','-no-window','-no-audio','-no-snapshot','-no-boot-anim',
             '-accel','off','-gpu','swiftshader_indirect','-memory','4096','-cores','4',
@@ -183,7 +183,7 @@ jobs:
       - name: Wait for boot
         shell: powershell
         run: |
-          $adb = "$env:ANDROID_SDK_ROOT\platform-tools\adb.exe"
+          $adb = $env:ADB
           & $adb start-server 2>&1 | Out-Null
           & $adb connect localhost:5554 2>&1 | Out-Null
           $booted = $false
@@ -207,7 +207,7 @@ jobs:
         if: always()
         shell: powershell
         run: |
-          $adb = "$env:ANDROID_SDK_ROOT\platform-tools\adb.exe"
+          $adb = $env:ADB
           New-Item -ItemType Directory -Force -Path "$env:TEMP\out" | Out-Null
           & $adb -s emulator-5554 exec-out screencap -p > "$env:TEMP\out\boot.png" 2>$null
           if ((Get-Item "$env:TEMP\out\boot.png" -ErrorAction SilentlyContinue).Length -gt 1000) { Write-Host 'got a screenshot' }
