@@ -70,7 +70,17 @@ jobs:
             } catch { Write-Host "scrape failed: $($_.Exception.Message)" }
           }
 
-          if (-not $got) { throw 'could not download MLBB - pass apk_url explicitly' }
+          if (-not $got) {
+            # GitHub runner IPs are Cloudflare-blocked on most apk mirrors, so the
+            # auto-resolve above is expected to fail there. Feed it a URL the runner
+            # can reach (litterbox, an S3 bucket, your own host) via the apk_url input.
+            $probe = @('https://d.apkpure.com','https://apkpure.com','https://www.apkmirror.com','https://apkcombo.com','https://litterbox.catbox.moe')
+            foreach ($h in $probe) {
+              $c = & curl.exe -s -o NUL -A $ua --max-time 15 -w '%{http_code}' $h 2>$null
+              Write-Host "reach $h -> $c"
+            }
+            throw 'could not download MLBB - pass apk_url explicitly (runner IPs are blocked on apk mirrors)'
+          }
 
           $len = (Get-Item $out).Length
           Write-Host "package: $len bytes"
