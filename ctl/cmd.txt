@@ -1,20 +1,6 @@
-# id: shot-1797083622
-Add-Type -AssemblyName System.Windows.Forms, System.Drawing
-$vs = [System.Windows.Forms.SystemInformation]::VirtualScreen
-Write-Output ('screen: ' + $vs.Width + 'x' + $vs.Height)
-Write-Output ('session: ' + (Get-Process -Id $PID).SessionId)
-$b = New-Object System.Drawing.Bitmap $vs.Width, $vs.Height
-$g = [System.Drawing.Graphics]::FromImage($b)
-$g.CopyFromScreen($vs.X, $vs.Y, 0, 0, $b.Size)
-$p = Join-Path $env:RUNNER_TEMP 'shot.png'
-$b.Save($p, [System.Drawing.Imaging.ImageFormat]::Png)
-$g.Dispose(); $b.Dispose()
-Write-Output ('png: ' + (Get-Item $p).Length + ' bytes')
-$h = @{ Authorization = "Bearer $env:GH_TOKEN"; 'User-Agent' = 'rdp-agent' }
-$meta = @{ message = 'agent: screenshot'; branch = 'main'; content = [Convert]::ToBase64String([IO.File]::ReadAllBytes($p)) }
-try {
-  $cur = Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/shots/shot.png" -Headers $h -ErrorAction SilentlyContinue
-  if ($cur.sha) { $meta.sha = $cur.sha }
-} catch {}
-Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/shots/shot.png" -Method Put -Headers $h -Body ($meta | ConvertTo-Json) -ContentType 'application/json' | Out-Null
-Write-Output 'shot pushed'
+# id: id-1797083957
+$id = (& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null | Select-Object -First 1)
+Write-Output ('rustdesk-id: ' + $id)
+Write-Output ('service: ' + (Get-Service RustDesk).Status)
+Write-Output ('whoami: ' + (whoami))
+Write-Output ('java: ' + ((& java -version 2>&1) -join ' '))
