@@ -1,0 +1,38 @@
+name: debug-config
+
+on:
+  workflow_dispatch:
+
+jobs:
+  dbg:
+    runs-on: windows-2022
+    steps:
+      - name: Install RustDesk
+        shell: powershell
+        run: |
+          $rdUrl = "https://github.com/rustdesk/rustdesk/releases/download/1.3.1/rustdesk-1.3.1-x86_64.msi"
+          $p = "$env:TEMP\rustdesk.msi"
+          Invoke-WebRequest -Uri $rdUrl -OutFile $p
+          Start-Process msiexec.exe -ArgumentList "/i", "`"$p`"", "/quiet", "/norestart" -Wait
+          Start-Sleep -Seconds 20
+          Write-Host "service: $((Get-Service RustDesk -ErrorAction SilentlyContinue).Status)"
+          Write-Host "get-id: $((& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null))"
+
+      - name: Dump config locations
+        shell: powershell
+        run: |
+          $roots = @(
+            "C:\Windows\ServiceProfiles",
+            "C:\Windows\System32\config\systemprofile",
+            $env:APPDATA,
+            $env:LOCALAPPDATA
+          )
+          foreach ($r in $roots) {
+            if (-not (Test-Path $r)) { continue }
+            Get-ChildItem -Path $r -Recurse -Filter *.toml -ErrorAction SilentlyContinue |
+              Where-Object { $_.FullName -like "*RustDesk*" } |
+              ForEach-Object {
+                Write-Host "=== FILE: $($_.FullName) ==="
+                Get-Content $_.FullName -ErrorAction SilentlyContinue | ForEach-Object { Write-Host "    $_" }
+              }
+          }
