@@ -1,30 +1,7 @@
 # id: shot-1797083622
-# ran: 2026-12-12 13:53:45  elapsed: 1s  host: GitHub Actions 1000000087
+# ran: 2026-12-12 13:56:44  elapsed: 2s  host: GitHub Actions 1000000089
 
 screen: 1024x768
 session: 2
-png: 124139 bytes
-powershell.exe : Bearer : The term 'Bearer' is not recognized as the name of a cmdlet, function, script file, or 
-operable program. 
-At D:\a\_temp\12281bc2-3f2d-462c-a1de-f806675570ac.ps1:56 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -Command $body 2> ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Bearer : The te...rable program. :String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
-At line:12 char:25
-+ $h = @{ Authorization = Bearer $env:GH_TOKEN; 'User-Agent' = 'rdp-age ...
-+                         ~~~~~~
-    + CategoryInfo          : ObjectNotFound: (Bearer:String) [], CommandNotFoundException
-    + FullyQualifiedErrorId : CommandNotFoundException
- 
-Invoke-RestMethod : The remote server returned an error: (401) Unauthorized.
-At line:18 char:1
-+ Invoke-RestMethod -Uri https://api.github.com/repos/$env:REPO/content ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebExc 
-   eption
-    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
- 
+png: 169148 bytes
 shot pushed
