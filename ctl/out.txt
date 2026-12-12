@@ -1,13 +1,57 @@
-# id: bootstrap
-# ran: 2026-12-12 13:13:18  elapsed: 3s  host: GitHub Actions 1000000086
+# id: probe-1797081239
+# ran: 2026-12-12 13:17:49  elapsed: 4s  host: GitHub Actions 1000000087
 
-agent
-online
-
-
-OsName       : Microsoft Windows Server 2022 Datacenter
-OsVersion    : 10.0.20348
-CsProcessors : {AMD EPYC 9V74 80-Core Processor                }
-
-
-
+powershell.exe : Invoke-WebRequest : Cannot bind parameter 'Uri'. Cannot convert the "0" value of type 
+At D:\a\_temp\12281bc2-3f2d-462c-a1de-f806675570ac.ps1:56 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -Command $body 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Invoke-WebReque... value of type :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+"System.Management.Automation.ScriptBlock" to type "System.Uri".
+At line:10 char:22
++   Write-Output (curl {0} {1} -f $code, $u)
++                      ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Invoke-WebRequest], ParameterBindingException
+    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+Invoke-WebRequest : Cannot bind parameter 'Uri'. Cannot convert the "0" value of type 
+"System.Management.Automation.ScriptBlock" to type "System.Uri".
+At line:10 char:22
++   Write-Output (curl {0} {1} -f $code, $u)
++                      ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Invoke-WebRequest], ParameterBindingException
+    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+Invoke-WebRequest : Cannot bind parameter 'Uri'. Cannot convert the "0" value of type 
+"System.Management.Automation.ScriptBlock" to type "System.Uri".
+At line:10 char:22
++   Write-Output (curl {0} {1} -f $code, $u)
++                      ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Invoke-WebRequest], ParameterBindingException
+    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+Invoke-WebRequest : Cannot bind parameter 'Uri'. Cannot convert the "0" value of type 
+"System.Management.Automation.ScriptBlock" to type "System.Uri".
+At line:10 char:22
++   Write-Output (curl {0} {1} -f $code, $u)
++                      ~~~
+    + CategoryInfo          : InvalidArgument: (:) [Invoke-WebRequest], ParameterBindingException
+    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
+rustdesk : The term 'rustdesk' is not recognized as the name of a cmdlet, function, script file, or operable program. 
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:13 char:15
++ Write-Output (rustdesk id:  + ((& 'C:\Program Files\RustDesk\rustdesk ...
++               ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (rustdesk:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+litterbox : The term 'litterbox' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:14 char:15
++ Write-Output (litterbox reachable:  + (& curl.exe -s -o NUL -w '%{htt ...
++               ~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (litterbox:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
