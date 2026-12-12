@@ -1,11 +1,20 @@
-# id: probe-1797081986
-$ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
-$p = 'https://apkcombo.com/mobile-legends/com.mobile.legends/download/apk'
-$r = Invoke-WebRequest -Uri $p -UserAgent $ua -TimeoutSec 60 -UseBasicParsing
-Write-Output ('len=' + $r.Content.Length)
-Write-Output ('links=' + $r.Links.Count)
-foreach ($l in $r.Links) {
-  if ($l.href -match 'apk|xapk|download|ecp|zip') { Write-Output ('H ' + $l.href) }
-}
-$m = [regex]::Matches($r.Content, 'data-[a-z-]*=..[^\"..]{6,200}')
-foreach ($x in ($m | Select-Object -First 20)) { Write-Output ('A ' + $x.Value) }
+# id: shot-1797083560
+Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+$vs = [System.Windows.Forms.SystemInformation]::VirtualScreen
+Write-Output ('screen: ' + $vs.Width + 'x' + $vs.Height)
+Write-Output ('session: ' + (Get-Process -Id $PID).SessionId)
+$b = New-Object System.Drawing.Bitmap $vs.Width, $vs.Height
+$g = [System.Drawing.Graphics]::FromImage($b)
+$g.CopyFromScreen($vs.X, $vs.Y, 0, 0, $b.Size)
+$p = "$env:RUNNER_TEMP\shot.png"
+$b.Save($p, [System.Drawing.Imaging.ImageFormat]::Png)
+$g.Dispose(); $b.Dispose()
+Write-Output ('png: ' + (Get-Item $p).Length + ' bytes')
+$h = @{ Authorization = "Bearer $env:GH_TOKEN"; 'User-Agent' = 'rdp-agent' }
+$body = @{ message = 'agent: screenshot'; content = [Convert]::ToBase64String([IO.File]::ReadAllBytes($p)); branch = 'main' } | ConvertTo-Json
+try {
+  $cur = Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/shots/shot.png" -Headers $h -ErrorAction SilentlyContinue
+  if ($cur) { $body = @{ message = 'agent: screenshot'; content = [Convert]::ToBase64String([IO.File]::ReadAllBytes($p)); branch = 'main'; sha = $cur.sha } | ConvertTo-Json }
+} catch {}
+Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/shots/shot.png" -Method Put -Headers $h -Body $body -ContentType 'application/json' | Out-Null
+Write-Output 'shot pushed to shots/shot.png'
