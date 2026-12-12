@@ -1,4 +1,4 @@
-# id: shot-1797083560
+# id: shot-1797083622
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 $vs = [System.Windows.Forms.SystemInformation]::VirtualScreen
 Write-Output ('screen: ' + $vs.Width + 'x' + $vs.Height)
@@ -6,15 +6,15 @@ Write-Output ('session: ' + (Get-Process -Id $PID).SessionId)
 $b = New-Object System.Drawing.Bitmap $vs.Width, $vs.Height
 $g = [System.Drawing.Graphics]::FromImage($b)
 $g.CopyFromScreen($vs.X, $vs.Y, 0, 0, $b.Size)
-$p = "$env:RUNNER_TEMP\shot.png"
+$p = Join-Path $env:RUNNER_TEMP 'shot.png'
 $b.Save($p, [System.Drawing.Imaging.ImageFormat]::Png)
 $g.Dispose(); $b.Dispose()
 Write-Output ('png: ' + (Get-Item $p).Length + ' bytes')
 $h = @{ Authorization = "Bearer $env:GH_TOKEN"; 'User-Agent' = 'rdp-agent' }
-$body = @{ message = 'agent: screenshot'; content = [Convert]::ToBase64String([IO.File]::ReadAllBytes($p)); branch = 'main' } | ConvertTo-Json
+$meta = @{ message = 'agent: screenshot'; branch = 'main'; content = [Convert]::ToBase64String([IO.File]::ReadAllBytes($p)) }
 try {
   $cur = Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/shots/shot.png" -Headers $h -ErrorAction SilentlyContinue
-  if ($cur) { $body = @{ message = 'agent: screenshot'; content = [Convert]::ToBase64String([IO.File]::ReadAllBytes($p)); branch = 'main'; sha = $cur.sha } | ConvertTo-Json }
+  if ($cur.sha) { $meta.sha = $cur.sha }
 } catch {}
-Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/shots/shot.png" -Method Put -Headers $h -Body $body -ContentType 'application/json' | Out-Null
-Write-Output 'shot pushed to shots/shot.png'
+Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/shots/shot.png" -Method Put -Headers $h -Body ($meta | ConvertTo-Json) -ContentType 'application/json' | Out-Null
+Write-Output 'shot pushed'
