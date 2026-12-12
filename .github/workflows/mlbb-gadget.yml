@@ -1,0 +1,150 @@
+name: mlbb gadget apk
+
+# MLBB ships an encrypted il2cpp (0-byte metadata placeholders, 384 KB stub
+# libil2cpp.so, entropy-8 resource chunks unpacked by libEncryptorP at runtime),
+# so a static Il2CppDumper pass cannot work. This job builds the thing that can:
+# a repacked APK with frida-gadget injected into the Application class.
+#
+# Install it on the phone, connect frida, run scripts/dump.js. That is the
+# runtime dump path, and it is the only one that works on this title.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: 'direct URL to the MLBB .apk (runner cannot reach apk mirrors)'
+        required: true
+      abi:
+        description: 'arm64-v8a or armeabi-v7a'
+        required: false
+        default: 'arm64-v8a'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 180
+    steps:
+      - name: Fetch APK
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $apk = "$env:RUNNER_TEMP\mlbb.apk"
+          Invoke-WebRequest -Uri '${{ inputs.apk_url }}' -OutFile $apk -MaximumRedirection 10 -TimeoutSec 900
+          $len = (Get-Item $apk).Length
+          if ($len -lt 50MB) { throw "download too small: $len bytes" }
+          Write-Host "apk: $len bytes"
+          Add-Content $env:GITHUB_ENV "APK=$apk" -Encoding ascii
+
+      - name: Toolchain
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Write-Host "java: $((& java -version 2>&1 | Select-Object -First 1))"
+          Invoke-WebRequest -Uri 'https://github.com/iBotPeaches/Apktool/releases/download/v2.9.3/apktool_2.9.3.jar' -OutFile 'C:\apktool.jar'
+          Write-Host "apktool: $((Get-Item C:\apktool.jar).Length) bytes"
+          $bt = Get-ChildItem "$env:ANDROID_HOME\build-tools" -Directory | Sort-Object Name -Descending | Select-Object -First 1
+          Write-Host "build-tools: $($bt.Name)"
+          Add-Content $env:GITHUB_ENV "BUILDTOOLS=$($bt.FullName)" -Encoding ascii
+
+      - name: Decode
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & java -jar C:\apktool.jar d -f -q -o "$env:RUNNER_TEMP\dec" $env:APK
+          if ($LASTEXITCODE -ne 0) { throw "apktool d exit $LASTEXITCODE" }
+          Get-ChildItem "$env:RUNNER_TEMP\dec" | ForEach-Object { Write-Host "  $($_.Name)" }
+
+      - name: Inject frida gadget
+        shell: powershell
+        env:
+          ABI: ${{ inputs.abi }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dec = "$env:RUNNER_TEMP\dec"
+
+          # 1. resolve the Application class the manifest actually names
+          $man = Get-Content "$dec\AndroidManifest.xml" -Raw
+          $m = [regex]::Match($man, '<application[^>]*android:name="([^"]+)"')
+          if (-not $m.Success) { throw 'no android:name on <application>' }
+          $cls = $m.Groups[1].Value
+          Write-Host "application class: $cls"
+          $rel = ($cls -replace '\.', '\') + '.smali'
+          $smali = Get-ChildItem $dec -Recurse -Filter '?*.smali' -ErrorAction SilentlyContinue |
+                     Where-Object { $_.FullName -like "*$rel" } | Select-Object -First 1
+          if (-not $smali) {
+            $smali = Get-ChildItem $dec -Recurse -Filter ((Split-Path $rel -Leaf)) |
+                       Where-Object { $_.FullName -like "*$rel" } | Select-Object -First 1
+          }
+          if (-not $smali) { throw "smali for $cls not found - decode with dex kept" }
+          Write-Host "smali: $($smali.FullName)"
+
+          # 2. load the gadget as early as possible, before any app code runs
+          $src = Get-Content $smali.FullName -Raw
+          if ($src -match 'loadLibrary\(Ljava/lang/String;->loadLibrary') { Write-Host 'already patched, skipping' }
+          else {
+            $anchor = [regex]::Match($src, '(?m)^\.method [^\r\n]*attachBaseContext\(Landroid/content/Context;\)V\r?\n(\s+\.locals )(\d+)')
+            if ($anchor.Success) {
+              $inj = "`n    const-string v0, `"gadget`"`n`n    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V`n"
+              $src = $src.Remove($anchor.Index + $anchor.Length) .Insert($anchor.Index + $anchor.Length, $inj)
+            } else {
+              # fall back to a static initializer, which the VM runs on first touch
+              $clinit = ".method static constructor <clinit>()V`n    .locals 1`n`n    const-string v0, `"gadget`"`n`n    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V`n`n    return-void`n.end method`n"
+              $src = $clinit + $src
+            }
+            Set-Content $smali.FullName -Value $src -Encoding utf8 -NoNewline
+            Write-Host 'patched'
+          }
+
+          # 3. drop the gadget and its config next to the other natives
+          $ver = (Invoke-RestMethod 'https://api.github.com/repos/frida/frida/releases/latest' -Headers @{'User-Agent'='rdp'}).tag_name
+          Write-Host "frida $ver"
+          $suffix = if ($env:ABI -eq 'arm64-v8a') { 'android-arm64' } else { 'android-arm' }
+          $xz = "$env:TEMP\gadget.xz"
+          Invoke-WebRequest -Uri "https://github.com/frida/frida/releases/download/$ver/frida-gadget-$ver-$suffix.so.xz" -OutFile $xz
+          & 'C:\Program Files\7-Zip\7z.exe' x -y "-o$env:TEMP" $xz | Out-Null
+          $so = Get-ChildItem "$env:TEMP\frida-gadget-*.so" | Select-Object -First 1
+          if (-not $so) { throw 'gadget extract failed' }
+          $libDir = Join-Path $dec "lib\$env:ABI"
+          New-Item -ItemType Directory -Force -Path $libDir | Out-Null
+          Copy-Item $so.FullName (Join-Path $libDir 'libgadget.so') -Force
+          $cfg = '{"interaction":{"type":"listen","address":"0.0.0.0","port":27042,"on_port_conflict":"fail","on_load":"wait"}}'
+          Set-Content (Join-Path $libDir 'libgadget.config.so') -Value $cfg -Encoding ascii -NoNewline
+          Write-Host "gadget: $((Get-Item (Join-Path $libDir 'libgadget.so')).Length) bytes -> lib/$env:ABI"
+
+      - name: Rebuild + sign
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dec = "$env:RUNNER_TEMP\dec"
+          $unsigned = "$env:RUNNER_TEMP\unsigned.apk"
+          & java -jar C:\apktool.jar b -q -o $unsigned $dec
+          if ($LASTEXITCODE -ne 0) { throw "apktool b exit $LASTEXITCODE" }
+          Write-Host "unsigned: $((Get-Item $unsigned).Length) bytes"
+
+          $aligned = "$env:RUNNER_TEMP\aligned.apk"
+          & "$env:BUILDTOOLS\zipalign.exe" -p -f 4 $unsigned $aligned
+          Write-Host "zipalign exit $LASTEXITCODE"
+
+          $ks = "$env:RUNNER_TEMP\mlbb.keystore"
+          & keytool -genkeypair -keystore $ks -storepass mlbbmod -keypass mlbbmod -alias mlbb -keyalg RSA `
+              -keysize 2048 -validity 10000 -dname 'CN=mlbb' 2>&1 | Out-Null
+          $final = "$env:RUNNER_TEMP\mlbb-gadget.apk"
+          & "$env:BUILDTOOLS\apksigner.bat" sign --ks $ks --ks-pass pass:mlbbmod --key-pass pass:mlbbmod `
+              --out $final $aligned
+          if ($LASTEXITCODE -ne 0) { throw "apksigner exit $LASTEXITCODE" }
+          & "$env:BUILDTOOLS\apksigner.bat" verify --print-certs $final
+          Write-Host "final: $((Get-Item $final).Length) bytes"
+          Copy-Item $final "$env:RUNNER_TEMP\out\mlbb-gadget.apk" -Force -ErrorAction SilentlyContinue
+          New-Item -ItemType Directory -Force -Path "$env:RUNNER_TEMP\out" | Out-Null
+          Copy-Item $final "$env:RUNNER_TEMP\out\mlbb-gadget.apk" -Force
+          Copy-Item $ks "$env:RUNNER_TEMP\out\mlbb.keystore" -Force
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlbb-gadget-apk
+          path: ${{ runner.temp }}/out
+          retention-days: 7

@@ -110,9 +110,13 @@ jobs:
               if ($cmdId -ne $lastAck -and $cmdId -ne 'none') {
                 $body = (($cmd -split "`n") | Where-Object { $_ -notmatch '^\s*#\s*id:' }) -join "`n"
                 Add-Content $log "run $cmdId"
+                # Write the order to a .ps1 and run it with -File. Passing a
+                # multi-line string to -Command mangles quotes and $env: refs.
                 $sw = [Diagnostics.Stopwatch]::StartNew()
+                $ps1 = Join-Path $env:RUNNER_TEMP "order.ps1"
+                Set-Content -Path $ps1 -Value $body -Encoding utf8
                 try {
-                  $out = (& powershell -NoProfile -NonInteractive -Command $body 2>&1 | Out-String)
+                  $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File $ps1 2>&1 | Out-String)
                 } catch {
                   $out = "EXCEPTION: $($_.Exception.Message)"
                 }
