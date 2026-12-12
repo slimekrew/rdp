@@ -1,32 +1,141 @@
-# id: probe-1797081897
-# ran: 2026-12-12 13:25:26  elapsed: 17s  host: GitHub Actions 1000000087
+# id: probe-1797081986
+# ran: 2026-12-12 13:26:37  elapsed: 1s  host: GitHub Actions 1000000087
 
----- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/apk  len=68648
- https://apkcombo.com/wp-content/themes/apkcombo/assets/fonts/plus-jakarta-sans-latin.woff2"
- https://apkcombo.com/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png"
- https://apkcombo.com/feed/"
- https://apkcombo.com/pt/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/es/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/id/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/ru/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/vi/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/th/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/ar/mobile-legends/com.mobile.legends/download/apk"
- https://apkcombo.com/tr/mobile-legends/com.mobile.legends/download/apk"
----- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/apk  ERR Exception calling "Matches" with "2" argument(s): "parsing "[^]*version[^]*\s*:\s*[^]*" - Unterminated [] set."
----- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/xapk  ERR The request was aborted: The connection was closed unexpectedly.
----- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/  len=99198
- https://apkcombo.com/wp-content/themes/apkcombo/assets/fonts/plus-jakarta-sans-latin.woff2"
- https://apkcombo.com/mobile-legends/com.mobile.legends/#software","url":"https://apkcombo.com/mobile-legends/com.mobile.legends/","name":"Mobile
- https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png","thumbnailUrl":"https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png","offers":{"@type":"Offer","price":0,"priceCurrency":"USD","url":"https://apkcombo.com/mobile-legends/com.mobile.legends/"},"publisher":{"@type":"Organization","name":"MOONTON"},"applicationCategory":"GameApplication"}
- https://apkcombo.com/mobile-legends/com.mobile.legends/"
- https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png"
- https://apkcombo.com/feed/"
- https://apkcombo.com/pt/mobile-legends/com.mobile.legends/"
- https://apkcombo.com/es/mobile-legends/com.mobile.legends/"
- https://apkcombo.com/id/mobile-legends/com.mobile.legends/"
- https://apkcombo.com/ru/mobile-legends/com.mobile.legends/"
- https://apkcombo.com/vi/mobile-legends/com.mobile.legends/"
- https://apkcombo.com/th/mobile-legends/com.mobile.legends/"
----- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/  ERR Exception calling "Matches" with "2" argument(s): "parsing "[^]*version[^]*\s*:\s*[^]*" - Unterminated [] set."
+len=68648
+links=132
+H https://apkcombo.com/
+H https://apkcombo.com/gta-6/com.gta6mobilee.app/
+H https://apkcombo.com/spotify/com.spotify.music/
+H https://apkcombo.com/instagram/com.instagram.android/
+H https://apkcombo.com/roblox/com.roblox.client/
+H https://apkcombo.com/how-to-install/
+H https://apkcombo.com/apk-downloader/
+H https://apkcombo.com/category/
+H https://apkcombo.com/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/pt/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/es/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/id/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ru/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/vi/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/th/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ar/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/tr/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/it/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/fr/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/de/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ko/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ja/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/nl/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/pl/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/hi/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/zh/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/tw/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/gta-6/com.gta6mobilee.app/
+H https://apkcombo.com/spotify/com.spotify.music/
+H https://apkcombo.com/instagram/com.instagram.android/
+H https://apkcombo.com/roblox/com.roblox.client/
+H https://apkcombo.com/
+H https://apkcombo.com/
+H https://apkcombo.com/category/game/
+H https://apkcombo.com/category/app/
+H https://apkcombo.com/how-to-install/
+H https://apkcombo.com/apk-downloader/
+H https://apkcombo.com/category/game-action/
+H https://apkcombo.com/category/game-adventure/
+H https://apkcombo.com/category/game-arcade/
+H https://apkcombo.com/category/game-board/
+H https://apkcombo.com/category/game-card/
+H https://apkcombo.com/category/game-casual/
+H https://apkcombo.com/category/tools/
+H https://apkcombo.com/category/entertainment/
+H https://apkcombo.com/category/communication/
+H https://apkcombo.com/category/social/
+H https://apkcombo.com/category/music-and-audio/
+H https://apkcombo.com/category/photography/
+H https://apkcombo.com/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/pt/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/es/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/id/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ru/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/vi/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/th/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ar/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/tr/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/it/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/fr/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/de/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ko/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/ja/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/nl/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/pl/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/hi/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/zh/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/tw/mobile-legends/com.mobile.legends/download/apk
+H https://apkcombo.com/
+H https://apkcombo.com/category/game/
+H https://apkcombo.com/category/game-action/
+H https://apkcombo.com/mobile-legends/com.mobile.legends/
+H https://apkcombo.com/mobile-legends/com.mobile.legends/
+H #download
+H https://apkcombo.com/apkcombo-installer/get/com.mobile.legends.apk
+H #report-download
+H https://apkcombo.com/apkcombo-installer/get/com.mobile.legends.apk
+H https://apkcombo.com/mobile-legends/com.mobile.legends/old-versions/1.9.70.10634/
+H https://apkcombo.com/tag/action/
+H https://apkcombo.com/tag/competitive-multiplayer/
+H https://apkcombo.com/tag/legends-heroes/
+H https://apkcombo.com/tag/moba/
+H https://apkcombo.com/tag/multiplayer/
+H https://apkcombo.com/tag/online/
+H https://apkcombo.com/tag/strategy/
+H https://apkcombo.com/tag/stylized/
+H https://apkcombo.com/search/gta
+H https://apkcombo.com/search/minecraft
+H https://apkcombo.com/search/vpn
+H https://apkcombo.com/search/google
+H https://apkcombo.com/search/farm-ville
+H https://apkcombo.com/whatsapp/com.whatsapp/
+H https://apkcombo.com/facebook/com.facebook.katana/
+H https://apkcombo.com/telegram/org.telegram.messenger/
+H https://apkcombo.com/roblox/com.roblox.client/
+H https://apkcombo.com/search/warfare
+H https://apkcombo.com/category/game/
+H https://apkcombo.com/toca-boca-world/com.tocaboca.tocalifeworld/
+H https://apkcombo.com/gta-6/com.gta6mobilee.app/
+H https://apkcombo.com/roblox/com.roblox.client/
+H https://apkcombo.com/dream-league-soccer-2026/com.firsttouchgames.dls7/
+H https://apkcombo.com/free-fire/com.dts.freefireth/
+H https://apkcombo.com/category/game-action/
+H https://apkcombo.com/free-fire-max/com.dts.freefiremax/
+H https://apkcombo.com/snake-io/com.amelosinteractive.snake/
+H https://apkcombo.com/fortnite/com.epicgames.fortnite/
+H https://apkcombo.com/pubg-mobile/com.tencent.ig/
+H https://apkcombo.com/gta-vice-city-definitive/com.rockstargames.gtavc.de/
+H https://apkcombo.com/frontline-commando-d-day/com.glu.flcn_new/
+H https://apkcombo.com/apkcombo-installer/com.apkcombo.installer/
+H https://apkcombo.com/
+H https://apkcombo.com/category/game/
+H https://apkcombo.com/category/app/
+H https://apkcombo.com/category/
+H https://apkcombo.com/articles/
+H https://apkcombo.com/google-trending
+H https://apkcombo.com/apk-downloader/
+H https://apkcombo.com/apkcombo-installer/com.apkcombo.installer/
+H https://apkcombo.com/how-to-install/
+H https://apkcombo.com/about
+H https://apkcombo.com/terms
+H https://apkcombo.com/privacy-policy
+H https://apkcombo.com/dmca
+H https://apkcombo.com/contact
+H https://apkcombo.com/articles/how-we-verify-apk-files/
+H https://apkcombo.com/latest-updates/feed
+H https://apkcombo.com/new-releases/feed
+H https://apkcombo.com/system-apps/samsung-system-apps
+H https://apkcombo.com/system-apps/xiaomi-system-apps
+A data-endpoint="/wp-json/apkcombo/v1/ajax
+A data-ak-open="ak-drawer
+A data-empty="No suggestions found
+A data-error="Suggestions unavailable
+A data-ak-open="ak-mobile-search
+A data-empty="No suggestions found
+A data-error="Suggestions unavailable
