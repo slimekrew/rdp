@@ -1,2 +1,13 @@
-# id: none
-# no output yet — the agent overwrites this file after each run.
+# id: bootstrap
+# ran: 2026-12-12 13:13:18  elapsed: 3s  host: GitHub Actions 1000000086
+
+agent
+online
+
+
+OsName       : Microsoft Windows Server 2022 Datacenter
+OsVersion    : 10.0.20348
+CsProcessors : {AMD EPYC 9V74 80-Core Processor                }
+
+
+
