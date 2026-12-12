@@ -75,14 +75,20 @@ jobs:
           $pkg = "system-images;android-$env:API;google_apis;arm64-v8a"
           Write-Host "package: $pkg"
           # each license prompt needs its own line of 'y'; piped one-per-line
-          # a batch wrapper only reads stdin per line when fed via cmd.exe;
-          # looping the whole prompt is the reliable way to clear every license
-          1..15 | ForEach-Object {
-            cmd /c "echo y| `"$env:SDKMANAGER`" --sdk_root=$env:ANDROID_SDK_ROOT --licenses" 2>&1 | Out-Null
+          # sdkmanager --licenses wants a TTY, so the interactive accept never
+          # lands in CI. Write the accepted-hash files it would have produced.
+          $licDir = "$env:ANDROID_SDK_ROOT\licenses"
+          New-Item -ItemType Directory -Force -Path $licDir | Out-Null
+          $hashes = @(
+            '24333f8a63b6825ea9c5514f83c2829b004d1fee',
+            '8933bad161af4178b1185d1a37fbf41ea5269c55',
+            'd56f5187479451eabf01fb78af6dfcb131a6481e',
+            '84831b9409646a918e30573bab4c9c91346d8abd'
+          )
+          foreach ($name in @('android-sdk-license','android-sdk-preview-license','android-googletv-license','android-sdk-arm-dbt-license')) {
+            Set-Content -Path (Join-Path $licDir $name) -Value ($hashes -join "`n") -Encoding ascii
           }
-          $lic = Get-ChildItem "$env:ANDROID_SDK_ROOT\licenses" -ErrorAction SilentlyContinue
-          Write-Host "license files: $($lic.Count)"
-          if ($lic.Count -eq 0) { throw 'no license files written' }
+          Write-Host "license files: $((Get-ChildItem $licDir).Count)"
           & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 18
           Write-Host "exit: $LASTEXITCODE"
           if (-not (Test-Path "$env:ANDROID_SDK_ROOT\emulator\emulator.exe")) { throw 'emulator.exe not installed' }
