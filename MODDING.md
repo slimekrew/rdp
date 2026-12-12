@@ -87,10 +87,27 @@ there is no VT-x to expose. The only path left is TCG (software CPU emulation):
 gh workflow run android-arm64.yml -f api=30
 ```
 
-That boots `system-images;android-30;google_apis;arm64-v8a` with `-accel off`.
-Slow — 20–60 min to boot — and some emulator builds hard-refuse arm64 on an
-x86_64 host, in which case the remaining route is a bare `qemu-system-aarch64`
-with the same image's kernel/ramdisk/system.
+That boots `system-images;android-30;default;arm64-v8a` with `-accel off`.
+
+It does not work. The emulator carries a hard guard:
+
+```
+FATAL | Avd's CPU Architecture 'arm64' is not supported by the QEMU2 emulator
+        on x86_64 host. System image must match the host architecture.
+```
+
+Verified end to end: SDK installed, licences accepted, 548 MB image downloaded,
+AVD created, launcher reached the image and refused. The guard lives in the
+launcher, not in QEMU, so the only remaining route is calling the emulator's own
+`qemu-system-aarch64` binary with a hand-built `-machine ranchu` argv. Research
+project, not a workflow.
+
+```
+your phone + mlbb-gadget.apk      works today, this repo already builds it
+ARM VPS with /dev/kvm             real arm64 emulator, costs money, permanent
+hand-rolled qemu-system-aarch64   possible, unbounded time
+GitHub-hosted runner              no. confirmed, not a config problem
+```
 
 ## 6. Control channel
 
