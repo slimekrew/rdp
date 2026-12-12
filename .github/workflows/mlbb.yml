@@ -1,0 +1,256 @@
+name: mlbb dump
+
+# Resolve + download the current Mobile Legends package (APK or XAPK), pull
+# libil2cpp.so and global-metadata.dat out of it (handles split APKs and obb
+# payloads), run Il2CppDumper, then publish a modding-oriented report.
+#
+# The artifact is the deliverable; the box is disposable.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: 'optional direct .apk/.xapk URL - empty = auto-resolve latest MLBB'
+        required: false
+        default: ''
+      arch:
+        description: 'arm64-v8a or armeabi-v7a'
+        required: false
+        default: 'arm64-v8a'
+
+permissions:
+  contents: read
+
+jobs:
+  dump:
+    runs-on: windows-2022
+    timeout-minutes: 90
+    steps:
+      - name: Acquire package
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $out  = "$env:RUNNER_TEMP\pkg.bin"
+          $ua   = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36'
+          $urls = @()
+
+          if (('${{ inputs.apk_url }}').Trim() -ne '') {
+            $urls += ('${{ inputs.apk_url }}').Trim()
+          } else {
+            $urls += @(
+              'https://d.apkpure.com/b/XAPK/com.mobile.legends?version=latest',
+              'https://d.apkpure.com/b/APK/com.mobile.legends?version=latest',
+              'https://d.apkpure.com/b/XAPK/com.mobile.legends',
+              'https://d.apkpure.com/b/APK/com.mobile.legends'
+            )
+          }
+
+          $got = $false
+          foreach ($u in $urls) {
+            try {
+              Write-Host "try: $u"
+              Invoke-WebRequest -Uri $u -OutFile $out -MaximumRedirection 10 -UserAgent $ua -TimeoutSec 300
+              if ((Test-Path $out) -and (Get-Item $out).Length -gt 5MB) { $got = $true; Write-Host "ok: $u"; break }
+            } catch {
+              Write-Host "  miss: $($_.Exception.Message)"
+            }
+          }
+
+          if (-not $got) {
+            # APKPure page scrape fallback
+            try {
+              $page = Invoke-WebRequest -Uri 'https://apkpure.com/mobile-legends-bang-bang/com.mobile.legends' -UserAgent $ua -TimeoutSec 60 -UseBasicParsing
+              $m = [regex]::Matches($page.Content, 'https://d\.apkpure\.com/b/[^"''\s]+') | ForEach-Object { $_.Value } | Select-Object -Unique
+              foreach ($u in $m) {
+                try {
+                  Invoke-WebRequest -Uri $u -OutFile $out -MaximumRedirection 10 -UserAgent $ua -TimeoutSec 300
+                  if ((Get-Item $out).Length -gt 5MB) { $got = $true; Write-Host "ok (scrape): $u"; break }
+                } catch {}
+              }
+            } catch { Write-Host "scrape failed: $($_.Exception.Message)" }
+          }
+
+          if (-not $got) { throw 'could not download MLBB - pass apk_url explicitly' }
+
+          $len = (Get-Item $out).Length
+          Write-Host "package: $len bytes"
+          Add-Content -Path $env:GITHUB_ENV -Value "PKG=$out" -Encoding ascii
+          Add-Content -Path $env:GITHUB_ENV -Value "PKG_BYTES=$len" -Encoding ascii
+
+      - name: Extract il2cpp payload
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $work = "$env:RUNNER_TEMP\il2cpp"
+          New-Item -ItemType Directory -Force -Path $work | Out-Null
+          $wantLib = 'lib/${{ inputs.arch }}/libil2cpp.so'
+
+          function Save-Entry($zip, $entry, $dest) {
+            New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+            [IO.Compression.ZipFileExtensions]::ExtractToFile($entry, $dest, $true)
+            Write-Host "  -> $dest ($($entry.Length) bytes)"
+          }
+
+          # pulls the targets out of one zip (a plain apk, an obb, or a container)
+          function Get-Payload($path, $label) {
+            $hits = 0
+            $zip = [IO.Compression.ZipFile]::OpenRead($path)
+            try {
+              foreach ($e in $zip.Entries) {
+                if ($e.FullName -eq $wantLib) {
+                  Save-Entry $zip $e "$work\libil2cpp.so"; $script:gotLib = $true; $hits++
+                }
+                if ($e.FullName -like 'assets/bin/Data/Managed/Metadata/global-metadata*.dat') {
+                  Save-Entry $zip $e ("$work\metadata\" + (Split-Path $e.FullName -Leaf))
+                  $hits++
+                }
+                if ($e.FullName -eq 'assets/bin/Data/Managed/Metadata/global-metadata.dat') { $script:gotMeta = $true }
+              }
+            } finally { $zip.Dispose() }
+            Write-Host "[$label] payload hits: $hits"
+            return $hits
+          }
+
+          $script:gotLib  = $false
+          $script:gotMeta = $false
+
+          # top level: apk or xapk (a zip either way)
+          $top = [IO.Compression.ZipFile]::OpenRead($env:PKG)
+          $inner = @($top.Entries | Where-Object { $_.FullName -like '*.apk' -or $_.FullName -like '*.obb' })
+          $topCopy = "$env:RUNNER_TEMP\pkg.zip"
+          $top.Dispose()
+          Copy-Item $env:PKG $topCopy -Force
+
+          if ($inner.Count -gt 0) {
+            Write-Host "container layout: $($inner.Count) inner packages (XAPK)"
+            $dir = "$env:RUNNER_TEMP\container"
+            New-Item -ItemType Directory -Force -Path $dir | Out-Null
+            $top = [IO.Compression.ZipFile]::OpenRead($topCopy)
+            try {
+              foreach ($e in $inner) {
+                $dest = Join-Path $dir ($e.FullName -replace '/', '_')
+                [IO.Compression.ZipFileExtensions]::ExtractToFile($e, $dest, $true)
+              }
+            } finally { $top.Dispose() }
+            foreach ($f in (Get-ChildItem $dir)) {
+              Write-Host "inner: $($f.Name) ($([math]::Round($f.Length/1MB,1)) MB)"
+              Get-Payload $f.FullName $f.Name | Out-Null
+            }
+          } else {
+            Write-Host 'container layout: single apk'
+            Get-Payload $topCopy 'apk' | Out-Null
+          }
+
+          if (-not (Test-Path "$work\libil2cpp.so")) { throw "libil2cpp.so not found for arch ${{ inputs.arch }} - try armeabi-v7a, or the lib is packed (see report)" }
+          $meta = Get-ChildItem "$work\metadata" -Filter 'global-metadata.dat' -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $meta) { throw 'global-metadata.dat not found - payload may be in obb or the build is packed' }
+
+          $bytes = [IO.File]::ReadAllBytes($meta.FullName)
+          $magic = [BitConverter]::ToUInt32($bytes, 0)
+          $ver   = [BitConverter]::ToInt32($bytes, 4)
+          Write-Host ('metadata magic: 0x{0:X8}  version: {1}' -f $magic, $ver)
+
+          # Unity 2021.1+ can split metadata; the dumper wants them side by side
+          $frag = @(Get-ChildItem "$work\metadata" -Filter 'global-metadata*.dat')
+          Write-Host "metadata files: $($frag.Count)"
+
+          if ($magic -ne 0xFAB11BAF) {
+            Write-Host '::warning::metadata magic is not the plain il2cpp magic - static dump will fail, runtime dump required'
+            Set-Content "$env:RUNNER_TEMP\ENCRYPTED.txt" -Value ("magic=0x{0:X8} version={1} size={2}" -f $magic,$ver,$bytes.Length) -Encoding ascii
+          }
+
+          Add-Content -Path $env:GITHUB_ENV -Value "WORK=$work" -Encoding ascii
+          Add-Content -Path $env:GITHUB_ENV -Value "META=$($meta.FullName)" -Encoding ascii
+          Add-Content -Path $env:GITHUB_ENV -Value "MAGIC=$magic" -Encoding ascii
+          Add-Content -Path $env:GITHUB_ENV -Value "MDVER=$ver" -Encoding ascii
+
+      - name: Install .NET + Il2CppDumper
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Invoke-WebRequest -Uri 'https://dot.net/v1/dotnet-install.ps1' -OutFile "$env:TEMP\dn.ps1"
+          & "$env:TEMP\dn.ps1" -Channel 8.0 -Runtime dotnet -InstallDir 'C:\dotnet' -NoPath
+          $env:DOTNET_ROOT = 'C:\dotnet'
+          $env:PATH = "C:\dotnet;$env:PATH"
+
+          $rel = Invoke-RestMethod 'https://api.github.com/repos/Perfare/Il2CppDumper/releases/latest' -Headers @{ 'User-Agent' = 'rdp' }
+          $asset = $rel.assets | Where-Object { $_.name -like '*.zip' } | Select-Object -First 1
+          if (-not $asset) { throw 'no zip asset in Il2CppDumper release' }
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile "$env:TEMP\dumper.zip"
+          Expand-Archive "$env:TEMP\dumper.zip" -DestinationPath 'C:\dumper' -Force
+          $exe = Get-ChildItem 'C:\dumper' -Recurse -Filter 'Il2CppDumper.exe' | Select-Object -First 1
+          if (-not $exe) { throw 'Il2CppDumper.exe missing' }
+          Write-Host "dumper: $($exe.FullName)"
+          Add-Content -Path $env:GITHUB_ENV -Value "DUMPER=$($exe.FullName)" -Encoding ascii
+          Add-Content -Path $env:GITHUB_ENV -Value "DOTNET_ROOT=C:\dotnet" -Encoding ascii
+
+      - name: Run Il2CppDumper
+        shell: powershell
+        run: |
+          $env:DOTNET_ROOT = 'C:\dotnet'
+          $env:PATH = "C:\dotnet;$env:PATH"
+          $outDir = "$env:RUNNER_TEMP\dump"
+          New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+          Push-Location $outDir
+          & $env:DUMPER $env:WORK\libil2cpp.so $env:META
+          $code = $LASTEXITCODE
+          Pop-Location
+          Write-Host "dumper exit: $code"
+          Get-ChildItem $outDir | ForEach-Object { Write-Host ("  {0}  {1}" -f $_.Name, $_.Length) }
+          if (-not (Test-Path "$outDir\dump.cs")) {
+            Write-Host '::warning::no dump.cs - metadata is protected or layout unsupported'
+            Set-Content "$outDir\DUMPER_FAILED.txt" -Value "exit=$code" -Encoding ascii
+          }
+          Add-Content -Path $env:GITHUB_ENV -Value "OUTDIR=$outDir" -Encoding ascii
+
+      - name: Build modding report
+        shell: powershell
+        run: |
+          $rep = @()
+          $rep += '# MLBB il2cpp dump'
+          $rep += ''
+          $rep += ('- package bytes: {0}' -f $env:PKG_BYTES)
+          $rep += ('- metadata magic: 0x{0:X8}' -f [uint32]$env:MAGIC)
+          $rep += ('- metadata version: {0}' -f $env:MDVER)
+          $rep += ('- libil2cpp.so: {0} bytes' -f (Get-Item "$env:WORK\libil2cpp.so").Length)
+          $rep += ''
+          $dump = "$env:OUTDIR\dump.cs"
+          if (Test-Path $dump) {
+            $lines = Get-Content $dump
+            $rep += ('- dump.cs lines: {0}' -f $lines.Count)
+            $rep += ('- classes: {0}' -f (@($lines | Select-String -Pattern '^(public|internal) (sealed )?(class|struct|enum|interface) ').Count))
+            $rep += ''
+            $rep += '## namespaces by size'
+            $ns = @{}
+            foreach ($l in ($lines | Select-String -Pattern '^// Namespace: (.*)$')) {
+              $k = $l.Matches[0].Groups[1].Value
+              if (-not $ns.ContainsKey($k)) { $ns[$k] = 0 }
+              $ns[$k]++
+            }
+            $rep += '```'
+            $rep += ($ns.GetEnumerator() | Sort-Object Value -Descending | Select-Object -First 40 | ForEach-Object { '{0,6}  {1}' -f $_.Value, $_.Key })
+            $rep += '```'
+            $rep += ''
+            $rep += '## classes that matter for gameplay mods'
+            $keys = 'Hero|Skill|Buff|Damage|Attack|Hit|Move|Player|Team|Battle|Monster|Equip|Item|Gold|Exp|Cooldown|Cd\b|Hp|Speed|Camera|Fog|Reborn|Tower|Minion|Jungle|Shop'
+            $hits = @($lines | Select-String -Pattern ('^// Namespace: .*|^(public|internal) ['']?(class|struct|enum) (\w*(' + $keys + ')\w*)')) 
+            $rep += '```'
+            $rep += ($hits | Select-Object -First 400 | ForEach-Object { $_.Line })
+            $rep += '```'
+          } else {
+            $rep += 'no dump.cs produced - metadata is encrypted/protected; runtime dump path required'
+          }
+          Set-Content "$env:OUTDIR\report.md" -Value $rep -Encoding utf8
+          Write-Host ($rep -join "`n")
+
+      - name: Upload dump
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mlbb-dump
+          path: |
+            ${{ runner.temp }}/dump
+            ${{ runner.temp }}/ENCRYPTED.txt
+            ${{ runner.temp }}/il2cpp
+          retention-days: 7

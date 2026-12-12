@@ -1,99 +1,121 @@
-name: RustDesk + Win10
+name: RustDesk + control agent
+
+# One box, three jobs:
+#   1. RustDesk for a human to dial in (ID is generated; password from secret)
+#   2. a repo-polling control agent so commands can be pushed without any inbound
+#      port, tunnel or /dev/net/tun
+#   3. a keepalive so the job holds the full 6h slot
+#
+# The control agent reads ctl/cmd.txt from the repo every 10s, runs it with
+# PowerShell, and commits the output to ctl/out.txt. See ctl/README.md.
 
 on:
   workflow_dispatch:
 
-jobs:
-  run-rustdesk:
-    runs-on: windows-2022
-    steps:
-      - name: Install & Connect Tailscale (optional)
-        shell: powershell
-        run: |
-          # Tailscale is a bonus direct-IP path only. The pinned RustDesk ID works
-          # over the public relay without it, so a dead authkey must not kill the box.
-          $tsIP = ""
-          try {
-            $tsUrl = "https://pkgs.tailscale.com/stable/tailscale-setup-1.92.3-amd64.msi"
-            $installerPath = "$env:TEMP\tailscale.msi"
-            Invoke-WebRequest -Uri $tsUrl -OutFile $installerPath
-            Start-Process msiexec.exe -ArgumentList "/i", "`"$installerPath`"", "/quiet", "/norestart" -Wait
-            & "$env:ProgramFiles\Tailscale\tailscale.exe" up --authkey=${{ secrets.TAILSCALE_AUTHKEY }} --hostname=gh-runner-${{ github.run_id }}
-            if ($LASTEXITCODE -ne 0) { throw "tailscale up exit $LASTEXITCODE" }
-            Start-Sleep -Seconds 3
-            $tsIP = (& "$env:ProgramFiles\Tailscale\tailscale.exe" ip -4 | Select-Object -First 1)
-            if ($tsIP) { $tsIP = $tsIP.Trim() }
-          } catch {
-            Write-Host "::warning::tailscale unavailable ($_), continuing on public relay"
-            $tsIP = ""
-          }
-          Add-Content -Path $env:GITHUB_ENV -Value "TAILSCALE_IP=$tsIP" -Encoding ascii
+permissions:
+  contents: write
 
+jobs:
+  box:
+    runs-on: windows-2022
+    timeout-minutes: 355
+    steps:
       - name: Install RustDesk
         shell: powershell
         run: |
-          $rdUrl = "https://github.com/rustdesk/rustdesk/releases/download/1.3.1/rustdesk-1.3.1-x86_64.msi"
-          $installerPath = "$env:TEMP\rustdesk.msi"
-          Invoke-WebRequest -Uri $rdUrl -OutFile $installerPath
-          Start-Process msiexec.exe -ArgumentList "/i", "`"$installerPath`"", "/quiet", "/norestart" -Wait
+          $rdUrl = 'https://github.com/rustdesk/rustdesk/releases/download/1.3.1/rustdesk-1.3.1-x86_64.msi'
+          $p = "$env:TEMP\rustdesk.msi"
+          Invoke-WebRequest -Uri $rdUrl -OutFile $p
+          Start-Process msiexec.exe -ArgumentList '/i', "`"$p`"", '/quiet', '/norestart' -Wait
           Start-Sleep -Seconds 20
+          Write-Host "service: $((Get-Service RustDesk -ErrorAction SilentlyContinue).Status)"
 
-      - name: Pin RustDesk ID & password
+      - name: Set RustDesk password (best effort)
         shell: powershell
         env:
           RDP_PASS: ${{ secrets.RUSTDESK_PASSWORD }}
         run: |
-          if (-not $env:RDP_PASS) { throw "RUSTDESK_PASSWORD secret is empty" }
+          if (-not $env:RDP_PASS) { Write-Host '::warning::RUSTDESK_PASSWORD empty'; exit 0 }
+          & 'C:\Program Files\RustDesk\rustdesk.exe' --password $env:RDP_PASS 2>&1 | Out-Null
+          Start-Sleep -Seconds 8
+          $id = (& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null | Select-Object -First 1)
+          if ($id) { $id = "$id".Trim() }
+          Write-Host "RustDesk ID: $id  (dial this, password from the secret)"
 
-          # config pool is held open by the running service; pinning needs it down
-          Get-Service -Name "RustDesk" -ErrorAction SilentlyContinue | Stop-Service -Force
-          Get-Process -Name "rustdesk" -ErrorAction SilentlyContinue | Stop-Process -Force
-          Start-Sleep -Seconds 5
-
-          foreach ($dir in @(
-            "C:\Windows\ServiceProfiles\LocalService\AppData\Roaming\RustDesk\config",
-            "C:\Windows\System32\config\systemprofile\AppData\Roaming\RustDesk\config"
-          )) {
-            New-Item -ItemType Directory -Force -Path $dir | Out-Null
-            $cfg = Join-Path $dir "RustDesk2.toml"
-            if (-not (Test-Path $cfg)) { New-Item -ItemType File -Path $cfg | Out-Null }
-            $body = Get-Content $cfg -Raw -ErrorAction SilentlyContinue
-            if ($body -match "(?m)^id\s*=") {
-              (Get-Content $cfg) -replace "(?m)^id\s*=.*", "id = '224594103'" | Set-Content $cfg -Encoding ascii
-            } else {
-              Add-Content -Path $cfg -Value "id = '224594103'" -Encoding ascii
-            }
-            if ($body -notmatch "direct-server") {
-              Add-Content -Path $cfg -Value "direct-server = 'Y'" -Encoding ascii
-            }
-          }
-
-          & "C:\Program Files\RustDesk\rustdesk.exe" --password $env:RDP_PASS | Out-Null
-          Start-Sleep -Seconds 5
-          Get-Service -Name "RustDesk" | Start-Service
-          Start-Sleep -Seconds 15
-
-          $id = (& "C:\Program Files\RustDesk\rustdesk.exe" --get-id | Select-Object -First 1)
-          if ($id) { $id = $id.Trim() }
-          Write-Host "ID reported by service: $id"
-          if ($id -ne "224594103") { throw "pinned ID did not stick, service reports '$id'" }
-
-      - name: Configure Firewall
+      - name: Firewall
         shell: powershell
         run: |
           netsh advfirewall firewall add rule name="RustDesk-TCP" dir=in action=allow protocol=TCP localport=21115-21119
           netsh advfirewall firewall add rule name="RustDesk-UDP" dir=in action=allow protocol=UDP localport=21116
 
-      - name: Runner Status & Keep Alive
+      - name: Control agent + keepalive
         shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
-          $endTime = (Get-Date).AddHours(6)
-          Write-Host "================================"
-          Write-Host "RustDesk ID: 224594103"
-          Write-Host "Tailscale IP: $env:TAILSCALE_IP"
-          Write-Host "Password: from RUSTDESK_PASSWORD secret"
-          Write-Host "================================"
-          while ((Get-Date) -lt $endTime) {
-              Write-Host "Status: $((Get-Service RustDesk).Status) | ID: 224594103 | IP: $env:TAILSCALE_IP | $(Get-Date)"
-              Start-Sleep -Seconds 60
+          $ErrorActionPreference = 'Continue'
+          $raw   = "https://raw.githubusercontent.com/$env:REPO/main"
+          $api   = "https://api.github.com/repos/$env:REPO/contents"
+          $hdrs  = @{ Authorization = "Bearer $env:GH_TOKEN"; 'User-Agent' = 'rdp-agent' }
+          $end   = (Get-Date).AddMinutes(350)
+          $lastAck = ''
+          $log = "$env:RUNNER_TEMP\agent.log"
+
+          function Get-Remote([string]$path) {
+            try {
+              $r = Invoke-WebRequest -Uri ("$raw/$path`?t=" + [DateTime]::UtcNow.Ticks) `
+                     -Headers @{ 'Cache-Control' = 'no-cache' } -UseBasicParsing -TimeoutSec 20
+              return [string]$r.Content
+            } catch { return $null }
+          }
+
+          function Put-Remote([string]$path, [string]$text, [string]$msg) {
+            try {
+              $b64  = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($text))
+              $body = @{ message = $msg; content = $b64; branch = 'main' }
+              try {
+                $cur = Invoke-RestMethod -Uri "$api/$path" -Headers $hdrs -TimeoutSec 20
+                if ($cur -and $cur.sha) { $body.sha = $cur.sha }
+              } catch {}
+              Invoke-RestMethod -Uri "$api/$path" -Method Put -Headers $hdrs `
+                -Body ($body | ConvertTo-Json -Depth 4) -ContentType 'application/json' -TimeoutSec 30 | Out-Null
+              return $true
+            } catch {
+              Add-Content $log "PUT $path failed: $($_.Exception.Message)"
+              return $false
+            }
+          }
+
+          Put-Remote 'ctl/hello.txt' ("agent up $(Get-Date -Format o) id=$env:RUNNER_NAME") 'agent: hello' | Out-Null
+          Add-Content $log "agent start $(Get-Date -Format o)"
+
+          while ((Get-Date) -lt $end) {
+            $cmd = Get-Remote 'ctl/cmd.txt'
+            if ($cmd) {
+              $idLine = ($cmd -split "`n" | Where-Object { $_ -match '^\s*#\s*id:' } | Select-Object -First 1)
+              $cmdId  = if ($idLine) { ($idLine -replace '^\s*#\s*id:\s*', '').Trim() } else { 'none' }
+              if ($cmdId -ne $lastAck -and $cmdId -ne 'none') {
+                $body = (($cmd -split "`n") | Where-Object { $_ -notmatch '^\s*#\s*id:' }) -join "`n"
+                Add-Content $log "run $cmdId"
+                $sw = [Diagnostics.Stopwatch]::StartNew()
+                try {
+                  $out = (& powershell -NoProfile -NonInteractive -Command $body 2>&1 | Out-String)
+                } catch {
+                  $out = "EXCEPTION: $($_.Exception.Message)"
+                }
+                $sw.Stop()
+                if ($out.Length -gt 180000) {
+                  $out = $out.Substring(0, 90000) + "`n...[truncated]...`n" + $out.Substring($out.Length - 90000)
+                }
+                $stamp = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
+                $payload = "# id: $cmdId`n# ran: $stamp  elapsed: $([int]$sw.Elapsed.TotalSeconds)s  host: $env:RUNNER_NAME`n`n$out"
+                Put-Remote 'ctl/out.txt' $payload "agent: output $cmdId" | Out-Null
+                $lastAck = $cmdId
+                Add-Content $log "done $cmdId in $([int]$sw.Elapsed.TotalSeconds)s"
+              }
+            }
+            Add-Content $log ("tick {0} rustdesk={1}" -f (Get-Date -Format HH:mm:ss), (Get-Service RustDesk -ErrorAction SilentlyContinue).Status)
+            if ((Get-Item $log).Length -gt 500000) { Set-Content $log "rotated $(Get-Date -Format o)" }
+            Start-Sleep -Seconds 10
           }

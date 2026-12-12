@@ -1,0 +1,5 @@
+# agent bootstrap — no command queued
+# id: bootstrap
+
+Write-Output "agent online"
+Get-ComputerInfo -Property OsName, OsVersion, CsProcessors | Format-List
