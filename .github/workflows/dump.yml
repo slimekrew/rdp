@@ -1,0 +1,102 @@
+name: il2cpp dump
+
+# Headless il2cpp extraction on the disposable Windows runner.
+# Give it an APK URL, get back dump.cs, DummyDlls, il2cpp.h, script.json.
+# Nothing persists; grab the artifact before the job ends.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "direct https URL to the .apk"
+        required: true
+      lib_arch:
+        description: "arm64-v8a or armeabi-v7a"
+        required: false
+        default: arm64-v8a
+
+jobs:
+  dump:
+    runs-on: windows-2022
+    steps:
+      - name: Fetch APK
+        shell: powershell
+        run: |
+          $apk = "$env:RUNNER_TEMP\app.apk"
+          Invoke-WebRequest -Uri "${{ inputs.apk_url }}" -OutFile $apk -MaximumRedirection 5
+          $len = (Get-Item $apk).Length
+          if ($len -lt 1MB) { throw "download looks wrong: $len bytes" }
+          Write-Host "apk: $len bytes"
+
+      - name: Extract libil2cpp + metadata
+        shell: powershell
+        run: |
+          $apk = "$env:RUNNER_TEMP\app.apk"
+          $out = "$env:RUNNER_TEMP\apk"
+          # ExpansionFile is .NET's zip reader; no 7z needed
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $zip = [IO.Compression.ZipFile]::OpenRead($apk)
+          try {
+            $want = @(
+              "lib/${{ inputs.lib_arch }}/libil2cpp.so",
+              "assets/bin/Data/Managed/Metadata/global-metadata.dat"
+            )
+            foreach ($e in $zip.Entries) {
+              foreach ($w in $want) {
+                if ($e.FullName -eq $w) {
+                  $dest = Join-Path $out ($w -replace '/', '\')
+                  New-Item -ItemType Directory -Force -Path (Split-Path $dest) | Out-Null
+                  [IO.Compression.ZipFileExtensions]::ExtractToFile($e, $dest, $true)
+                  Write-Host "extracted $w"
+                }
+              }
+            }
+          } finally { $zip.Dispose() }
+
+          $meta = "$out\assets\bin\Data\Managed\Metadata\global-metadata.dat"
+          if (-not (Test-Path $meta)) { throw "global-metadata.dat not found - check lib_arch, or the app splits metadata into an obb/asset pack" }
+          $bytes = [IO.File]::ReadAllBytes($meta)
+          $magic = [BitConverter]::ToUInt32($bytes, 0)
+          Write-Host ("metadata magic: 0x{0:X8}" -f $magic)
+          if ($magic -ne 0xFAB11BAF) { throw "metadata magic mismatch (0x{0:X8}) - metadata is encrypted/obfuscated, use the runtime dump path" -f $magic }
+
+          Add-Content -Path $env:GITHUB_ENV -Value "META=$meta" -Encoding ascii
+          Add-Content -Path $env:GITHUB_ENV -Value "LIB=$out\lib\${{ inputs.lib_arch }}\libil2cpp.so" -Encoding ascii
+
+      - name: Install .NET + Il2CppDumper
+        shell: powershell
+        run: |
+          Invoke-WebRequest -Uri "https://dot.net/v1/dotnet-install.ps1" -OutFile "$env:TEMP\dotnet.ps1"
+          & "$env:TEMP\dotnet.ps1" -Channel 8.0 -Runtime dotnet -InstallDir "C:\dotnet" -NoPath
+          $env:DOTNET_ROOT = "C:\dotnet"
+
+          $rel = Invoke-RestMethod "https://api.github.com/repos/Perfare/Il2CppDumper/releases/latest"
+          $asset = $rel.assets | Where-Object { $_.name -like "*.zip" } | Select-Object -First 1
+          if (-not $asset) { throw "no zip asset in latest Il2CppDumper release" }
+          $zip = "$env:TEMP\il2cppdumper.zip"
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile $zip
+          Expand-Archive $zip -DestinationPath "C:\il2cppdumper" -Force
+          Write-Host "dumper: $((Get-ChildItem C:\il2cppdumper | Select-Object -First 5).Name -join ', ')"
+
+      - name: Run dump
+        shell: powershell
+        run: |
+          $exe = Get-ChildItem "C:\il2cppdumper\Il2CppDumper.exe" -Recurse | Select-Object -First 1
+          if (-not $exe) { throw "Il2CppDumper.exe missing" }
+          $work = "$env:RUNNER_TEMP\dumpout"
+          New-Item -ItemType Directory -Force -Path $work | Out-Null
+          Push-Location $work
+          & $exe.FullName $env:LIB $env:META
+          $code = $LASTEXITCODE
+          Pop-Location
+          if ($code -ne 0) { throw "Il2CppDumper exit $code" }
+          $dumpCs = Get-ChildItem $work -Filter dump.cs -Recurse | Select-Object -First 1
+          if (-not $dumpCs) { throw "no dump.cs produced" }
+          Write-Host "dump.cs: $((Get-Item $dumpCs.FullName).Length) bytes"
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: il2cpp-dump
+          path: ${{ runner.temp }}/dumpout
+          retention-days: 7
