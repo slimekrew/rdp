@@ -144,17 +144,24 @@ jobs:
         env:
           API: ${{ inputs.api }}
         run: |
-          $ErrorActionPreference = 'Stop'
+          # avdmanager writes warnings to stderr; with Stop that fails the step
+          $ErrorActionPreference = 'Continue'
           $avdmanager = (Get-ChildItem "$env:ANDROID_SDK_ROOT\cmdline-tools" -Recurse -Filter avdmanager.bat | Select-Object -First 1).FullName
-          'no' | & $avdmanager create avd -n mlbb -k "system-images;android-$env:API;default;arm64-v8a" -d pixel_5 --force 2>&1
+          Write-Host "avdmanager: $avdmanager"
+          'no' | & $avdmanager create avd -n mlbb -k "system-images;android-$env:API;default;arm64-v8a" -d pixel_5 --force 2>&1 | Out-String | Write-Host
           $cfg = "$env:USERPROFILE\.android\avd\mlbb.avd\config.ini"
-          if (-not (Test-Path $cfg)) { throw 'avd config not created' }
-          Add-Content $cfg "hw.ramSize=4096"
-          Add-Content $cfg "hw.cpu.ncore=4"
-          Add-Content $cfg "hw.gpu.enabled=yes"
-          Add-Content $cfg "hw.gpu.mode=swiftshader_indirect"
-          Add-Content $cfg "disk.dataPartition.size=8G"
-          Get-Content $cfg
+          if (-not (Test-Path $cfg)) {
+            Write-Host '::warning::avd config not created, listing what did get made'
+            Get-ChildItem "$env:USERPROFILE\.android" -Recurse -ErrorAction SilentlyContinue | Select-Object FullName
+            throw 'avd creation failed'
+          }
+          $add = @(
+            'hw.ramSize=4096','hw.cpu.ncore=4','hw.gpu.enabled=yes',
+            'hw.gpu.mode=swiftshader_indirect','disk.dataPartition.size=8G',
+            'hw.keyboard=yes','hw.lcd.density=320'
+          )
+          Add-Content $cfg ($add -join "`r`n")
+          Get-Content $cfg | Select-String 'image.sysdir|abi.type|hw.ramSize|hw.cpu.ncore|gpu'
 
       - name: Boot with TCG
         shell: powershell
