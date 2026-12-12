@@ -75,9 +75,15 @@ jobs:
           $pkg = "system-images;android-$env:API;google_apis;arm64-v8a"
           Write-Host "package: $pkg"
           # each license prompt needs its own line of 'y'; piped one-per-line
-          (1..60 | ForEach-Object { 'y' }) | & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT --licenses 2>&1 | Select-Object -Last 5
-          Write-Host "licenses exit: $LASTEXITCODE"
-          (1..60 | ForEach-Object { 'y' }) | & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 20
+          # a batch wrapper only reads stdin per line when fed via cmd.exe;
+          # looping the whole prompt is the reliable way to clear every license
+          1..15 | ForEach-Object {
+            cmd /c "echo y| `"$env:SDKMANAGER`" --sdk_root=$env:ANDROID_SDK_ROOT --licenses" 2>&1 | Out-Null
+          }
+          $lic = Get-ChildItem "$env:ANDROID_SDK_ROOT\licenses" -ErrorAction SilentlyContinue
+          Write-Host "license files: $($lic.Count)"
+          if ($lic.Count -eq 0) { throw 'no license files written' }
+          & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 18
           Write-Host "exit: $LASTEXITCODE"
           if (-not (Test-Path "$env:ANDROID_SDK_ROOT\emulator\emulator.exe")) { throw 'emulator.exe not installed' }
           Get-ChildItem "$env:ANDROID_SDK_ROOT\system-images\android-$env:API\google_apis\arm64-v8a" | Select-Object Name, Length
