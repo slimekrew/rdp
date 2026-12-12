@@ -64,6 +64,7 @@ jobs:
           $hdrs  = @{ Authorization = "Bearer $env:GH_TOKEN"; 'User-Agent' = 'rdp-agent' }
           $end   = (Get-Date).AddMinutes(350)
           $lastAck = ''
+          $tick = 0
           $log = "$env:RUNNER_TEMP\agent.log"
 
           # The contents API is not CDN-cached, unlike raw.githubusercontent.com.
@@ -131,8 +132,12 @@ jobs:
                 Add-Content $log "done $cmdId in $([int]$sw.Elapsed.TotalSeconds)s"
               }
             }
-            $seen = if ($cmd) { (($cmd -split "`n" | Where-Object { $_ -match '^\s*#\s*id:' } | Select-Object -First 1) -replace '^\s*#\s*id:\s*','').Trim() } else { 'unreadable' }
-            Put-Remote 'ctl/heartbeat.txt' ("alive {0}`nlastAck {1}`nseen {2}`n" -f (Get-Date -Format o), $lastAck, $seen) 'agent: heartbeat' | Out-Null
+            # heartbeat every ~2 min, not every tick: each write is a commit
+            $tick++
+            if ($tick % 12 -eq 0) {
+              $seen = if ($cmd) { (($cmd -split "`n" | Where-Object { $_ -match '^\s*#\s*id:' } | Select-Object -First 1) -replace '^\s*#\s*id:\s*','').Trim() } else { 'unreadable' }
+              Put-Remote 'ctl/heartbeat.txt' ("alive {0}`nlastAck {1}`nseen {2}`n" -f (Get-Date -Format o), $lastAck, $seen) 'agent: heartbeat' | Out-Null
+            }
             Add-Content $log ("tick {0} seen={1} ack={2}" -f (Get-Date -Format HH:mm:ss), $seen, $lastAck)
             if ((Get-Item $log).Length -gt 500000) { Set-Content $log "rotated $(Get-Date -Format o)" }
             Start-Sleep -Seconds 10
