@@ -31,18 +31,22 @@ jobs:
           Write-Host "service: $((Get-Service RustDesk -ErrorAction SilentlyContinue).Status)"
 
       - name: Set RustDesk password (best effort)
+        continue-on-error: true
         shell: powershell
         env:
           RDP_PASS: ${{ secrets.RUSTDESK_PASSWORD }}
         run: |
           if (-not $env:RDP_PASS) { Write-Host '::warning::RUSTDESK_PASSWORD empty'; exit 0 }
+          # the CLI returns non-zero even on success; never let that kill the box
           & 'C:\Program Files\RustDesk\rustdesk.exe' --password $env:RDP_PASS 2>&1 | Out-Null
           Start-Sleep -Seconds 8
           $id = (& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null | Select-Object -First 1)
           if ($id) { $id = "$id".Trim() }
           Write-Host "RustDesk ID: $id  (dial this, password from the secret)"
+          exit 0
 
       - name: Firewall
+        continue-on-error: true
         shell: powershell
         run: |
           netsh advfirewall firewall add rule name="RustDesk-TCP" dir=in action=allow protocol=TCP localport=21115-21119
