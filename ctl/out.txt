@@ -1,19 +1,32 @@
-# id: probe-1797081813
-# ran: 2026-12-12 13:24:10  elapsed: 27s  host: GitHub Actions 1000000087
+# id: probe-1797081897
+# ran: 2026-12-12 13:25:26  elapsed: 17s  host: GitHub Actions 1000000087
 
-000  https://apkcombo.app/
-200  https://apkcombo.com/
-403  https://apkpure.net/
-403  https://m.apkpure.com/
-000  https://apk.support/
-000  https://apkmonk.com/
-403  https://apkfab.com/
-200  https://androidapksfree.com/
-200  https://apkmody.io/
-403  https://www.apkmirror.com/
-200  https://apksos.com/
-200  https://apkgk.com/
-000  https://apkdl.in/
-200  https://apk.tw/
-200  https://apkdone.com/
-200  https://apk4free.net/
+---- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/apk  len=68648
+ https://apkcombo.com/wp-content/themes/apkcombo/assets/fonts/plus-jakarta-sans-latin.woff2"
+ https://apkcombo.com/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png"
+ https://apkcombo.com/feed/"
+ https://apkcombo.com/pt/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/es/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/id/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/ru/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/vi/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/th/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/ar/mobile-legends/com.mobile.legends/download/apk"
+ https://apkcombo.com/tr/mobile-legends/com.mobile.legends/download/apk"
+---- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/apk  ERR Exception calling "Matches" with "2" argument(s): "parsing "[^]*version[^]*\s*:\s*[^]*" - Unterminated [] set."
+---- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/xapk  ERR The request was aborted: The connection was closed unexpectedly.
+---- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/  len=99198
+ https://apkcombo.com/wp-content/themes/apkcombo/assets/fonts/plus-jakarta-sans-latin.woff2"
+ https://apkcombo.com/mobile-legends/com.mobile.legends/#software","url":"https://apkcombo.com/mobile-legends/com.mobile.legends/","name":"Mobile
+ https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png","thumbnailUrl":"https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png","offers":{"@type":"Offer","price":0,"priceCurrency":"USD","url":"https://apkcombo.com/mobile-legends/com.mobile.legends/"},"publisher":{"@type":"Organization","name":"MOONTON"},"applicationCategory":"GameApplication"}
+ https://apkcombo.com/mobile-legends/com.mobile.legends/"
+ https://apkcombo.com/wp-content/uploads/2026/11/mobile-legends-bang-bang-thumbnail.png"
+ https://apkcombo.com/feed/"
+ https://apkcombo.com/pt/mobile-legends/com.mobile.legends/"
+ https://apkcombo.com/es/mobile-legends/com.mobile.legends/"
+ https://apkcombo.com/id/mobile-legends/com.mobile.legends/"
+ https://apkcombo.com/ru/mobile-legends/com.mobile.legends/"
+ https://apkcombo.com/vi/mobile-legends/com.mobile.legends/"
+ https://apkcombo.com/th/mobile-legends/com.mobile.legends/"
+---- https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/  ERR Exception calling "Matches" with "2" argument(s): "parsing "[^]*version[^]*\s*:\s*[^]*" - Unterminated [] set."
