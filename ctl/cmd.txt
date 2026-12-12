@@ -1,12 +1,24 @@
-# id: probe-1797081711
+# id: probe-1797081813
 $ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
-$target = 'https://d.apkpure.com/b/XAPK/com.mobile.legends?version=latest'
-$proxies = @(
-  'https://api.codetabs.com/v1/proxy?quest=' + [uri]::EscapeDataString($target),
-  'https://api.allorigins.win/raw?url=' + [uri]::EscapeDataString($target),
-  'https://corsproxy.io/?' + [uri]::EscapeDataString($target)
+$hosts = @(
+ 'https://apkcombo.app/',
+ 'https://apkcombo.com/',
+ 'https://apkpure.net/',
+ 'https://m.apkpure.com/',
+ 'https://apk.support/',
+ 'https://apkmonk.com/',
+ 'https://apkfab.com/',
+ 'https://androidapksfree.com/',
+ 'https://apkmody.io/',
+ 'https://www.apkmirror.com/',
+ 'https://apksos.com/',
+ 'https://apkgk.com/',
+ 'https://apkdl.in/',
+ 'https://apk.tw/',
+ 'https://apkdone.com/',
+ 'https://apk4free.net/'
 )
-foreach ($p in $proxies) {
-  $r = & curl.exe -sL -o NUL -A $ua --max-time 60 -r 0-1023 -w '%{http_code} %{size_download}' $p 2>$null
-  Write-Output ($r + '   ' + $p.Substring(0,40))
+foreach ($h in $hosts) {
+  $r = & curl.exe -sL -o NUL -A $ua --max-time 25 -w '%{http_code}' $h 2>$null
+  Write-Output ($r + '  ' + $h)
 }
