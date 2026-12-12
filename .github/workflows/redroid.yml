@@ -1,0 +1,103 @@
+name: redroid (android-in-docker, no KVM)
+
+# Why not the Android SDK emulator: it needs WHPX/Hyper-V or HAXM, i.e. VT-x
+# inside the guest. GitHub-hosted VMs do not expose nested virtualisation, so
+# `emulator -accel auto` falls back to software and a boot takes hours.
+#
+# redroid needs no KVM. It is Android as a container: binder IPC instead of a
+# hypervisor. This job brings one up and attaches frida-server so a runtime
+# il2cpp dump can be taken headlessly.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: "direct https URL to the .apk to install"
+        required: true
+
+jobs:
+  redroid:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Load binder
+        run: |
+          set -euo pipefail
+          sudo modprobe binder_linux devices="binder,hwbinder,vndbinder" || {
+            echo "binder_linux missing, installing dkms build"
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq git dkms build-essential linux-headers-"$(uname -r)"
+            git clone -b main --depth 1 https://github.com/waydroid/waydroid /tmp/waydroid
+            sudo cp -r /tmp/waydroid/tools/helpers/anbox-binder* /usr/src/ 2>/dev/null || true
+            sudo modprobe binder_linux devices="binder,hwbinder,vndbinder"
+          }
+          ls /dev/binder* /dev/hwbinder /dev/vndbinder
+
+      - name: Start redroid
+        run: |
+          set -euo pipefail
+          sudo docker run -d --privileged --name redroid \
+            --publish 5555:5555 \
+            -v /dev/binder:/dev/binder \
+            -v /dev/hwbinder:/dev/hwbinder \
+            -v /dev/vndbinder:/dev/vndbinder \
+            -v /lib/modules:/lib/modules \
+            --restart=always \
+            redroid/redroid:11.0.0-latest \
+            androidboot.redroid_width=1080 \
+            androidboot.redroid_height=1920 \
+            androidboot.redroid_gpu_mode=guest
+          sleep 40
+          sudo docker logs --tail 40 redroid
+
+      - name: adb + frida-server
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq adb unzip curl
+          adb connect localhost:5555
+          for i in $(seq 1 40); do
+            if adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; then echo booted; break; fi
+            sleep 10
+          done
+          adb devices
+          adb shell getprop ro.build.version.release
+
+          ver=$(curl -s https://api.github.com/repos/frida/frida/releases/latest | jq -r .tag_name)
+          echo "frida $ver"
+          curl -sL "https://github.com/frida/frida/releases/download/$ver/frida-server-$ver-android-x86_64.xz" -o /tmp/fs.xz
+          unxz -f /tmp/fs.xz
+          adb push /tmp/fs /data/local/tmp/frida-server
+          adb shell chmod 755 /data/local/tmp/frida-server
+          adb shell "nohup /data/local/tmp/frida-server >/dev/null 2>&1 &"
+          sleep 5
+          adb shell "ps -A | grep frida"
+
+      - name: Install target APK
+        run: |
+          set -euo pipefail
+          curl -sL "${{ inputs.apk_url }}" -o /tmp/target.apk
+          ls -l /tmp/target.apk
+          adb install -r /tmp/target.apk || adb install -r -d /tmp/target.apk
+
+      - name: Runtime dump
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y -qq python3-pip
+          pip install --quiet frida-tools
+          pkg=$(adb shell pm list packages -3 | head -1 | sed 's/package://' | tr -d '\r')
+          echo "target package: $pkg"
+          adb shell monkey -p "$pkg" -c android.intent.category.LAUNCHER 1 >/dev/null 2>&1 || true
+          sleep 15
+          frida -U -f "$pkg" -l dump.js -o dump.log --runtime=v8 -q || true
+          ls -l dump.cs 2>/dev/null || echo "dump.cs not produced - see dump.log"
+          cat dump.log | tail -40
+
+      - name: Upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: runtime-dump
+          path: |
+            dump.cs
+            dump.log
+          if-no-files-found: warn
+          retention-days: 7
