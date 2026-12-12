@@ -20,7 +20,7 @@ jobs:
             ForEach-Object { Write-Host "StartName=$($_.StartName) State=$($_.State) Path=$($_.PathName)" }
           Write-Host "=== procs ==="
           Get-CimInstance Win32_Process -Filter "Name='rustdesk.exe'" |
-            ForEach-Object { Write-Host "pid=$($_.ProcessId) session=$($_.SessionId) owner=$($_.GetOwner().User) cmd=$($_.CommandLine)" }
+            ForEach-Object { Write-Host "pid=$($_.ProcessId) session=$($_.SessionId) cmd=$($_.CommandLine)" }
           Write-Host "=== get-id ==="
           Write-Host "raw: [$((& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null))]"
 
