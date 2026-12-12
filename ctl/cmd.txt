@@ -1,6 +1,12 @@
-# id: id-1797083957
-$id = (& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>$null | Select-Object -First 1)
-Write-Output ('rustdesk-id: ' + $id)
-Write-Output ('service: ' + (Get-Service RustDesk).Status)
-Write-Output ('whoami: ' + (whoami))
+# id: net-1797085048
+$t0 = Get-Date
+$u = 'https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip'
+$r = & curl.exe -s -o NUL -A 'rdp' --max-time 300 -w '%{http_code} %{size_download} %{time_total}' $u 2>$null
+Write-Output ('dl.google.com: ' + $r)
+Write-Output ('elapsed: ' + [int]((Get-Date) - $t0).TotalSeconds + 's')
+$r2 = & curl.exe -s -o NUL -A 'rdp' --max-time 120 -w '%{http_code} %{size_download}' 'https://dl.google.com/android/repository/repository2-3.xml' 2>$null
+Write-Output ('repo xml: ' + $r2)
 Write-Output ('java: ' + ((& java -version 2>&1) -join ' '))
+Write-Output ('java_home: ' + $env:JAVA_HOME)
+Write-Output ('disk C: ' + [math]::Round((Get-PSDrive C).Free/1GB,1) + ' GB free')
+Write-Output ('mem GB: ' + [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1GB,1))
