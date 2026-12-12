@@ -74,8 +74,10 @@ jobs:
           $ErrorActionPreference = 'Continue'
           $pkg = "system-images;android-$env:API;google_apis;arm64-v8a"
           Write-Host "package: $pkg"
-          'y' * 20 | Out-File -FilePath "$env:TEMP\yes.txt" -Encoding ascii
-          Get-Content "$env:TEMP\yes.txt" | & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 25
+          # each license prompt needs its own line of 'y'; piped one-per-line
+          (1..60 | ForEach-Object { 'y' }) | & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT --licenses 2>&1 | Select-Object -Last 5
+          Write-Host "licenses exit: $LASTEXITCODE"
+          (1..60 | ForEach-Object { 'y' }) | & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 20
           Write-Host "exit: $LASTEXITCODE"
           if (-not (Test-Path "$env:ANDROID_SDK_ROOT\emulator\emulator.exe")) { throw 'emulator.exe not installed' }
           Get-ChildItem "$env:ANDROID_SDK_ROOT\system-images\android-$env:API\google_apis\arm64-v8a" | Select-Object Name, Length
