@@ -53,7 +53,8 @@ jobs:
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
-          & java -jar C:\apktool.jar d -f -q -o "$env:RUNNER_TEMP\dec" $env:APK
+          # -r keeps resources.arsc/res packed as-is: no aapt pass, no 2 GB OOM
+          & java -jar C:\apktool.jar d -r -f -q -o "$env:RUNNER_TEMP\dec" $env:APK
           if ($LASTEXITCODE -ne 0) { throw "apktool d exit $LASTEXITCODE" }
           Get-ChildItem "$env:RUNNER_TEMP\dec" | ForEach-Object { Write-Host "  $($_.Name)" }
 
@@ -88,7 +89,7 @@ jobs:
             $anchor = [regex]::Match($src, '(?m)^\.method [^\r\n]*attachBaseContext\(Landroid/content/Context;\)V\r?\n(\s+\.locals )(\d+)')
             if ($anchor.Success) {
               $inj = "`n    const-string v0, `"gadget`"`n`n    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V`n"
-              $src = $src.Remove($anchor.Index + $anchor.Length) .Insert($anchor.Index + $anchor.Length, $inj)
+              $src = $src.Remove($anchor.Index + $anchor.Length).Insert($anchor.Index + $anchor.Length, $inj)
             } else {
               # fall back to a static initializer, which the VM runs on first touch
               $clinit = ".method static constructor <clinit>()V`n    .locals 1`n`n    const-string v0, `"gadget`"`n`n    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V`n`n    return-void`n.end method`n"
