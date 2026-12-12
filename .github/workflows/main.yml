@@ -66,10 +66,18 @@ jobs:
           $lastAck = ''
           $log = "$env:RUNNER_TEMP\agent.log"
 
+          # The contents API is not CDN-cached, unlike raw.githubusercontent.com.
+          # raw is kept as a fallback because it needs no token.
           function Get-Remote([string]$path) {
             try {
+              $r = Invoke-RestMethod -Uri "$api/$path" -Headers $hdrs -TimeoutSec 20
+              if ($r -and $r.content) {
+                return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($r.content -replace '\s','')))
+              }
+            } catch {}
+            try {
               $r = Invoke-WebRequest -Uri ("$raw/$path`?t=" + [DateTime]::UtcNow.Ticks) `
-                     -Headers @{ 'Cache-Control' = 'no-cache' } -UseBasicParsing -TimeoutSec 20
+                     -UseBasicParsing -TimeoutSec 20
               return [string]$r.Content
             } catch { return $null }
           }
@@ -119,7 +127,9 @@ jobs:
                 Add-Content $log "done $cmdId in $([int]$sw.Elapsed.TotalSeconds)s"
               }
             }
-            Add-Content $log ("tick {0} rustdesk={1}" -f (Get-Date -Format HH:mm:ss), (Get-Service RustDesk -ErrorAction SilentlyContinue).Status)
+            $seen = if ($cmd) { (($cmd -split "`n" | Where-Object { $_ -match '^\s*#\s*id:' } | Select-Object -First 1) -replace '^\s*#\s*id:\s*','').Trim() } else { 'unreadable' }
+            Put-Remote 'ctl/heartbeat.txt' ("alive {0}`nlastAck {1}`nseen {2}`n" -f (Get-Date -Format o), $lastAck, $seen) 'agent: heartbeat' | Out-Null
+            Add-Content $log ("tick {0} seen={1} ack={2}" -f (Get-Date -Format HH:mm:ss), $seen, $lastAck)
             if ((Get-Item $log).Length -gt 500000) { Set-Content $log "rotated $(Get-Date -Format o)" }
             Start-Sleep -Seconds 10
           }
