@@ -72,44 +72,72 @@ jobs:
           API: ${{ inputs.api }}
         run: |
           $ErrorActionPreference = 'Continue'
+          $sdk = $env:ANDROID_SDK_ROOT
           $pkg = "system-images;android-$env:API;default;arm64-v8a"
-          Write-Host "package: $pkg"
-          # each license prompt needs its own line of 'y'; piped one-per-line
+          Write-Host "sdk root: $sdk"
+
           # sdkmanager --licenses wants a TTY, and it hashes the license text.
           # Set-Content writes CRLF and the hash check fails, so write LF only.
-          $licDir = "$env:ANDROID_SDK_ROOT\licenses"
+          $licDir = "$sdk\licenses"
           New-Item -ItemType Directory -Force -Path $licDir | Out-Null
           $body = "24333f8a63b6825ea9c5514f83c2829b004d1fee`n8933bad161af4178b1185d1a37fbf41ea5269c55`nd56f5187479451eabf01fb78af6dfcb131a6481e`n84831b9409646a918e30573bab4c9c91346d8abd`n"
           foreach ($n in @('android-sdk-license','android-sdk-preview-license','android-googletv-license')) {
             [IO.File]::WriteAllText((Join-Path $licDir $n), $body)
           }
           Write-Host "license files: $((Get-ChildItem $licDir).Count)"
-          & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 18
-          Write-Host "exit: $LASTEXITCODE"
-          if (-not (Test-Path "$env:ANDROID_SDK_ROOT\emulator\emulator.exe")) { throw 'emulator.exe not installed' }
 
-          # The arm64 image is a plain zip on dl.google.com. Taking it directly
-          # sidesteps the per-package licence prompt, which no CI run can answer.
-          $imgDir = "$env:ANDROID_SDK_ROOT\system-images\android-$env:API\default\arm64-v8a"
-          if (-not (Test-Path "$imgDir\system.img")) {
+          Write-Host '--- sdkmanager ---'
+          & $env:SDKMANAGER --sdk_root=$sdk "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 6
+          Write-Host "exit: $LASTEXITCODE"
+          Get-ChildItem $sdk | Select-Object -ExpandProperty Name
+
+          # Fallbacks: the arm64 image is a plain zip on dl.google.com, and so
+          # are platform-tools and the emulator. Taking those directly sidesteps
+          # the per-package licence prompt that no CI run can answer.
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+
+          $imgDir = "$sdk\system-images\android-$env:API\default\arm64-v8a"
+          if (-not (Get-ChildItem $imgDir -Filter 'system.img' -ErrorAction SilentlyContinue)) {
             $zip = "$env:TEMP\sysimg.zip"
-            $apiZip = "arm64-v8a-$env:API"
-            $candidates = @("$apiZip`_r03.zip", "$apiZip`_r02.zip", "$apiZip`_r01.zip")
-            $ok = $false
-            foreach ($c in $candidates) {
-              Write-Host "try image $c"
+            foreach ($c in @("arm64-v8a-$env:API`_r03.zip", "arm64-v8a-$env:API`_r02.zip", "arm64-v8a-$env:API`_r01.zip")) {
+              Write-Host "sysimg try: $c"
               & curl.exe -sL --max-time 900 -o $zip "https://dl.google.com/android/repository/$c"
-              if ((Get-Item $zip).Length -gt 100MB -and ((& curl.exe -s -o NUL -w '%{http_code}' "https://dl.google.com/android/repository/$c") -eq '200')) {
-                $ok = $true; break
+              if ((Get-Item $zip).Length -gt 100MB) {
+                $code = & curl.exe -s -o NUL -w '%{http_code}' "https://dl.google.com/android/repository/$c"
+                if ("$code" -eq '200') { break }
               }
+              $zip = $null
             }
-            if (-not $ok) { throw 'could not fetch an arm64 system image zip' }
+            if (-not $zip) { throw 'no arm64 system image zip available' }
             New-Item -ItemType Directory -Force -Path $imgDir | Out-Null
-            Add-Type -AssemblyName System.IO.Compression.FileSystem
             [IO.Compression.ZipFile]::ExtractToDirectory($zip, $imgDir)
-            Write-Host "image: $((Get-ChildItem $imgDir | Measure-Object -Sum Length).Sum / 1MB) MB"
           }
-          Get-ChildItem $imgDir | Select-Object Name, Length
+          Write-Host "image files: $((Get-ChildItem $imgDir | Measure-Object).Count)"
+
+          if (-not (Get-ChildItem $sdk -Recurse -Filter 'adb.exe' -ErrorAction SilentlyContinue)) {
+            Write-Host 'platform-tools fallback'
+            & curl.exe -sL --max-time 600 -o "$env:TEMP\pt.zip" 'https://dl.google.com/android/repository/platform-tools-latest-windows.zip'
+            [IO.Compression.ZipFile]::ExtractToDirectory("$env:TEMP\pt.zip", $sdk)
+          }
+
+          $emu = Get-ChildItem $sdk -Recurse -Filter 'emulator.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $emu) {
+            Write-Host 'emulator fallback'
+            $xml = "$env:TEMP\repo.xml"
+            & curl.exe -sL --max-time 120 -o $xml 'https://dl.google.com/android/repository/repository2-3.xml'
+            $txt = Get-Content $xml -Raw
+            $m = [regex]::Match($txt, 'emulator-windows_x64-(\d+)\.zip')
+            if (-not $m.Success) { throw 'could not locate the emulator zip in the repository index' }
+            $url = "https://dl.google.com/android/repository/emulator-windows_x64-$($m.Groups[1].Value).zip"
+            Write-Host "emulator zip: $url"
+            & curl.exe -sL --max-time 900 -o "$env:TEMP\emu.zip" $url
+            [IO.Compression.ZipFile]::ExtractToDirectory("$env:TEMP\emu.zip", "$sdk\emulator")
+            $emu = Get-ChildItem $sdk -Recurse -Filter 'emulator.exe' | Select-Object -First 1
+          }
+          if (-not $emu) { throw 'emulator.exe still missing after fallback' }
+          Write-Host "emulator: $($emu.FullName)"
+          Add-Content $env:GITHUB_ENV "EMULATOR=$($emu.FullName)" -Encoding ascii
+          Add-Content $env:GITHUB_ENV "ADB=$sdk\platform-tools\adb.exe" -Encoding ascii
 
       - name: Create AVD
         shell: powershell
