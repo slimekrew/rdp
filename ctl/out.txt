@@ -1,53 +1,25 @@
 # id: lic-1797086716
-# ran: 2026-12-12 14:45:23  elapsed: 0s  host: GitHub Actions 1000000087
+# ran: 2026-12-12 14:45:43  elapsed: 20s  host: GitHub Actions 1000000089
 
-powershell.exe : At line:7 char:55
-At D:\a\_temp\12281bc2-3f2d-462c-a1de-f806675570ac.ps1:56 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -Command $body 2> ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (At line:7 char:55:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-+ [IO.Compression.ZipFile]::ExtractToDirectory($env:TEMP\clt.zip, $env: ...
-+                                                       ~
-Missing ')' in method call.
-At line:7 char:55
-+ ... IO.Compression.ZipFile]::ExtractToDirectory($env:TEMP\clt.zip, $env:T ...
-+                                                          ~~~~~~~~
-Unexpected token '\clt.zip' in expression or statement.
-At line:7 char:63
-+ ... O.Compression.ZipFile]::ExtractToDirectory($env:TEMP\clt.zip, $env:TE ...
-+                                                                 ~
-Missing argument in parameter list.
-At line:7 char:79
-+ ... ssion.ZipFile]::ExtractToDirectory($env:TEMP\clt.zip, $env:TEMP\cltx)
-+                                                                         ~
-Unexpected token ')' in expression or statement.
-At line:10 char:13
-+ $sdkm = $sdk\cmdline-tools\latest\bin\sdkmanager.bat
-+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Unexpected token '\cmdline-tools\latest\bin\sdkmanager.bat' in expression or statement.
-At line:13 char:17
-+ $env:PATH = $jdk\bin;$env:PATH
-+                 ~~~~
-Unexpected token '\bin' in expression or statement.
-At line:18 char:15
-+ $licDir = $sdk\licenses
-+               ~~~~~~~~~
-Unexpected token '\licenses' in expression or statement.
-At line:21 char:32
-+ [IO.File]::WriteAllText($licDir\android-sdk-license, $hashes)
-+                                ~
-Missing ')' in method call.
-At line:21 char:32
-+ [IO.File]::WriteAllText($licDir\android-sdk-license, $hashes)
-+                                ~~~~~~~~~~~~~~~~~~~~
-Unexpected token '\android-sdk-license' in expression or statement.
-At line:21 char:52
-+ [IO.File]::WriteAllText($licDir\android-sdk-license, $hashes)
-+                                                    ~
-Missing argument in parameter list.
-Not all parse errors were reported.  Correct the reported errors and try again.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
-    + FullyQualifiedErrorId : MissingEndParenthesisInMethodCall
- 
+sdkmanager: True
+--- A: license file with LF ---
+wrote: 164 bytes
+--- B: install emulator only ---
+[=====================                  ] 55% Unzipping... emulator/resources/To
+[=====================                  ] 55% Unzipping... emulator/resources/ma
+[=====================                  ] 55% Unzipping... emulator/resources/sk
+[=======================================] 100% Unzipping... emulator/resources/s
+
+
+emulator.exe: True
+--- C: arm64 sysimg ---
+---------------------------------------
+Accept? (y/N): Skipping following packages as the license is not accepted:
+Google APIs ARM 64 v8a System Image
+The following packages can not be installed since their licenses or those of the packages they depend on were not accepted:
+  system-images;android-30;google_apis;arm64-v8a
+Continue installing the remaining packages? (y/N): 
+sysimg dir: False
+--- D: licenses dir ---
+  android-sdk-license 164
+home licenses: False
