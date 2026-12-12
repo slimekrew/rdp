@@ -72,27 +72,44 @@ jobs:
           API: ${{ inputs.api }}
         run: |
           $ErrorActionPreference = 'Continue'
-          $pkg = "system-images;android-$env:API;google_apis;arm64-v8a"
+          $pkg = "system-images;android-$env:API;default;arm64-v8a"
           Write-Host "package: $pkg"
           # each license prompt needs its own line of 'y'; piped one-per-line
-          # sdkmanager --licenses wants a TTY, so the interactive accept never
-          # lands in CI. Write the accepted-hash files it would have produced.
+          # sdkmanager --licenses wants a TTY, and it hashes the license text.
+          # Set-Content writes CRLF and the hash check fails, so write LF only.
           $licDir = "$env:ANDROID_SDK_ROOT\licenses"
           New-Item -ItemType Directory -Force -Path $licDir | Out-Null
-          $hashes = @(
-            '24333f8a63b6825ea9c5514f83c2829b004d1fee',
-            '8933bad161af4178b1185d1a37fbf41ea5269c55',
-            'd56f5187479451eabf01fb78af6dfcb131a6481e',
-            '84831b9409646a918e30573bab4c9c91346d8abd'
-          )
-          foreach ($name in @('android-sdk-license','android-sdk-preview-license','android-googletv-license','android-sdk-arm-dbt-license')) {
-            Set-Content -Path (Join-Path $licDir $name) -Value ($hashes -join "`n") -Encoding ascii
+          $body = "24333f8a63b6825ea9c5514f83c2829b004d1fee`n8933bad161af4178b1185d1a37fbf41ea5269c55`nd56f5187479451eabf01fb78af6dfcb131a6481e`n84831b9409646a918e30573bab4c9c91346d8abd`n"
+          foreach ($n in @('android-sdk-license','android-sdk-preview-license','android-googletv-license')) {
+            [IO.File]::WriteAllText((Join-Path $licDir $n), $body)
           }
           Write-Host "license files: $((Get-ChildItem $licDir).Count)"
           & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 18
           Write-Host "exit: $LASTEXITCODE"
           if (-not (Test-Path "$env:ANDROID_SDK_ROOT\emulator\emulator.exe")) { throw 'emulator.exe not installed' }
-          Get-ChildItem "$env:ANDROID_SDK_ROOT\system-images\android-$env:API\google_apis\arm64-v8a" | Select-Object Name, Length
+
+          # The arm64 image is a plain zip on dl.google.com. Taking it directly
+          # sidesteps the per-package licence prompt, which no CI run can answer.
+          $imgDir = "$env:ANDROID_SDK_ROOT\system-images\android-$env:API\default\arm64-v8a"
+          if (-not (Test-Path "$imgDir\system.img")) {
+            $zip = "$env:TEMP\sysimg.zip"
+            $apiZip = "arm64-v8a-$env:API"
+            $candidates = @("$apiZip`_r03.zip", "$apiZip`_r02.zip", "$apiZip`_r01.zip")
+            $ok = $false
+            foreach ($c in $candidates) {
+              Write-Host "try image $c"
+              & curl.exe -sL --max-time 900 -o $zip "https://dl.google.com/android/repository/$c"
+              if ((Get-Item $zip).Length -gt 100MB -and ((& curl.exe -s -o NUL -w '%{http_code}' "https://dl.google.com/android/repository/$c") -eq '200')) {
+                $ok = $true; break
+              }
+            }
+            if (-not $ok) { throw 'could not fetch an arm64 system image zip' }
+            New-Item -ItemType Directory -Force -Path $imgDir | Out-Null
+            Add-Type -AssemblyName System.IO.Compression.FileSystem
+            [IO.Compression.ZipFile]::ExtractToDirectory($zip, $imgDir)
+            Write-Host "image: $((Get-ChildItem $imgDir | Measure-Object -Sum Length).Sum / 1MB) MB"
+          }
+          Get-ChildItem $imgDir | Select-Object Name, Length
 
       - name: Create AVD
         shell: powershell
@@ -101,7 +118,7 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $avdmanager = (Get-ChildItem "$env:ANDROID_SDK_ROOT\cmdline-tools" -Recurse -Filter avdmanager.bat | Select-Object -First 1).FullName
-          'no' | & $avdmanager create avd -n mlbb -k "system-images;android-$env:API;google_apis;arm64-v8a" -d pixel_5 --force 2>&1
+          'no' | & $avdmanager create avd -n mlbb -k "system-images;android-$env:API;default;arm64-v8a" -d pixel_5 --force 2>&1
           $cfg = "$env:USERPROFILE\.android\avd\mlbb.avd\config.ini"
           if (-not (Test-Path $cfg)) { throw 'avd config not created' }
           Add-Content $cfg "hw.ramSize=4096"
