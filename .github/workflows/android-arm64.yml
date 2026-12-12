@@ -1,0 +1,150 @@
+name: android arm64 (TCG, no virt)
+
+# Every consumer emulator (BlueStacks, LDPlayer, MEmu, Nox, Genymotion) is a
+# hypervisor front-end: BlueStacks ships a QEMU fork in HD-Player.exe and refuses
+# to start unless VT-x is exposed to the guest. GitHub-hosted VMs are themselves
+# Hyper-V guests with nested virtualisation disabled, so none of them boot here.
+#
+# What is left is TCG - QEMU doing software CPU emulation. Slow, but it is the
+# only way to get arm64 Android on an x86 host without VT-x, and arm64 is what
+# MLBB needs.
+
+on:
+  workflow_dispatch:
+    inputs:
+      api:
+        description: 'system image api level (30, 31, 33)'
+        required: false
+        default: '30'
+      apk_url:
+        description: 'optional apk to install + launch once booted'
+        required: false
+        default: ''
+
+jobs:
+  boot:
+    runs-on: windows-2022
+    timeout-minutes: 340
+    steps:
+      - name: SDK
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $sdk = 'C:\android'
+          New-Item -ItemType Directory -Force -Path $sdk | Out-Null
+          Invoke-WebRequest -Uri 'https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip' -OutFile "$env:TEMP\clt.zip"
+          Expand-Archive "$env:TEMP\clt.zip" -DestinationPath "$env:TEMP\clt" -Force
+          New-Item -ItemType Directory -Force -Path "$sdk\cmdline-tools" | Out-Null
+          Move-Item "$env:TEMP\clt\cmdline-tools" "$sdk\cmdline-tools\latest" -Force
+          $sdkm = (Get-ChildItem "$sdk\cmdline-tools\latest" -Recurse -Filter sdkmanager.bat | Select-Object -First 1).FullName
+          if (-not $sdkm) { throw 'sdkmanager.bat missing after unpack' }
+          Write-Host "sdkmanager: $sdkm"
+          Add-Content $env:GITHUB_ENV "ANDROID_SDK_ROOT=$sdk" -Encoding ascii
+          Add-Content $env:GITHUB_ENV "ANDROID_HOME=$sdk" -Encoding ascii
+          Add-Content $env:GITHUB_ENV "SDKMANAGER=$sdkm" -Encoding ascii
+
+      - name: Install emulator + arm64 image
+        shell: powershell
+        env:
+          API: ${{ inputs.api }}
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $pkg = "system-images;android-$env:API;google_apis;arm64-v8a"
+          Write-Host "package: $pkg"
+          'y' * 20 | Out-File -FilePath "$env:TEMP\yes.txt" -Encoding ascii
+          Get-Content "$env:TEMP\yes.txt" | & $env:SDKMANAGER --sdk_root=$env:ANDROID_SDK_ROOT "platform-tools" "emulator" $pkg 2>&1 | Select-Object -Last 25
+          Write-Host "exit: $LASTEXITCODE"
+          if (-not (Test-Path "$env:ANDROID_SDK_ROOT\emulator\emulator.exe")) { throw 'emulator.exe not installed' }
+          Get-ChildItem "$env:ANDROID_SDK_ROOT\system-images\android-$env:API\google_apis\arm64-v8a" | Select-Object Name, Length
+
+      - name: Create AVD
+        shell: powershell
+        env:
+          API: ${{ inputs.api }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $avdmanager = (Get-ChildItem "$env:ANDROID_SDK_ROOT\cmdline-tools" -Recurse -Filter avdmanager.bat | Select-Object -First 1).FullName
+          'no' | & $avdmanager create avd -n mlbb -k "system-images;android-$env:API;google_apis;arm64-v8a" -d pixel_5 --force 2>&1
+          $cfg = "$env:USERPROFILE\.android\avd\mlbb.avd\config.ini"
+          if (-not (Test-Path $cfg)) { throw 'avd config not created' }
+          Add-Content $cfg "hw.ramSize=4096"
+          Add-Content $cfg "hw.cpu.ncore=4"
+          Add-Content $cfg "hw.gpu.enabled=yes"
+          Add-Content $cfg "hw.gpu.mode=swiftshader_indirect"
+          Add-Content $cfg "disk.dataPartition.size=8G"
+          Get-Content $cfg
+
+      - name: Boot with TCG
+        shell: powershell
+        run: |
+          # accel off forces pure software emulation; there is no VT-x here.
+          $emu = "$env:ANDROID_SDK_ROOT\emulator\emulator.exe"
+          $args = @(
+            '-avd','mlbb','-no-window','-no-audio','-no-snapshot','-no-boot-anim',
+            '-accel','off','-gpu','swiftshader_indirect','-memory','4096','-cores','4',
+            '-netdelay','none','-netspeed','full','-wipe-data','-verbose'
+          )
+          Write-Host "launch: $emu $($args -join ' ')"
+          $p = Start-Process -FilePath $emu -ArgumentList $args -RedirectStandardOutput "$env:TEMP\emu.log" `
+                 -RedirectStandardError "$env:TEMP\emu.err" -PassThru -NoNewWindow
+          Write-Host "pid: $($p.Id)"
+          Start-Sleep -Seconds 45
+          if ($p.HasExited) {
+            Write-Host "::warning::emulator exited immediately, code $($p.ExitCode)"
+            Get-Content "$env:TEMP\emu.err" -ErrorAction SilentlyContinue | Select-Object -Last 25
+            Get-Content "$env:TEMP\emu.log" -ErrorAction SilentlyContinue | Select-Object -Last 25
+            throw "emulator refused to run (exit $($p.ExitCode)) - see log above"
+          }
+          Write-Host 'emulator process alive, polling for boot'
+          Add-Content $env:GITHUB_ENV "EMUPID=$($p.Id)" -Encoding ascii
+
+      - name: Wait for boot
+        shell: powershell
+        run: |
+          $adb = "$env:ANDROID_SDK_ROOT\platform-tools\adb.exe"
+          & $adb start-server 2>&1 | Out-Null
+          & $adb connect localhost:5554 2>&1 | Out-Null
+          $booted = $false
+          for ($i = 1; $i -le 110; $i++) {
+            $dev = (& $adb devices 2>$null) -join ' '
+            $bc = (& $adb -s emulator-5554 shell getprop sys.boot_completed 2>$null) -join ''
+            Write-Host "[$i] $dev | boot=$bc"
+            if ($bc -match '1') { $booted = $true; break }
+            Start-Sleep -Seconds 15
+          }
+          if (-not $booted) {
+            Write-Host '::warning::never booted'
+            Get-Content "$env:TEMP\emu.err" -ErrorAction SilentlyContinue | Select-Object -Last 30
+            Get-Content "$env:TEMP\emu.log" -ErrorAction SilentlyContinue | Select-Object -Last 30
+            throw 'arm64 TCG boot did not complete inside the budget'
+          }
+          & $adb -s emulator-5554 shell getprop ro.product.cpu.abi
+          & $adb -s emulator-5554 shell getprop ro.build.version.release
+
+      - name: Screenshot + install target
+        if: always()
+        shell: powershell
+        run: |
+          $adb = "$env:ANDROID_SDK_ROOT\platform-tools\adb.exe"
+          New-Item -ItemType Directory -Force -Path "$env:TEMP\out" | Out-Null
+          & $adb -s emulator-5554 exec-out screencap -p > "$env:TEMP\out\boot.png" 2>$null
+          if ((Get-Item "$env:TEMP\out\boot.png" -ErrorAction SilentlyContinue).Length -gt 1000) { Write-Host 'got a screenshot' }
+          if ('${{ inputs.apk_url }}' -ne '') {
+            Invoke-WebRequest -Uri '${{ inputs.apk_url }}' -OutFile "$env:TEMP\target.apk" -TimeoutSec 900
+            & $adb -s emulator-5554 install -r -d "$env:TEMP\target.apk" 2>&1 | Select-Object -Last 5
+            & $adb -s emulator-5554 shell monkey -p com.mobile.legends -c android.intent.category.LAUNCHER 1 2>&1 | Select-Object -Last 3
+            Start-Sleep -Seconds 120
+            & $adb -s emulator-5554 exec-out screencap -p > "$env:TEMP\out\game.png" 2>$null
+            & $adb -s emulator-5554 logcat -d -t 400 2>$null | Out-File "$env:TEMP\out\logcat.txt"
+          }
+
+      - name: Upload
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: arm64-tcg
+          path: |
+            ${{ runner.temp }}/out
+            ${{ runner.temp }}/emu.log
+            ${{ runner.temp }}/emu.err
+          retention-days: 7
