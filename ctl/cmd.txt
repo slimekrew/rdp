@@ -1,19 +1,11 @@
-# id: probe-1797081897
+# id: probe-1797081986
 $ua = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
-$pages = @(
- 'https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/apk',
- 'https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/download/xapk',
- 'https://apkcombo.com/mobile-legends-bang-bang/com.mobile.legends/'
-)
-foreach ($p in $pages) {
-  try {
-    $r = Invoke-WebRequest -Uri $p -UserAgent $ua -TimeoutSec 40 -UseBasicParsing
-    Write-Output ('---- ' + $p + '  len=' + $r.Content.Length)
-    $m = [regex]::Matches($r.Content, 'https://[a-z0-9.-]*apkcombo[^"''\s<>]*') | ForEach-Object { $_.Value } | Select-Object -Unique
-    foreach ($x in ($m | Select-Object -First 12)) { Write-Output ('  ' + $x) }
-    $v = [regex]::Matches($r.Content, '"[^"]*version[^"]*"\s*:\s*"[^"]*"') | Select-Object -First 5
-    foreach ($x in $v) { Write-Output ('  v: ' + $x.Value) }
-  } catch {
-    Write-Output ('---- ' + $p + '  ERR ' + $_.Exception.Message)
-  }
+$p = 'https://apkcombo.com/mobile-legends/com.mobile.legends/download/apk'
+$r = Invoke-WebRequest -Uri $p -UserAgent $ua -TimeoutSec 60 -UseBasicParsing
+Write-Output ('len=' + $r.Content.Length)
+Write-Output ('links=' + $r.Links.Count)
+foreach ($l in $r.Links) {
+  if ($l.href -match 'apk|xapk|download|ecp|zip') { Write-Output ('H ' + $l.href) }
 }
+$m = [regex]::Matches($r.Content, 'data-[a-z-]*=..[^\"..]{6,200}')
+foreach ($x in ($m | Select-Object -First 20)) { Write-Output ('A ' + $x.Value) }
