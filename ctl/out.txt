@@ -1,40 +1,4 @@
-# id: 948c8518
-# ran: 2026-12-14 05:47:21  elapsed: 0s  host: GitHub Actions 1000000105
+# id: 8ba40d82
+# ran: 2026-12-14 05:47:56  elapsed: 3s  host: GitHub Actions 1000000105
 
-powershell.exe : python.exe : Traceback (most recent call last):
-At D:\a\_temp\e2c20986-66c3-4edf-b619-4fa4e870ec7c.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-At D:\a\_temp\order.ps1:4 char:1
-+ & 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe' -u $py 2 ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_js_sinks_py.py", line 14, in <module>
-    html = get("/")
-           ^^^^^^^^
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_js_sinks_py.py", line 10, in get
-    with urllib.request.urlopen(r, timeout=30, context=CTX) as resp:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\urllib\request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\urllib\request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\urllib\request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\urllib\request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\urllib\request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\urllib\request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+assets: 0
