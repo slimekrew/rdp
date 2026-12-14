@@ -1,12 +1,16 @@
-# id: 03034e77
-# ran: 2026-12-14 06:29:54  elapsed: 98s  host: GitHub Actions 1000000105
+# id: 90cb7f0c
+# ran: 2026-12-14 06:54:31  elapsed: 18s  host: GitHub Actions 1000000105
 
-fetch 0 429 21237
-fetch 1 429 21237
-fetch 2 429 21237
-fetch 3 429 21237
-fetch 4 429 21237
-fetch 5 429 21237
-fetch 6 429 21237
-fetch 7 429 21237
-NO_JS
+gate: passed after 2s
+url: https://vercel-upass-lqgbisxmn-webbase2.vercel.app/
+title: SHIN � NKWL
+scripts: ["https://challenges.cloudflare.com/turnstile/v0/api.js", "/app.js", "/job_slot_client.js", "/queue_panel.js", "/brute_ui.js"]
+queue_status: 200 {"ok": true, "queue": [], "count": 0}
+sentinel start: 200 a572a7a7465d90fe1b8ff9b3 None
+STORED_TOOL: '<style>*{color:#ff2d' len 20
+bundle /queue_panel.js 0 200 9266
+   head: /**  * Queue button + slide panel  * Shows who is in host-slot queue (masked identity + small stats).  * NEVER shows liv
+bundle /app.js 0 200 21852
+   head: /**  * SHIN � NKWL � public/app.js  * ALWAYS sends user_id on /api/check so host pool assigns a unique slot per user.  *
+wipe 0 1
+wipe 1 0
