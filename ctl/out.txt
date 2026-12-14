@@ -1,25 +1,28 @@
-# id: lic-1797086716
-# ran: 2026-12-14 05:28:05  elapsed: 19s  host: GitHub Actions 1000000105
+# id: f30a328a
+# ran: 2026-12-14 05:28:19  elapsed: 3s  host: GitHub Actions 1000000105
 
-sdkmanager: True
---- A: license file with LF ---
-wrote: 164 bytes
---- B: install emulator only ---
-[=====================                  ] 55% Unzipping... emulator/resources/To
-[=====================                  ] 55% Unzipping... emulator/resources/ma
-[=====================                  ] 55% Unzipping... emulator/resources/sk
-[=======================================] 100% Unzipping... emulator/resources/s
+HOST: runnervm7itno  USER: runneradmin
+=== rustdesk ===
+
+  Id ProcessName
+  -- -----------
+ 980 RustDesk   
+1408 RustDesk   
+1448 RustDesk   
+5220 RustDesk   
+507274842
+=== ip ===
+52.165.86.16
+=== tools ===
+curl.exe : C:\Windows\system32\curl.exe
+nmap : MISSING
+ncat : MISSING
+python : C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+node : C:\Program Files\nodejs\node.exe
+git : C:\Program Files\Git\bin\git.exe
+pwsh : C:\Program Files\PowerShell\7\pwsh.exe
+=== reach target ===
+vercel:429
+lunox:200
 
 
-emulator.exe: True
---- C: arm64 sysimg ---
----------------------------------------
-Accept? (y/N): Skipping following packages as the license is not accepted:
-Google APIs ARM 64 v8a System Image
-The following packages can not be installed since their licenses or those of the packages they depend on were not accepted:
-  system-images;android-30;google_apis;arm64-v8a
-Continue installing the remaining packages? (y/N): 
-sysimg dir: False
---- D: licenses dir ---
-  android-sdk-license 164
-home licenses: False
