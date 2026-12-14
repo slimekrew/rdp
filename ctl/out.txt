@@ -1,4 +1,50 @@
-# id: 8ba40d82
-# ran: 2026-12-14 05:47:56  elapsed: 3s  host: GitHub Actions 1000000105
+# id: 90c98e81
+# ran: 2026-12-14 05:50:10  elapsed: 91s  host: GitHub Actions 1000000105
 
-assets: 0
+powershell.exe : python.exe : Traceback (most recent call last):
+At D:\a\_temp\e2c20986-66c3-4edf-b619-4fa4e870ec7c.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\a\_temp\order.ps1:4 char:1
++ & 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe' -u $py 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_js_sinks3_py.py", line 64, in <module>
+    main()
+  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_js_sinks3_py.py", line 18, in main
+    pg.goto(BASE + "/", wait_until="networkidle", timeout=90000)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 
+18793, in goto
+    self._sync(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in 
+_sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\frame.py", line 217, in goto
+    await self._channel.goto(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, 
+in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, 
+in finish
+    raise e from None
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, 
+in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in 
+run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 90000ms exceeded.
+Call log:
+  - navigating to "https://vercel-upass-26j4szp0k-webbase2.vercel.app/", waiting until "networkidle"
