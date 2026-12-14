@@ -1,11 +1,8 @@
-# id: baa252f3
-# ran: 2026-12-14 06:56:04  elapsed: 61s  host: GitHub Actions 1000000105
+# id: 866618d5
+# ran: 2026-12-14 06:58:10  elapsed: 72s  host: GitHub Actions 1000000105
 
-==================== /queue_panel.js 429 21237
-   2| </style></head><body data-astro-cid-4wdtffzm><div id="root" class="container" data-astro-cid-4wdtffzm><main data-astro-cid-4wdtffzm><div class="spinner" data-astro-cid-ijmsm3te><svg width="24" height=
-==================== /app.js 429 21237
-   2| </style></head><body data-astro-cid-4wdtffzm><div id="root" class="container" data-astro-cid-4wdtffzm><main data-astro-cid-4wdtffzm><div class="spinner" data-astro-cid-ijmsm3te><svg width="24" height=
-==================== /brute_ui.js 429 21237
-   2| </style></head><body data-astro-cid-4wdtffzm><div id="root" class="container" data-astro-cid-4wdtffzm><main data-astro-cid-4wdtffzm><div class="spinner" data-astro-cid-ijmsm3te><svg width="24" height=
-==================== /job_slot_client.js 429 21237
-   2| </style></head><body data-astro-cid-4wdtffzm><div id="root" class="container" data-astro-cid-4wdtffzm><main data-astro-cid-4wdtffzm><div class="spinner" data-astro-cid-ijmsm3te><svg width="24" height=
+captured: {}
+MISSING /queue_panel.js
+MISSING /app.js
+MISSING /brute_ui.js
+MISSING /job_slot_client.js
