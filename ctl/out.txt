@@ -1,8 +1,14 @@
-# id: 866618d5
-# ran: 2026-12-14 06:58:10  elapsed: 72s  host: GitHub Actions 1000000105
+# id: 2940eb39
+# ran: 2026-12-14 06:59:52  elapsed: 69s  host: GitHub Actions 1000000105
 
-captured: {}
-MISSING /queue_panel.js
-MISSING /app.js
-MISSING /brute_ui.js
-MISSING /job_slot_client.js
+frames: 1
+cookies: []
+storage: []
+(429, 'https://vercel-upass-lqgbisxmn-webbase2.vercel.app/')
+('NAV', 'https://vercel-upass-lqgbisxmn-webbase2.vercel.app/')
+(200, 'https://vercel-upass-lqgbisxmn-webbase2.vercel.app/.well-known/vercel/security/static/challenge.v2.min.js')
+(200, 'https://vercel-upass-lqgbisxmn-webbase2.vercel.app/.well-known/vercel/security/static/challenge.v2.wasm')
+(200, 'blob:https://vercel-upass-lqgbisxmn-webbase2.vercel.app/d08ce706-74ff-4dbc-8e16-c47060cfa5e8')
+(200, 'blob:https://vercel-upass-lqgbisxmn-webbase2.vercel.app/d08ce706-74ff-4dbc-8e16-c47060cfa5e8')
+(200, 'blob:https://vercel-upass-lqgbisxmn-webbase2.vercel.app/d08ce706-74ff-4dbc-8e16-c47060cfa5e8')
+(708, 'https://vercel-upass-lqgbisxmn-webbase2.vercel.app/.well-known/vercel/security/request-challenge')
