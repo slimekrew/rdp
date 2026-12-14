@@ -1,36 +1,17 @@
-# id: lic-1797086716
+# id: f30a328a
 $ErrorActionPreference = 'Continue'
-$sdk = 'C:\sdktest'
-Remove-Item $sdk -Recurse -Force -ErrorAction SilentlyContinue
-New-Item -ItemType Directory -Force -Path $sdk | Out-Null
-& curl.exe -sL --max-time 300 -o "$env:TEMP\clt.zip" 'https://dl.google.com/android/repository/commandlinetools-win-11076708_latest.zip'
-Add-Type -AssemblyName System.IO.Compression.FileSystem
-[IO.Compression.ZipFile]::ExtractToDirectory("$env:TEMP\clt.zip", "$env:TEMP\cltx")
-New-Item -ItemType Directory -Force -Path "$sdk\cmdline-tools" | Out-Null
-Move-Item "$env:TEMP\cltx\cmdline-tools" "$sdk\cmdline-tools\latest" -Force
-$sdkm = "$sdk\cmdline-tools\latest\bin\sdkmanager.bat"
-$jdk = 'C:\hostedtoolcache\windows\Java_Temurin-Hotspot_jdk\21.0.13-100000002.0\x64'
-$env:JAVA_HOME = $jdk
-$env:PATH = "$jdk\bin;$env:PATH"
-$env:ANDROID_SDK_ROOT = $sdk
-Write-Output ('sdkmanager: ' + (Test-Path $sdkm))
+Write-Output "HOST: $env:COMPUTERNAME  USER: $env:USERNAME"
+Write-Output "=== rustdesk ==="
+Get-Process rustdesk -ErrorAction SilentlyContinue | Select-Object Id,ProcessName
+& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>&1 | Select-Object -First 1
+Write-Output "=== ip ==="
+(Invoke-RestMethod -Uri 'https://api.ipify.org?format=json' -TimeoutSec 20).ip
+Write-Output "=== tools ==="
+foreach ($t in @('curl.exe','nmap','ncat','python','node','git','pwsh')) {
+  $c = Get-Command $t -ErrorAction SilentlyContinue
+  Write-Output ("$t : " + $(if($c){$c.Source}else{'MISSING'}))
+}
+Write-Output "=== reach target ==="
+curl.exe -s -o NUL -w "vercel:%{http_code}\n" --max-time 25 'https://vercel-upass-26j4szp0k-webbase2.vercel.app/'
+curl.exe -s -o NUL -w "lunox:%{http_code}\n" --max-time 25 'https://lunoxcreativemedia.com/'
 
-Write-Output '--- A: license file with LF ---'
-$licDir = "$sdk\licenses"
-New-Item -ItemType Directory -Force -Path $licDir | Out-Null
-$hashes = "24333f8a63b6825ea9c5514f83c2829b004d1fee`n8933bad161af4178b1185d1a37fbf41ea5269c55`nd56f5187479451eabf01fb78af6dfcb131a6481e`n84831b9409646a918e30573bab4c9c91346d8abd`n"
-[IO.File]::WriteAllText("$licDir\android-sdk-license", $hashes)
-Write-Output ('wrote: ' + (Get-Item "$licDir\android-sdk-license").Length + ' bytes')
-
-Write-Output '--- B: install emulator only ---'
-& $sdkm --sdk_root=$sdk 'emulator' 2>&1 | Select-Object -Last 6
-Write-Output ('emulator.exe: ' + (Test-Path "$sdk\emulator\emulator.exe"))
-
-Write-Output '--- C: arm64 sysimg ---'
-& $sdkm --sdk_root=$sdk 'platform-tools' 'system-images;android-30;google_apis;arm64-v8a' 2>&1 | Select-Object -Last 6
-Write-Output ('sysimg dir: ' + (Test-Path "$sdk\system-images\android-30\google_apis\arm64-v8a"))
-
-Write-Output '--- D: licenses dir ---'
-Get-ChildItem $licDir | ForEach-Object { Write-Output ('  ' + $_.Name + ' ' + $_.Length) }
-Write-Output ('home licenses: ' + (Test-Path "$env:USERPROFILE\.android\licenses"))
-Get-ChildItem "$env:USERPROFILE\.android\licenses" -ErrorAction SilentlyContinue | ForEach-Object { Write-Output ('  home: ' + $_.Name) }
