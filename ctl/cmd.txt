@@ -1,17 +1,9 @@
-# id: f30a328a
+# id: ce8494f8
 $ErrorActionPreference = 'Continue'
-Write-Output "HOST: $env:COMPUTERNAME  USER: $env:USERNAME"
-Write-Output "=== rustdesk ==="
-Get-Process rustdesk -ErrorAction SilentlyContinue | Select-Object Id,ProcessName
-& 'C:\Program Files\RustDesk\rustdesk.exe' --get-id 2>&1 | Select-Object -First 1
-Write-Output "=== ip ==="
-(Invoke-RestMethod -Uri 'https://api.ipify.org?format=json' -TimeoutSec 20).ip
-Write-Output "=== tools ==="
-foreach ($t in @('curl.exe','nmap','ncat','python','node','git','pwsh')) {
-  $c = Get-Command $t -ErrorAction SilentlyContinue
-  Write-Output ("$t : " + $(if($c){$c.Source}else{'MISSING'}))
-}
-Write-Output "=== reach target ==="
-curl.exe -s -o NUL -w "vercel:%{http_code}\n" --max-time 25 'https://vercel-upass-26j4szp0k-webbase2.vercel.app/'
-curl.exe -s -o NUL -w "lunox:%{http_code}\n" --max-time 25 'https://lunoxcreativemedia.com/'
+Write-Output "=== lunox headers ==="
+curl.exe -s -k -D - -o NUL --max-time 30 'https://lunoxcreativemedia.com/'
+Write-Output "=== robots ==="
+curl.exe -s -k --max-time 20 'https://lunoxcreativemedia.com/robots.txt'
+Write-Output "=== dns ==="
+Resolve-DnsName lunoxcreativemedia.com -ErrorAction SilentlyContinue | Select-Object Name,Type,IPAddress,NameHost | Format-Table -AutoSize | Out-String
 
