@@ -1,64 +1,17 @@
-# id: 2efabd7c
-# ran: 2026-12-14 06:15:15  elapsed: 54s  host: GitHub Actions 1000000105
+# id: 8f2ed097
+# ran: 2026-12-14 06:17:14  elapsed: 24s  host: GitHub Actions 1000000105
 
-styles: [
- {
-  "i": 0,
-  "len": 3219,
-  "rules": 19,
-  "head": ".spinner[data-astro-cid-ijmsm3te]{flex-direction:column;justify-content:center;align-items:center;display:flex}.spinner-circle[data-astro-cid-ijmsm3te]{transform-origin:50%;animation:1s step-start infinite spinner-circle-animate}rect[data-astro-cid-ijmsm3te]{f"
- }
-]
-powershell.exe : python.exe : Traceback (most recent call last):
-At D:\a\_temp\e2c20986-66c3-4edf-b619-4fa4e870ec7c.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-At D:\a\_temp\order.ps1:4 char:1
-+ & 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe' -u $py 2 ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_css_probe_py.py", line 44, in <module>
-    main()
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_css_probe_py.py", line 38, in main
-    print("panelLen:", pg.evaluate("document.getElementById('upass-q-body').innerHTML.length"))
-                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 
-17106, in evaluate
-    self._sync(
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in 
-_sync
-    return task.result()
-           ^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\page.py", line 895, in 
-evaluate
-    return await self._main_frame.evaluate(expression=expression, arg=arg)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\frame.py", line 380, in 
-evaluate
-    result = await self._channel.evaluateExpression(
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, 
-in _mapped
-    return mapper(await awaitable)
-                  ^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, 
-in finish
-    raise e from None
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, 
-in finish
-    result = await zone.run_async(lambda: awaitable)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in 
-run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.Error: Page.evaluate: TypeError: Cannot read properties of null (reading 'innerHTML')
-    at eval (eval at evaluate (:377:30), <anonymous>:1:40)
-    at eval (<anonymous>)
-    at UtilityScript.evaluate (<anonymous>:377:30)
-    at UtilityScript.<anonymous> (<anonymous>:1:47)
+wipe 0 0
+
+--- does job_start echo a client status? ---
+start 200 1424a94f117b21317925fb6e None
+FULL ROW: {"position": 1, "job_id": "1424a94f117b21317925fb6e", "tool": "check", "status": "running", "telegram_id": "1***1", "email": "", "user": "89900000\u2026", "stats": {"checked": 0, "hits": 0, "invalid": 0, "twofa": 0, "errors": 0}, "host_slot": "S1"}
+
+--- does job_heartbeat carry a status? ---
+hb 200 {'ok': True, 'job_id': '1424a94f117b21317925fb6e'}
+AFTER HB: {"position": 1, "job_id": "1424a94f117b21317925fb6e", "tool": "check", "status": "running", "telegram_id": "1***1", "email": "", "user": "89900000\u2026", "stats": {"checked": 0, "hits": 0, "invalid": 0, "twofa": 0, "errors": 0}, "host_slot": "S1"}
+
+meta tags: []
+url before: https://vercel-upass-26j4szp0k-webbase2.vercel.app/
+url after: https://vercel-upass-26j4szp0k-webbase2.vercel.app/
+panel: <div class="card"><div class="pos">#1 � check � running</div><div class="who">TG 1***1</div><div class="stats"><span>checked 0</span><span>H 0</span><span>X 0</span><span>2FA 0</span><span>err 0</span></div></div>
