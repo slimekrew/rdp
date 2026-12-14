@@ -1,20 +1,18 @@
-# id: 6c146dc6
-# ran: 2026-12-14 05:51:27  elapsed: 7s  host: GitHub Actions 1000000105
+# id: 69f2d39f
+# ran: 2026-12-14 05:53:04  elapsed: 46s  host: GitHub Actions 1000000105
 
-scripts: ["https://challenges.cloudflare.com/turnstile/v0/api.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/app.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/job_slot_client.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/queue_panel.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/brute_ui.js"]
-res: ["https://challenges.cloudflare.com/turnstile/v0/api.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/app.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/job_slot_client.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/queue_panel.js", "https://vercel-upass-26j4szp0k-webbase2.vercel.app/brute_ui.js"]
-FETCH /app.js 200 18500 /**  * SHIN � NKWL � public/app.js  * ALWAYS sends user_id o
-FETCH /queue_panel.js 200 8013 /**  * Queue button + slide panel  * Shows who is in host-sl
-FETCH /job_slot_client.js 200 1129 /**  * STRICT host slot client helpers.  * Bulk flow:  *   1
-FETCH /brute_ui.js 200 4250 /**  * Device brute � uses #toolBrute panel only (nav "Devic
-FETCH /styles.css 200 8373  :root {   --bg: #070b12;   --card: rgba(18, 26, 40, 0.82); 
-
-===== /app.js =====
-  ... "tsWidget");     if (!el) return;     if (!window.turnstile || typeof window.turnstile.render !== "function") {       setTimeout(renderTurnstile, 400);       return;     }     // already rendered     if (el.getAttribute("data-rendered") === "1") return;     try {       // clear empty shell       el.innerHTML = "";       _tsWidgetId = window.turnstile.render(el, {         sitekey: el.getAttribute("data-sitekey") || TURNSTILE_SITEKEY,         theme: "dark",         size: "flexible",         callback: function () {},       });       el.setAttribute("data-rendered", "1");     } catch (e) {       c
-
-===== /queue_panel.js =====
-  ... }";     document.head.appendChild(s);   }    function el(tag, attrs, html) {     var n = document.createElement(tag);     if (attrs) Object.keys(attrs).forEach(function (k) {       if (k === "className") n.className = attrs[k];       else n.setAttribute(k, attrs[k]);     });     if (html != null) n.innerHTML = html;     return n;   }    function ensureDom() {     css();     if (!document.getElementById("upass-q-btn")) {       var btn = el("button", { id: "upass-q-btn", type: "button" }, "Queue <span class=\"badge\" id=\"upass-q-count\">0</span>");       btn.addEventListener("click", toggle);  
-  ... ment.getElementById("upass-q-mask")) {       var mask = el("div", { id: "upass-q-mask" });       mask.addEventListener("click", close);       document.body.appendChild(mask);     }     if (!document.getElementById("upass-q-panel")) {       var panel = el("div", { id: "upass-q-panel" });       panel.innerHTML =         "<header><h3>SERVER QUEUE</h3><button type=\"button\" id=\"upass-q-x\" aria-label=\"close\">�</button></header>" +         "<div id=\"upass-q-body\"><div class=\"empty\">Loading�</div></div>" +         "<div id=\"upass-q-foot\">Live slot queue � walang live logs � auto refresh</d
-  ...    function render(list) {     var body = document.getElementById("upass-q-body");     var badge = document.getElementById("upass-q-count");     if (!body) return;     var arr = Array.isArray(list) ? list : [];     if (badge) badge.textContent = String(arr.length);     if (!arr.length) {       body.innerHTML = '<div class="empty">Walang active check sa queue.<br>Kapag may nag-Start check, lalabas dito (lahat makakakita).</div>';       return;     }     body.innerHTML = arr       .map(function (it, i) {         var st = it.stats || {};         var pos = it.position != null ? it.position : i + 1
-  ... ;     var arr = Array.isArray(list) ? list : [];     if (badge) badge.textContent = String(arr.length);     if (!arr.length) {       body.innerHTML = '<div class="empty">Walang active check sa queue.<br>Kapag may nag-Start check, lalabas dito (lahat makakakita).</div>';       return;     }     body.innerHTML = arr       .map(function (it, i) {         var st = it.stats || {};         var pos = it.position != null ? it.position : i + 1;         return (           '<div class="card">' +           '<div class="pos">#' + pos + " � " + (it.tool || "check") + " � " + (it.status || "running") + "</di
-  ... gify({ action: "queue_status" }),         cache: "no-store",       });       var j = await r.json().catch(function () {         return {};       });       render((j && j.queue) || []);     } catch (e) {       var body = document.getElementById("upass-q-body");       if (body && open) {         body.innerHTML = '<div class="empty">Hindi ma-load ang queue.<br>Subukan ulit.</div>';       }     }   }    function shouldShowQueue() {     var main = document.getElementById("main");     if (main && main.classList.contains("hidden")) return false;     var splash = document.getElementById("splash");    
+job: 29de15082d71c6d2efac6f24
+baseline tool: 'probe'
+job_heartbeat  -> 200 {'ok': True, 'job_id': '29de15082d71c6d2efac6f24'}
+                  tool now = 'probe'
+job_heartbeat  -> 200 {'ok': True, 'job_id': '29de15082d71c6d2efac6f24'}
+                  tool now = 'probe'
+job_update     -> 400 {'ok': False, 'error': 'bad_action'}
+                  tool now = 'probe'
+job_end        -> 200 {'ok': True, 'job_id': '29de15082d71c6d2efac6f24', 'reset': {'ok': True, 'status': 200, 'b
+                  tool now = 'probe'
+job_start      -> 200 {'ok': True, 'job_id': '5cdcb8eab2b4a82e4c72805f', 'host_assigned': True, 'message': 'Slot
+                  tool now = 'probe'
+nonstr list -> {'ok': False, 'error': 'all_busy', 'reason': 'Lahat ng server busy. Ikaw #31 sa 
+nonstr dict -> {'ok': False, 'error': 'all_busy', 'reason': 'Lahat ng server busy. Ikaw #32 sa 
+nonstr int -> {'ok': False, 'error': 'all_busy', 'reason': 'Lahat ng server busy. Ikaw #32 sa 
