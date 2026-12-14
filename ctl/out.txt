@@ -1,28 +1,49 @@
-# id: f30a328a
-# ran: 2026-12-14 05:28:19  elapsed: 3s  host: GitHub Actions 1000000105
+# id: ce8494f8
+# ran: 2026-12-14 05:28:53  elapsed: 1s  host: GitHub Actions 1000000105
 
-HOST: runnervm7itno  USER: runneradmin
-=== rustdesk ===
+=== lunox headers ===
+HTTP/1.1 200 OK
+Date: Mon, 14 Dec 2026 05:28:52 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Cache-Control: private, max-age=0, stale-while-revalidate=300
+x-render-origin-server: uvicorn
+x-request-id: 6281a526-01ad-4d2c-b9cb-bd716698d39b
+referrer-policy: strict-origin-when-cross-origin
+rndr-id: 8684c200-2b4e-47c9
+Server: cloudflare
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+via: 1.1 Caddy
+x-content-type-options: nosniff
+x-frame-options: DENY
+cf-cache-status: DYNAMIC
+CF-RAY: a69acebc49051ccd-MSP
+alt-svc: h3=":443"; ma=86400
 
-  Id ProcessName
-  -- -----------
- 980 RustDesk   
-1408 RustDesk   
-1448 RustDesk   
-5220 RustDesk   
-507274842
-=== ip ===
-52.165.86.16
-=== tools ===
-curl.exe : C:\Windows\system32\curl.exe
-nmap : MISSING
-ncat : MISSING
-python : C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
-node : C:\Program Files\nodejs\node.exe
-git : C:\Program Files\Git\bin\git.exe
-pwsh : C:\Program Files\PowerShell\7\pwsh.exe
-=== reach target ===
-vercel:429
-lunox:200
+=== robots ===
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /activities
+Disallow: /activity-history
+Disallow: /rewards
+Disallow: /referrals
+Disallow: /requests
+Disallow: /logs
+Disallow: /notifications
+Disallow: /activation
+Disallow: /settings
+Disallow: /support
+Disallow: /admin
+
+Sitemap: https://lunoxcreativemedia.com/sitemap.xml
+=== dns ===
+
+Name                   Type IPAddress   NameHost
+----                   ---- ---------   --------
+lunoxcreativemedia.com    A 216.24.57.1         
+
 
 
