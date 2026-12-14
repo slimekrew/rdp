@@ -1,49 +1,104 @@
-# id: ce8494f8
-# ran: 2026-12-14 05:28:53  elapsed: 1s  host: GitHub Actions 1000000105
+# id: df8faa1d
+# ran: 2026-12-14 05:29:41  elapsed: 6s  host: GitHub Actions 1000000105
 
-=== lunox headers ===
-HTTP/1.1 200 OK
-Date: Mon, 14 Dec 2026 05:28:52 GMT
-Content-Type: text/html; charset=utf-8
-Transfer-Encoding: chunked
-Connection: keep-alive
-Cache-Control: private, max-age=0, stale-while-revalidate=300
-x-render-origin-server: uvicorn
-x-request-id: 6281a526-01ad-4d2c-b9cb-bd716698d39b
-referrer-policy: strict-origin-when-cross-origin
-rndr-id: 8684c200-2b4e-47c9
-Server: cloudflare
-strict-transport-security: max-age=31536000
-vary: Accept-Encoding
-via: 1.1 Caddy
-x-content-type-options: nosniff
-x-frame-options: DENY
-cf-cache-status: DYNAMIC
-CF-RAY: a69acebc49051ccd-MSP
-alt-svc: h3=":443"; ma=86400
+=== index ===
+status 200 len 193165 ctype text/html; charset=utf-8
+title: LUN0X Creative Media � Digital products, templates and activities
 
-=== robots ===
-User-agent: *
-Allow: /
-Disallow: /dashboard
-Disallow: /activities
-Disallow: /activity-history
-Disallow: /rewards
-Disallow: /referrals
-Disallow: /requests
-Disallow: /logs
-Disallow: /notifications
-Disallow: /activation
-Disallow: /settings
-Disallow: /support
-Disallow: /admin
+=== scripts / links ===
+ JS /assets/index-Je4T3FYN.js
+ HREF #categories
+ HREF #products
+ HREF /
+ HREF /#activities
+ HREF /#products
+ HREF /about
+ HREF /assets/AccountLogsView-D08t6ewB.js
+ HREF /assets/AuthContext-VaIdMXBi.js
+ HREF /assets/Button-DsAczIxl.js
+ HREF /assets/CatchBoundary-Z9WB1bH4.js
+ HREF /assets/DiscoveryCard-B-VOkM6i.js
+ HREF /assets/Field-Cbh-Nvx_.js
+ HREF /assets/Logo-CWULBSCb.js
+ HREF /assets/MaintenanceBanner-DFClMh2-.js
+ HREF /assets/SiteContentContext-DMwMlt-V.js
+ HREF /assets/SocialLinks-ywakveEX.js
+ HREF /assets/_site-C9akWKZM.js
+ HREF /assets/_site-GwCmov8S.js
+ HREF /assets/arrow-right-rNMvnhNb.js
+ HREF /assets/auth-middleware-CCjv_CVy.js
+ HREF /assets/badge-check-DVAnwS4q.js
+ HREF /assets/base44Client-oqhJ_F0w.js
+ HREF /assets/button-4QA22SLh.js
+ HREF /assets/check-D7rK2Tgw.js
+ HREF /assets/chevron-down-BE8lobon.js
+ HREF /assets/circle-alert-Dj-iDrea.js
+ HREF /assets/circle-check-Ccb1_t0P.js
+ HREF /assets/consent-BIR09vFn.js
+ HREF /assets/createLucideIcon-CzUDAmf7.js
+ HREF /assets/createServerFn-CGxkBFpY.js
+ HREF /assets/custom-page-fns-BEblzKLl.js
+ HREF /assets/dist-B6H9xTxE.js
+ HREF /assets/dist-DX7CV2qm.js
+ HREF /assets/dist-DXj72WK2.js
+ HREF /assets/dist-DcfJy4Iy.js
+ HREF /assets/dist-I3BEBykG.js
+ HREF /assets/download-DxpVHOS0.js
+ HREF /assets/file-check-2-BzC9IV00.js
+ HREF /assets/file-text-DZRwAgNL.js
+ HREF /assets/friendly-errors-GgQDIED1.js
 
-Sitemap: https://lunoxcreativemedia.com/sitemap.xml
-=== dns ===
+=== inline endpoint strings ===
 
-Name                   Type IPAddress   NameHost
-----                   ---- ---------   --------
-lunoxcreativemedia.com    A 216.24.57.1         
+=== forms ===
+  <form class="mx-auto mt-7 flex w-full max-w-md flex-col items-stretch gap-3 sm:max-w-none sm:flex-row sm:items-center" noValidate="">
 
+=== sitemap ===
+status 200
+urls: 7
+   https://lunoxcreativemedia.com/
+   https://lunoxcreativemedia.com/about
+   https://lunoxcreativemedia.com/help
+   https://lunoxcreativemedia.com/help-center
+   https://lunoxcreativemedia.com/privacy
+   https://lunoxcreativemedia.com/rules
+   https://lunoxcreativemedia.com/trial
 
-
+=== probes ===
+ 404 /api                   text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /api/                  text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /api/health            text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 200 /health                application/json                 {"status":"ok","environment":"prod","build":{"commit":"301bb4c6048862ff1692d6dbefcfa399d6282492"}}
+ 404 /openapi.json          text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /docs                  text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /redoc                 text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /api/me                text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 200 /dashboard             text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><script>(function(){var o=Storage.prototype.removeItem;Storage.prototype.
+ 200 /admin                 text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><script>(function(){var o=Storage.prototype.removeItem;Storage.prototype.
+ 200 /login                 text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><script>(function(){var o=Storage.prototype.removeItem;Storage.prototype.
+ 200 /register              text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><script>(function(){var o=Storage.prototype.removeItem;Storage.prototype.
+ 404 /.env                  text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /.git/HEAD             text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /server-status         text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /metrics               text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /debug                 text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+ 404 /api/v1                text/html; charset=utf-8         <!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width,
+powershell.exe : python.exe : Traceback (most recent call last):
+At D:\a\_temp\e2c20986-66c3-4edf-b619-4fa4e870ec7c.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\a\_temp\order.ps1:4 char:1
++ & 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe' -u $py 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_lunox_recon_py.py", line 58, in <module>
+    print(f"{s:>4} {p:22} {h.get('Content-Type','?')[:30]:32} {body}")
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\ufffd' in position 61: character maps to <undefined>
