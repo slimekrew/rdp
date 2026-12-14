@@ -1,6 +1,14 @@
-# id: 8e2b65bb
-# ran: 2026-12-14 07:10:45  elapsed: 272s  host: GitHub Actions 1000000105
+# id: c5482c5e
+# ran: 2026-12-14 07:21:30  elapsed: 583s  host: GitHub Actions 1000000105
 
+attempt 0 status 429 len 19995 checkpoint
+attempt 1 status 429 len 19995 checkpoint
+attempt 2 status 429 len 19995 checkpoint
+attempt 3 status 429 len 19995 checkpoint
+attempt 4 status 429 len 19995 checkpoint
+attempt 5 status 429 len 19995 checkpoint
+attempt 6 status 429 len 19995 checkpoint
+attempt 7 status 429 len 19995 checkpoint
 powershell.exe : python.exe : Traceback (most recent call last):
 At D:\a\_temp\e2c20986-66c3-4edf-b619-4fa4e870ec7c.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
@@ -14,11 +22,11 @@ At D:\a\_temp\order.ps1:4 char:1
     + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_style_probe_py.py", line 131, in <module>
+  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_style_probe2_py.py", line 129, in <module>
     main()
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_style_probe_py.py", line 38, in main
+  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_style_probe2_py.py", line 48, in main
     pg = load(ctx)
          ^^^^^^^^^
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_style_probe_py.py", line 30, in load
+  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_style_probe2_py.py", line 40, in load
     raise RuntimeError("gate never passed")
 RuntimeError: gate never passed
