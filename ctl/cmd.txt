@@ -1,24 +1,37 @@
-# id: a7c1e4
+# id: b5e90a
 $ErrorActionPreference = 'Continue'
-$dir = 'C:\warp'; New-Item -ItemType Directory -Force -Path $dir | Out-Null
-$rel = 'https://github.com/bepass-org/warp-plus/releases/download/v1.2.6/warp-plus_windows-amd64.zip'
+"== kill old warp-plus =="
+Get-Process warp-plus -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+""
+
+"== install Cloudflare WARP client =="
+$msi = 'C:\warp\warp-client.msi'
 try {
-  Invoke-WebRequest -Uri $rel -OutFile "$dir\warp.zip" -TimeoutSec 180 -MaximumRedirection 10
-  Expand-Archive -Path "$dir\warp.zip" -DestinationPath $dir -Force
-  "unzipped: " + ((Get-ChildItem $dir -Filter '*.exe' | ForEach-Object { $_.Name }) -join ', ')
+  Invoke-WebRequest -Uri 'https://1111-releases.cloudflareclient.com/win/latest' -OutFile $msi -TimeoutSec 240 -MaximumRedirection 10
+  "downloaded: " + ((Get-Item $msi).Length) + " bytes"
 } catch { "dl fail: $($_.Exception.Message)" }
 
-$exe = Get-ChildItem $dir -Filter 'warp-plus*.exe' | Select-Object -First 1
-if ($exe) {
-  Start-Process -FilePath $exe.FullName -ArgumentList '--bind','127.0.0.1:8086' -RedirectStandardOutput "$dir\w.log" -RedirectStandardError "$dir\w.err" -WindowStyle Hidden
+if (Test-Path $msi) {
+  $p = Start-Process msiexec.exe -ArgumentList '/i', "`"$msi`"", '/qn', '/norestart' -Wait -PassThru
+  "msiexec exit: $($p.ExitCode)"
+  Start-Sleep -Seconds 25
+}
+
+$cli = 'C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe'
+"cli exists: " + (Test-Path $cli)
+if (Test-Path $cli) {
+  & $cli --accept-tos registration new 2>&1 | Out-String
+  Start-Sleep -Seconds 5
+  & $cli --accept-tos mode warp 2>&1 | Out-String
+  & $cli --accept-tos connect 2>&1 | Out-String
   Start-Sleep -Seconds 20
-  "== egress via socks =="
-  & curl.exe -sS --max-time 40 -x socks5h://127.0.0.1:8086 https://ipinfo.io/json
-  ""
-  "== direct =="
-  & curl.exe -sS --max-time 25 https://ipinfo.io/json
-  ""
-  "== log =="
-  if (Test-Path "$dir\w.err") { Get-Content "$dir\w.err" -Tail 15 }
-  if (Test-Path "$dir\w.log") { Get-Content "$dir\w.log" -Tail 15 }
-} else { "no warp-plus exe found" }
+  "== status =="
+  & $cli --accept-tos status 2>&1 | Out-String
+}
+
+"== egress after warp =="
+& curl.exe -sS --max-time 30 https://ipwho.is/ 2>&1
+""
+"== x.com status =="
+& curl.exe -sS --max-time 30 -o NUL -w '%{http_code}' https://x.com/i/flow/signup 2>&1
+""
