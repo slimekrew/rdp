@@ -1,8 +1,7 @@
-# id: f1d6b8
-# ran: 2026-12-15 08:45:21  elapsed: 71s  host: GitHub Actions 1000000109
+# id: a3f70e
+# ran: 2026-12-15 08:45:56  elapsed: 1s  host: GitHub Actions 1000000109
 
-== install camoufox ==
-camoufox <module 'camoucore.camoucat.__version__' from 'C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\camoucat\\__version__.py'>
+== run ==
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
 At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
@@ -14,26 +13,53 @@ At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:6 char:1
-+ & $py -c "import camoufox; print('camoufox', getattr(camoufox,'__vers ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+At D:\a\_temp\order.ps1:8 char:1
++ & $py -u C:\shots\job.py 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-== fetch browser ==
-Extracting Camoucat: 
-C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
-9.0-beta.48-680adb4f
-  Extracting ---------------------------------------- 100%
-
-Camoucat v159.0-beta.48 installed.
-Path: 
-C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
-9.0-beta.48-680adb4f
-  Downloading GeoIP AIO by daijro -------------- 54.1/54.1 MB 75.1 MB/s 0:00:00
-  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
-Downloading fpgen model model-2/2026: 
-https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
-== cache dir ==
-no cache at C:\Users\runneradmin\AppData\Local\camoufox
+Traceback (most recent call last):
+  File "C:\shots\job.py", line 84, in <module>
+    main()
+  File "C:\shots\job.py", line 36, in main
+    with Camoufox(headless=True, os="windows", locale="en-US",
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\launcher\sync_api.py", line 26, in 
+__enter__
+    self.browser = self._new_browser(self._playwright)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 43, in 
+_new_browser
+    return NewBrowser(playwright, **self.launch_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 111, in 
+NewBrowser
+    browser, os = _launch(
+                  ^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 148, in 
+_launch
+    from_options = launch_options(headless=headless, debug=debug, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\utils.py", line 1213, in 
+wrapper
+    return build(**with_defaults(kwargs, names))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\utils.py", line 1678, in 
+launch_options
+    fingerprint = generate_fingerprint(
+                  ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\fingerprints.py", line 
+1720, in generate_fingerprint
+    screen_conditions = screen.as_conditions() if screen is not None else {}
+                        ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'as_conditions'
+Task was destroyed but it is pending!
+task: <Task cancelling name='Task-3' coro=<Connection.run.<locals>.init() running at 
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py:344> wait_for=<Future 
+finished result=None>>
+Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+== uploads ==
