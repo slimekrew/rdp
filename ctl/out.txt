@@ -1,8 +1,42 @@
-# id: f3b8d2
-# ran: 2026-12-15 08:25:25  elapsed: 1s  host: GitHub Actions 1000000109
+# id: a7c1e4
+# ran: 2026-12-15 08:32:16  elapsed: 40s  host: GitHub Actions 1000000109
 
-dl fail: The remote server returned an error: (404) Not Found.
-no exe
-== proxy ip test ==
-socks test fail: The ServicePointManager does not support proxies with the socks5 scheme.
-== warp log tail ==
+unzipped: warp-plus.exe
+== egress via socks ==
+powershell.exe : curl: (7) Failed to connect to ipinfo.io:443 over proxy 127.0.0.1 after 2005 ms: Could not connect to 
+server
+At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (curl: (7) Faile...nnect to server:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+== direct ==
+{
+  "ip": "20.169.60.140",
+  "city": "Phoenix",
+  "region": "Arizona",
+  "country": "US",
+  "loc": "33.4484,-112.0740",
+  "org": "AS8075 Microsoft Corporation",
+  "postal": "85003",
+  "timezone": "America/Phoenix",
+  "readme": "https://ipinfo.io/missingauth"
+}
+== log ==
+time=2026-12-15T08:31:55.591Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.628Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.664Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.699Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.735Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.768Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.802Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.836Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.869Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.903Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.937Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:55.972Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:56.006Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:56.041Z level=ERROR msg="connection test failed"
+time=2026-12-15T08:31:56.075Z level=ERROR msg="connection test failed"
