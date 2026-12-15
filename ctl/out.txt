@@ -1,5 +1,5 @@
-# id: a5e93d
-# ran: 2026-12-15 09:16:51  elapsed: 73s  host: GitHub Actions 1000000109
+# id: b8f42c
+# ran: 2026-12-15 09:18:49  elapsed: 86s  host: GitHub Actions 1000000109
 
 == run ==
 powershell.exe : python.exe : 
@@ -40,16 +40,19 @@ COMBO: [(None, 'Month\nJune'), (None, 'Gender\nRather not sa'), (None, 'Please r
 BUTTONS: ['Why we ask for you', 'Next', '']
 clicked 'Next'
 --- h04_after_bg @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | mv623092@gmail.com | mvance358@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus514@gmail.com | marcusvance802@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
 FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
 COMBO: [(None, 'English (United Stat')]
 BUTTONS: ['Next', 'Use your existing ', '']
 --- h05_username @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | mv623092@gmail.com | mvance358@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus514@gmail.com | marcusvance802@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
 FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
 COMBO: [(None, 'English (United Stat')]
 BUTTONS: ['Next', 'Use your existing ', '']
 radio checked
+radio 0 checked ''
+radio 1  ''
+radio 2  ''
 clicked 'Next'
 --- h06_after_username @ https://accounts.google.com/lifecycle/steps/signup/password
 TEXT: Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Confirm | Show password | Next | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols | Maximum of 4 characters entered
@@ -62,12 +65,12 @@ FIELDS: [('INPUT', 'Passwd', 'password', 'Password'), ('INPUT', 'PasswdAgain', '
 COMBO: [(None, 'English (United Stat')]
 BUTTONS: ['Next', '']
 clicked 'Next'
---- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/password
-TEXT: Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Confirm | Confirm your password | Show password | Next | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols
-FIELDS: [('INPUT', 'Passwd', 'password', 'Password'), ('INPUT', 'PasswdAgain', 'password', 'Confirm'), ('INPUT', None, 'checkbox', None)]
+--- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
+TEXT: Loading | Verify some info before creating an account | Google needs to verify some info about your device or phone number before you can continue. This helps keep you and others safe online by preventing abuse from computer programs or bots. | Scan the QR code with your phone | Open your Camera app, scan the code, and tap the link. Or, type g.co/verify/kqRGA6mR into your mobile device’s browser. | Then, follow a few more steps on your phone to complete verification. Depending on your device, you may need to send Google a verification code. | You’ll need to switch back to this device to continue. | English (United States) | Help | Privacy | Terms | Verify some info before creating an account Google needs to verif
+FIELDS: []
 COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', '']
-FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/password
+BUTTONS: ['']
+FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
 == uploads ==
 uploaded h01.png
 uploaded h02_birthday.png
