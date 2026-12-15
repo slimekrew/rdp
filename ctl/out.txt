@@ -1,42 +1,60 @@
-# id: a7c1e4
-# ran: 2026-12-15 08:32:16  elapsed: 40s  host: GitHub Actions 1000000109
+# id: b5e90a
+# ran: 2026-12-15 08:36:59  elapsed: 128s  host: GitHub Actions 1000000109
 
-unzipped: warp-plus.exe
-== egress via socks ==
-powershell.exe : curl: (7) Failed to connect to ipinfo.io:443 over proxy 127.0.0.1 after 2005 ms: Could not connect to 
-server
-At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (curl: (7) Faile...nnect to server:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+== kill old warp-plus ==
 
-== direct ==
+== install Cloudflare WARP client ==
+downloaded: 68591616 bytes
+msiexec exit: 0
+cli exists: True
+Success
+
+Success
+
+Success
+
+== status ==
+Status update: Connected
+Network: healthy
+
+== egress after warp ==
 {
-  "ip": "20.169.60.140",
-  "city": "Phoenix",
-  "region": "Arizona",
-  "country": "US",
-  "loc": "33.4484,-112.0740",
-  "org": "AS8075 Microsoft Corporation",
-  "postal": "85003",
-  "timezone": "America/Phoenix",
-  "readme": "https://ipinfo.io/missingauth"
+    "ip": "2a09:bac1:76c0:8e0::48c:20",
+    "success": true,
+    "type": "IPv6",
+    "continent": "North America",
+    "continent_code": "NA",
+    "country": "United States",
+    "country_code": "US",
+    "region": "Arizona",
+    "region_code": "AZ",
+    "city": "Phoenix",
+    "latitude": 33.4483757,
+    "longitude": -112.0740433,
+    "is_eu": false,
+    "postal": "85097",
+    "calling_code": "1",
+    "capital": "Washington D.C.",
+    "borders": "CA,MX",
+    "flag": {
+        "img": "https://cdn.ipwhois.io/flags/us.svg",
+        "emoji": "🇺🇸",
+        "emoji_unicode": "U+1F1FA U+1F1F8"
+    },
+    "connection": {
+        "asn": 13335,
+        "org": "Cloudflare London, LLC",
+        "isp": "Cloudflare, Inc.",
+        "domain": "cloudflare.com"
+    },
+    "timezone": {
+        "id": "America/Phoenix",
+        "abbr": "MST",
+        "is_dst": false,
+        "offset": -25200,
+        "utc": "-07:00"
+    },
+    "readme": "https://ipwhois.io/docs"
 }
-== log ==
-time=2026-12-15T08:31:55.591Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.628Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.664Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.699Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.735Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.768Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.802Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.836Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.869Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.903Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.937Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:55.972Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:56.006Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:56.041Z level=ERROR msg="connection test failed"
-time=2026-12-15T08:31:56.075Z level=ERROR msg="connection test failed"
+== x.com status ==
+200
