@@ -1,14 +1,7 @@
-# id: d1a9f0
-# ran: 2026-12-15 08:20:12  elapsed: 3s  host: GitHub Actions 1000000109
+# id: e2c4a7
+# ran: 2026-12-15 08:24:32  elapsed: 11s  host: GitHub Actions 1000000109
 
-== whoami ==
-runneradmin  runnervm7itno
-== chrome ==
-chrome yes: 158.0.8127.108
-edge yes
-== python ==
-exists: True
-Python 3.12.10
+playwright installed
 powershell.exe : python.exe : Traceback (most recent call last):
 At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
@@ -16,19 +9,40 @@ At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
     + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-At D:\a\_temp\order.ps1:16 char:32
-+ ... { & $py -V; & $py -c "import playwright,sys;print('playwright',playwr ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+At D:\a\_temp\order.ps1:6 char:1
++ & $py -c @"
++ ~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-  File "<string>", line 1, in <module>
-ModuleNotFoundError: No module named 'playwright'
-== egress ip ==
-{"ip":"20.169.60.140","city":"Phoenix","region":"Arizona","country":"US","loc":"33.4484,-112.0740","org":"AS8075 Microsoft Corporation","postal":"85003","timezone":"America/Phoenix","readme":"https://ipinfo.io/missingauth"}
-== reach ==
-OK  200  https://x.com
-ERR The remote server returned an error: (404) Not Found.  https://api.x.com
-OK  200  https://api.internal.temp-mail.io/api/v3/domains
-OK  200  https://api.mail.tm/domains
-OK  200  https://api.guerrillamail.com/ajax.php?f=get_email_address
+  File "<string>", line 5, in <module>
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 
+18793, in goto
+    self._sync(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 125, in 
+_sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\page.py", line 600, in goto
+    return await self._main_frame.goto(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\frame.py", line 217, in goto
+    await self._channel.goto(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 410, 
+in _mapped
+    return mapper(await awaitable)
+                  ^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 394, 
+in finish
+    raise e from None
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\channel_owner.py", line 353, 
+in finish
+    result = await zone.run_async(lambda: awaitable)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\utils\zones.py", line 58, in 
+run_async
+    return await func()
+           ^^^^^^^^^^^^
+playwright._impl._errors.Error: Page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://x.com/i/flow/signup
+Call log:
+  - navigating to "https://x.com/i/flow/signup", waiting until "domcontentloaded"
