@@ -1,8 +1,7 @@
-# id: c1f804
-# ran: 2026-12-15 09:10:03  elapsed: 98s  host: GitHub Actions 1000000109
+# id: d4c8f2
+# ran: 2026-12-15 09:12:17  elapsed: 82s  host: GitHub Actions 1000000109
 
 == run ==
-SCREEN CLASSES: ['Screen', 'clamp_screen_to_display', 'get_screen_cons', 'raise_screen_to_modern_floor', 'sample_webgl_for_screen']
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
 At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
@@ -21,95 +20,49 @@ At D:\a\_temp\order.ps1:8 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-LAUNCH OK: persistent
---- g01_signup @ https://accounts.google.com/lifecycle/steps/signup/name?dsh=S774623270:1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn&TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https://accounts.google.com/ManageAccount?nc%3D1
+--- h01 @ https://accounts.google.com/lifecycle/steps/signup/name
 TEXT: Loading | Create a Google Account | Enter your name | First name | Last name (optional) | Next | English (United States) | Help | Privacy | Terms
 FIELDS: [('INPUT', 'firstName', 'text', 'First name'), ('INPUT', 'lastName', 'text', 'Last name (optional)')]
+COMBO: [(None, 'English (United Stat')]
 BUTTONS: ['Next', '']
-filled 2
---- g02_filled @ https://accounts.google.com/lifecycle/steps/signup/name?dsh=S774623270:1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn&TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https://accounts.google.com/ManageAccount?nc%3D1
-TEXT: Loading | Create a Google Account | Enter your name | First name | Last name (optional) | Next | English (United States) | Help | Privacy | Terms
-FIELDS: [('INPUT', 'firstName', 'text', 'First name'), ('INPUT', 'lastName', 'text', 'Last name (optional)')]
-BUTTONS: ['Next', '']
-clicked Next
---- g02_after @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
+clicked 'Next'
+--- h02_birthday @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
 TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
 FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
+COMBO: [(None, 'Month'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
 BUTTONS: ['Why we ask for you', 'Next', '']
-filled 2
---- g03_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
+clicked 'June'
+gender err ElementHandle.click: Timeout 30000ms exceeded.
+Call log:
+  - attempting click action
+    2 × waiting
+--- h03_bg_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
+TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
 FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
+COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
 BUTTONS: ['Why we ask for you', 'Next', '']
-clicked Next
---- g03_after @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
+clicked 'Next'
+--- h04_after_bg @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
+TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
 FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
+COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
 BUTTONS: ['Why we ask for you', 'Next', '']
-filled 2
---- g04_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
+--- h07_password @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
+TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
 FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
+COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
 BUTTONS: ['Why we ask for you', 'Next', '']
-clicked Next
---- g04_after @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
+clicked 'Next'
+--- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
+TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
 FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
+COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
 BUTTONS: ['Why we ask for you', 'Next', '']
-filled 2
---- g05_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-clicked Next
---- g05_after @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-filled 2
---- g06_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-clicked Next
---- g06_after @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-filled 2
---- g07_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-clicked Next
---- g07_after @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-filled 2
---- g08_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-clicked Next
---- g08_after @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Please enter a month | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-BUTTONS: ['Why we ask for you', 'Next', '']
-FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/birthdaygender?TL=ACai2WCh8EylI9IHq_tnxu9qrYay3Fq_KPzTM3havt8kK5WN5oaQJvLb_fSOE-Q4&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&dsh=S774623270%3A1797325710453587&flowEntry=SignUp&flowName=GlifWebSignIn
+FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/birthdaygender
 == uploads ==
-uploaded g01_signup.png
-uploaded g02_after.png
-uploaded g02_filled.png
-uploaded g03_after.png
-uploaded g03_filled.png
-uploaded g04_after.png
-uploaded g04_filled.png
-uploaded g05_after.png
-uploaded g05_filled.png
-uploaded g06_after.png
-uploaded g06_filled.png
-uploaded g07_after.png
-uploaded g07_filled.png
-uploaded g08_after.png
-uploaded g08_filled.png
+uploaded h01.png
+uploaded h02_birthday.png
+uploaded h03_bg_filled.png
+uploaded h04_after_bg.png
+uploaded h07_password.png
+uploaded h08_after_password.png
