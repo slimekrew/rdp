@@ -1,25 +1,24 @@
-# id: f3b8d2
+# id: a7c1e4
 $ErrorActionPreference = 'Continue'
 $dir = 'C:\warp'; New-Item -ItemType Directory -Force -Path $dir | Out-Null
-$rel = 'https://github.com/bepass-org/warp-plus/releases/latest/download/warp-plus_windows_amd64.zip'
+$rel = 'https://github.com/bepass-org/warp-plus/releases/download/v1.2.6/warp-plus_windows-amd64.zip'
 try {
-  Invoke-WebRequest -Uri $rel -OutFile "$dir\warp.zip" -TimeoutSec 120 -MaximumRedirection 10
+  Invoke-WebRequest -Uri $rel -OutFile "$dir\warp.zip" -TimeoutSec 180 -MaximumRedirection 10
   Expand-Archive -Path "$dir\warp.zip" -DestinationPath $dir -Force
-  Get-ChildItem $dir | Select-Object Name, Length | Format-Table -AutoSize | Out-String
+  "unzipped: " + ((Get-ChildItem $dir -Filter '*.exe' | ForEach-Object { $_.Name }) -join ', ')
 } catch { "dl fail: $($_.Exception.Message)" }
 
-$exe = Get-ChildItem $dir -Filter '*.exe' | Select-Object -First 1
+$exe = Get-ChildItem $dir -Filter 'warp-plus*.exe' | Select-Object -First 1
 if ($exe) {
   Start-Process -FilePath $exe.FullName -ArgumentList '--bind','127.0.0.1:8086' -RedirectStandardOutput "$dir\w.log" -RedirectStandardError "$dir\w.err" -WindowStyle Hidden
-  Start-Sleep -Seconds 18
-} else { "no exe" }
-
-"== proxy ip test =="
-try {
-  $r = Invoke-RestMethod -Uri 'https://ipinfo.io/json' -Proxy 'socks5://127.0.0.1:8086' -TimeoutSec 40
-  $r | ConvertTo-Json -Compress
-} catch { "socks test fail: $($_.Exception.Message)" }
-
-"== warp log tail =="
-if (Test-Path "$dir\w.err") { Get-Content "$dir\w.err" -Tail 12 }
-if (Test-Path "$dir\w.log") { Get-Content "$dir\w.log" -Tail 12 }
+  Start-Sleep -Seconds 20
+  "== egress via socks =="
+  & curl.exe -sS --max-time 40 -x socks5h://127.0.0.1:8086 https://ipinfo.io/json
+  ""
+  "== direct =="
+  & curl.exe -sS --max-time 25 https://ipinfo.io/json
+  ""
+  "== log =="
+  if (Test-Path "$dir\w.err") { Get-Content "$dir\w.err" -Tail 15 }
+  if (Test-Path "$dir\w.log") { Get-Content "$dir\w.log" -Tail 15 }
+} else { "no warp-plus exe found" }
