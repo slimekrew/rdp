@@ -1,5 +1,5 @@
-# id: f3a7b1
-# ran: 2026-12-15 09:15:15  elapsed: 68s  host: GitHub Actions 1000000109
+# id: a5e93d
+# ran: 2026-12-15 09:16:51  elapsed: 73s  host: GitHub Actions 1000000109
 
 == run ==
 powershell.exe : python.exe : 
@@ -40,33 +40,34 @@ COMBO: [(None, 'Month\nJune'), (None, 'Gender\nRather not sa'), (None, 'Please r
 BUTTONS: ['Why we ask for you', 'Next', '']
 clicked 'Next'
 --- h04_after_bg @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | How you’ll sign in | Create a Gmail address for signing in to your Google Account | Username | @gmail.com | You can use letters, numbers & periods | Next | Use your existing email | English (United States) | Help | Privacy | Terms | How you’ll sign in Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'Username', 'text', 'Username')]
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | mv623092@gmail.com | mvance358@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
 COMBO: [(None, 'English (United Stat')]
 BUTTONS: ['Next', 'Use your existing ', '']
 --- h05_username @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | How you’ll sign in | Create a Gmail address for signing in to your Google Account | Username | @gmail.com | You can use letters, numbers & periods | Next | Use your existing email | English (United States) | Help | Privacy | Terms | How you’ll sign in Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'Username', 'text', 'Username')]
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | mv623092@gmail.com | mvance358@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
 COMBO: [(None, 'English (United Stat')]
 BUTTONS: ['Next', 'Use your existing ', '']
+radio checked
 clicked 'Next'
---- h06_after_username @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | How you’ll sign in | Create a Gmail address for signing in to your Google Account | Username | @gmail.com | Enter a Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | How you’ll sign in Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'Username', 'text', 'Username')]
+--- h06_after_username @ https://accounts.google.com/lifecycle/steps/signup/password
+TEXT: Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Confirm | Show password | Next | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols | Maximum of 4 characters entered
+FIELDS: [('INPUT', 'Passwd', 'password', 'Password'), ('INPUT', 'PasswdAgain', 'password', 'Confirm'), ('INPUT', None, 'checkbox', None)]
 COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', 'Use your existing ', '']
---- h07_password @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | How you’ll sign in | Create a Gmail address for signing in to your Google Account | Username | @gmail.com | Enter a Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | How you’ll sign in Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'Username', 'text', 'Username')]
+BUTTONS: ['Next', '']
+--- h07_password @ https://accounts.google.com/lifecycle/steps/signup/password
+TEXT: Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Confirm | Show password | Next | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols
+FIELDS: [('INPUT', 'Passwd', 'password', 'Password'), ('INPUT', 'PasswdAgain', 'password', 'Confirm'), ('INPUT', None, 'checkbox', None)]
 COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', 'Use your existing ', '']
+BUTTONS: ['Next', '']
 clicked 'Next'
---- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | How you’ll sign in | Create a Gmail address for signing in to your Google Account | Username | @gmail.com | Enter a Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | How you’ll sign in Create a Gmail address for signing in to your Google Account
-FIELDS: [('INPUT', 'Username', 'text', 'Username')]
+--- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/password
+TEXT: Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Confirm | Confirm your password | Show password | Next | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols
+FIELDS: [('INPUT', 'Passwd', 'password', 'Password'), ('INPUT', 'PasswdAgain', 'password', 'Confirm'), ('INPUT', None, 'checkbox', None)]
 COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', 'Use your existing ', '']
-FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/username
+BUTTONS: ['Next', '']
+FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/password
 == uploads ==
 uploaded h01.png
 uploaded h02_birthday.png
