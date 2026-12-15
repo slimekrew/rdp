@@ -1,5 +1,5 @@
-# id: d4c8f2
-# ran: 2026-12-15 09:12:17  elapsed: 82s  host: GitHub Actions 1000000109
+# id: e2b6a4
+# ran: 2026-12-15 09:13:44  elapsed: 65s  host: GitHub Actions 1000000109
 
 == run ==
 powershell.exe : python.exe : 
@@ -32,37 +32,47 @@ FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INP
 COMBO: [(None, 'Month'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
 BUTTONS: ['Why we ask for you', 'Next', '']
 clicked 'June'
-gender err ElementHandle.click: Timeout 30000ms exceeded.
-Call log:
-  - attempting click action
-    2 × waiting
+clicked 'Rather not say'
 --- h03_bg_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
+TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Rather not say | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
 FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
+COMBO: [(None, 'Month\nJune'), (None, 'Gender\nRather not sa'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
 BUTTONS: ['Why we ask for you', 'Next', '']
 clicked 'Next'
---- h04_after_bg @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
-BUTTONS: ['Why we ask for you', 'Next', '']
---- h07_password @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
-BUTTONS: ['Why we ask for you', 'Next', '']
+--- h04_after_bg @ https://accounts.google.com/lifecycle/steps/signup/username
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus11@gmail.com | mv7892325@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
+COMBO: [(None, 'English (United Stat')]
+BUTTONS: ['Next', 'Use your existing ', '']
+--- h05_username @ https://accounts.google.com/lifecycle/steps/signup/username
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus11@gmail.com | mv7892325@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
+COMBO: [(None, 'English (United Stat')]
+BUTTONS: ['Next', 'Use your existing ', '']
 clicked 'Next'
---- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Please select your gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-COMBO: [(None, 'Month\nJune'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
-BUTTONS: ['Why we ask for you', 'Next', '']
-FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/birthdaygender
+--- h06_after_username @ https://accounts.google.com/lifecycle/steps/signup/username
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus11@gmail.com | mv7892325@gmail.com | Create your own Gmail address | Choose a Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
+COMBO: [(None, 'English (United Stat')]
+BUTTONS: ['Next', 'Use your existing ', '']
+--- h07_password @ https://accounts.google.com/lifecycle/steps/signup/username
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus11@gmail.com | mv7892325@gmail.com | Create your own Gmail address | Choose a Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
+COMBO: [(None, 'English (United Stat')]
+BUTTONS: ['Next', 'Use your existing ', '']
+clicked 'Next'
+--- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/username
+TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus11@gmail.com | mv7892325@gmail.com | Create your own Gmail address | Choose a Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account
+FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
+COMBO: [(None, 'English (United Stat')]
+BUTTONS: ['Next', 'Use your existing ', '']
+FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/username
 == uploads ==
 uploaded h01.png
 uploaded h02_birthday.png
 uploaded h03_bg_filled.png
 uploaded h04_after_bg.png
+uploaded h05_username.png
+uploaded h06_after_username.png
 uploaded h07_password.png
 uploaded h08_after_password.png
