@@ -1,5 +1,5 @@
-# id: b8f42c
-# ran: 2026-12-15 09:18:49  elapsed: 86s  host: GitHub Actions 1000000109
+# id: c3d9f7
+# ran: 2026-12-15 09:37:07  elapsed: 1014s  host: GitHub Actions 1000000109
 
 == run ==
 powershell.exe : python.exe : 
@@ -20,63 +20,30 @@ At D:\a\_temp\order.ps1:8 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
---- h01 @ https://accounts.google.com/lifecycle/steps/signup/name
+--- k01 @ https://accounts.google.com/lifecycle/steps/signup/name
 TEXT: Loading | Create a Google Account | Enter your name | First name | Last name (optional) | Next | English (United States) | Help | Privacy | Terms
-FIELDS: [('INPUT', 'firstName', 'text', 'First name'), ('INPUT', 'lastName', 'text', 'Last name (optional)')]
-COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', '']
-clicked 'Next'
---- h02_birthday @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
+--- k02_bg @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
 TEXT: Loading | Basic information | Enter your birthday and gender | Month | Day | Year | Gender | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-COMBO: [(None, 'Month'), (None, 'Gender'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
-BUTTONS: ['Why we ask for you', 'Next', '']
-clicked 'June'
-clicked 'Rather not say'
---- h03_bg_filled @ https://accounts.google.com/lifecycle/steps/signup/birthdaygender
-TEXT: Loading | Basic information | Enter your birthday and gender | Month | June | Day | Year | Gender | Rather not say | Why we ask for your birthday and gender | Next | English (United States) | Help | Privacy | Terms | Basic information Enter your birthday and gender | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'day', 'tel', 'Day'), ('INPUT', 'year', 'tel', 'Year'), ('INPUT', '', 'text', "What's your gender?")]
-COMBO: [(None, 'Month\nJune'), (None, 'Gender\nRather not sa'), (None, 'Please refer to me a'), (None, 'English (United Stat')]
-BUTTONS: ['Why we ask for you', 'Next', '']
-clicked 'Next'
---- h04_after_bg @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus514@gmail.com | marcusvance802@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
-COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', 'Use your existing ', '']
---- h05_username @ https://accounts.google.com/lifecycle/steps/signup/username
-TEXT: Loading | Create an email address | Create a Gmail address for signing in to your Google Account | vancemarcus514@gmail.com | marcusvance802@gmail.com | Create your own Gmail address | Next | Use your existing email | English (United States) | Help | Privacy | Terms | Create an email address Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'usernameRadio', 'radio', None), ('INPUT', 'Username', 'text', 'Create a Gmail address')]
-COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', 'Use your existing ', '']
-radio checked
-radio 0 checked ''
-radio 1  ''
-radio 2  ''
-clicked 'Next'
---- h06_after_username @ https://accounts.google.com/lifecycle/steps/signup/password
+--- k03_user @ https://accounts.google.com/lifecycle/steps/signup/username
+TEXT: Loading | How you’ll sign in | Create a Gmail address for signing in to your Google Account | Username | @gmail.com | You can use letters, numbers & periods | Next | Use your existing email | English (United States) | Help | Privacy | Terms | How you’ll sign in Create a Gmail address for signing in to your Google Account | Maximum of 4 characters entered
+--- k04_pass @ https://accounts.google.com/lifecycle/steps/signup/password
 TEXT: Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Confirm | Show password | Next | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols | Maximum of 4 characters entered
-FIELDS: [('INPUT', 'Passwd', 'password', 'Password'), ('INPUT', 'PasswdAgain', 'password', 'Confirm'), ('INPUT', None, 'checkbox', None)]
-COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', '']
---- h07_password @ https://accounts.google.com/lifecycle/steps/signup/password
-TEXT: Loading | Create a strong password | Create a strong password with a mix of letters, numbers and symbols | Password | Confirm | Show password | Next | English (United States) | Help | Privacy | Terms | Create a strong password Create a strong password with a mix of letters, numbers and symbols
-FIELDS: [('INPUT', 'Passwd', 'password', 'Password'), ('INPUT', 'PasswdAgain', 'password', 'Confirm'), ('INPUT', None, 'checkbox', None)]
-COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['Next', '']
-clicked 'Next'
---- h08_after_password @ https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
-TEXT: Loading | Verify some info before creating an account | Google needs to verify some info about your device or phone number before you can continue. This helps keep you and others safe online by preventing abuse from computer programs or bots. | Scan the QR code with your phone | Open your Camera app, scan the code, and tap the link. Or, type g.co/verify/kqRGA6mR into your mobile device’s browser. | Then, follow a few more steps on your phone to complete verification. Depending on your device, you may need to send Google a verification code. | You’ll need to switch back to this device to continue. | English (United States) | Help | Privacy | Terms | Verify some info before creating an account Google needs to verif
-FIELDS: []
-COMBO: [(None, 'English (United Stat')]
-BUTTONS: ['']
-FINAL_URL: https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
+--- k05_gate @ https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
+TEXT: Loading | Verify some info before creating an account | Google needs to verify some info about your device or phone number before you can continue. This helps keep you and others safe online by preventing abuse from computer programs or bots. | Scan the QR code with your phone | Open your Camera app, scan the code, and tap the link. Or, type g.co/verify/s65BNHGb into your mobile device’s browser. | Then, fo
+VERIFY LINK: https://g.co/verify/s65BNHGb
+committed ctl/verify.txt
+QR uploaded
+--- k06_after_gate @ https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
+TEXT: Loading | Verify some info before creating an account | Google needs to verify some info about your device or phone number before you can continue. This helps keep you and others safe online by preventing abuse from computer programs or bots. | Scan the QR code with your phone | Open your Camera app, scan the code, and tap the link. Or, type g.co/verify/s65BNHGb into your mobile device’s browser. | Then, fo
+--- k07_final @ https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
+TEXT: Loading | Verify some info before creating an account | Google needs to verify some info about your device or phone number before you can continue. This helps keep you and others safe online by preventing abuse from computer programs or bots. | Scan the QR code with your phone | Open your Camera app, scan the code, and tap the link. Or, type g.co/verify/s65BNHGb into your mobile device’s browser. | Then, fo
+committed ctl/result.txt
+ACCOUNT: None
 == uploads ==
-uploaded h01.png
-uploaded h02_birthday.png
-uploaded h03_bg_filled.png
-uploaded h04_after_bg.png
-uploaded h05_username.png
-uploaded h06_after_username.png
-uploaded h07_password.png
-uploaded h08_after_password.png
+uploaded k01.png
+uploaded k02_bg.png
+uploaded k03_user.png
+uploaded k04_pass.png
+uploaded k05_gate.png
+uploaded k06_after_gate.png
+uploaded k07_final.png
