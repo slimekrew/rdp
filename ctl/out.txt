@@ -1,8 +1,8 @@
 # id: 280bde68
-# ran: 2026-12-14 09:00:17  elapsed: 1s  host: GitHub Actions 1000000107
+# ran: 2026-12-15 07:38:59  elapsed: 1s  host: GitHub Actions 1000000109
 
 powershell.exe : python.exe : Traceback (most recent call last):
-At D:\a\_temp\665982d5-ef39-43cf-b88f-484830411b0f.ps1:61 char:17
+At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
