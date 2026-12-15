@@ -1,5 +1,5 @@
-# id: e6b1d9
-# ran: 2026-12-15 08:54:30  elapsed: 57s  host: GitHub Actions 1000000109
+# id: f8c2a1
+# ran: 2026-12-15 08:58:42  elapsed: 65s  host: GitHub Actions 1000000109
 
 == run ==
 powershell.exe : python.exe : 
@@ -20,11 +20,10 @@ At D:\a\_temp\order.ps1:8 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-===== ng_mtn +2347054405809
-RESULT: X - The Everything App / X |  | Enter your phone number |  | 🇳🇬 | +234 |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue |  | Sorry, something is not right. Please try using a different method to sign up.
-===== kg_beeline +996226568654
-no phone input
-===== kz_beeline +77018608210
-no phone input
+===== us_a +17764951540
+RESULT: X - The Everything App / X |  | Enter your phone number |  | 🇺🇸 | +1 |  | Please enter a valid phone number. |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue
+===== us_b +12122930897
+RESULT: X - The Everything App / X |  | Confirm you're a human |  | Before signing into X, we need to verify that you're a real person |  | Your browser may prompt you to allow camera permissions. |  | Your photo will never be stored or used to identify you. This check flashes different colors. Use caution if you are photosensitive. |  | Confirm 
 == uploads ==
-uploaded n_ng_mtn.png
+uploaded n_us_a.png
+uploaded n_us_b.png
