@@ -1,7 +1,8 @@
-# id: a9e5c3
-# ran: 2026-12-15 09:06:10  elapsed: 6s  host: GitHub Actions 1000000109
+# id: b7d3e9
+# ran: 2026-12-15 09:07:52  elapsed: 59s  host: GitHub Actions 1000000109
 
 == run ==
+SCREEN CLASSES: ['Screen', 'clamp_screen_to_display', 'get_screen_cons', 'raise_screen_to_modern_floor', 'sample_webgl_for_screen']
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
 At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
@@ -20,89 +21,24 @@ At D:\a\_temp\order.ps1:8 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-headful failed: Cannot generate fingerprint: screen=({"availWidth":915,"availHeight":486,"availLeft":0,"availTop":0,"width":915,"height":515,"colorDepth":24,"pixelDepth":24}, {"availWidth":904,"availHeight":565,"avai
-Traceback (most recent call last):
-  File "C:\shots\job.py", line 106, in main
-    browser = Camoufox(headless=False, **kw).__enter__()
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\launcher\sync_api.py", line 26, in 
-__enter__
-    self.browser = self._new_browser(self._playwright)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 43, in 
-_new_browser
-    return NewBrowser(playwright, **self.launch_options)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 111, in 
-NewBrowser
-    browser, os = _launch(
-                  ^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 148, in 
-_launch
-    from_options = launch_options(headless=headless, debug=debug, **kwargs)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\utils.py", line 1213, in 
-wrapper
-    return build(**with_defaults(kwargs, names))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\utils.py", line 1678, in 
-launch_options
-    fingerprint = generate_fingerprint(
-                  ^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\fingerprints.py", line 
-1722, in generate_fingerprint
-    fingerprint = _generator().generate(browser='Firefox', **conditions, **screen_conditions)
-                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\fpgen\generator.py", line 113, in generate
-    build_evidence(conditions, evidence, strict=strict)
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\fpgen\utils.py", line 497, in build_evidence
-    raise e
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\fpgen\utils.py", line 494, in build_evidence
-    NETWORK.validate_evidence(evidence)
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\fpgen\bayesian_network.py", line 197, in 
-validate_evidence
-    raise RestrictiveConstraints(
-fpgen.exceptions.RestrictiveConstraints: Cannot generate fingerprint: screen=({"availWidth":915,"availHeight":486,"avai
-lLeft":0,"availTop":0,"width":915,"height":515,"colorDepth":24,"pixelDepth":24}, {"availWidth":904,"availHeight":565,"a
-vailLeft":0,"availTop":0,"width":904,"height":565,"colorDepth":24,"pixelDepth":24}, {"availWidth":1024,"availHeight":72
-8,"availLeft":0,"availTop":0,"width":1024,"height":768,"colorDepth":24,"pixelDepth":24}) is impossible with 
-constraint: browser="Firefox", os="Windows"
-During handling of the above exception, another exception occurred:
-Traceback (most recent call last):
-  File "C:\shots\job.py", line 148, in <module>
-    main()
-  File "C:\shots\job.py", line 110, in main
-    browser = Camoufox(headless=True, **kw).__enter__()
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\launcher\sync_api.py", line 26, in 
-__enter__
-    self.browser = self._new_browser(self._playwright)
-                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 43, in 
-_new_browser
-    return NewBrowser(playwright, **self.launch_options)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 111, in 
-NewBrowser
-    browser, os = _launch(
-                  ^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\sync_api.py", line 174, in 
-_launch
-    browser = playwright.firefox.launch(**from_options)
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TypeError: BrowserType.launch() got an unexpected keyword argument 'user_data_dir'
-Task was destroyed but it is pending!
-task: <Task cancelling name='Task-11' coro=<Connection.run.<locals>.init() running at 
-C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py:344> wait_for=<Future 
-finished result=None>>
-Task was destroyed but it is pending!
-task: <Task cancelling name='Task-3' coro=<Connection.run.<locals>.init() running at 
-C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py:344> wait_for=<Future 
-finished result=None>>
-Future exception was never retrieved
-future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
-playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
-Future exception was never retrieved
-future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
-playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+LAUNCH OK: persistent
+--- g01_start @ https://accounts.google.com/v3/signin/identifier?flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1590221070:1797325622652135
+TEXT: Loading | Sign in | Use your Google Account | Email or phone | Forgot email? | Not your computer? Use a Private Window to sign in. Learn more about using Guest mode | Next | Create account | English (United States) | Help | Privacy | Terms
+FIELDS: [('INPUT', 'identifier', 'text', 'Email or phone'), ('INPUT', 'hiddenPassword', 'password', None), ('INPUT', 'ca', 'text', 'Type the text you hear or see'), ('INPUT', 'ct', 'hidden', None), ('INPUT', 'usi', 'hidden', None), ('INPUT', 'domain', 'hidden', None), ('INPUT', 'region', 'hidden', None), ('INPUT', '', 'hidden', None)]
+BUTTONS: ['Forgot email?', '', 'Next', 'Create account', '']
+filled 0
+--- g02_filled @ https://accounts.google.com/v3/signin/identifier?flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1590221070:1797325622652135
+TEXT: Loading | Sign in | Use your Google Account | Email or phone | Forgot email? | Not your computer? Use a Private Window to sign in. Learn more about using Guest mode | Next | Create account | English (United States) | Help | Privacy | Terms
+FIELDS: [('INPUT', 'identifier', 'text', 'Email or phone'), ('INPUT', 'hiddenPassword', 'password', None), ('INPUT', 'ca', 'text', 'Type the text you hear or see'), ('INPUT', 'ct', 'hidden', None), ('INPUT', 'usi', 'hidden', None), ('INPUT', 'domain', 'hidden', None), ('INPUT', 'region', 'hidden', None), ('INPUT', '', 'hidden', None)]
+BUTTONS: ['Forgot email?', '', 'Next', 'Create account', '']
+clicked Next
+--- g02_after @ https://accounts.google.com/v3/signin/identifier?flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1590221070:1797325622652135
+TEXT: Loading | Sign in | Use your Google Account | Email or phone | Enter an email or phone number | Forgot email? | Not your computer? Use a Private Window to sign in. Learn more about using Guest mode | Next | Create account | English (United States) | Help | Privacy | Terms
+FIELDS: [('INPUT', 'identifier', 'text', 'Email or phone'), ('INPUT', 'hiddenPassword', 'password', None), ('INPUT', 'ca', 'text', 'Type the text you hear or see'), ('INPUT', 'ct', 'hidden', None), ('INPUT', 'usi', 'hidden', None), ('INPUT', 'domain', 'hidden', None), ('INPUT', 'region', 'hidden', None), ('INPUT', '', 'hidden', None)]
+BUTTONS: ['Forgot email?', '', 'Next', 'Create account', '']
+STOP: gate
+FINAL_URL: https://accounts.google.com/v3/signin/identifier?flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1590221070:1797325622652135
 == uploads ==
+uploaded g01_start.png
+uploaded g02_after.png
+uploaded g02_filled.png
