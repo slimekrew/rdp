@@ -1,6 +1,14 @@
-# id: 280bde68
-# ran: 2026-12-15 07:38:59  elapsed: 1s  host: GitHub Actions 1000000109
+# id: d1a9f0
+# ran: 2026-12-15 08:20:12  elapsed: 3s  host: GitHub Actions 1000000109
 
+== whoami ==
+runneradmin  runnervm7itno
+== chrome ==
+chrome yes: 158.0.8127.108
+edge yes
+== python ==
+exists: True
+Python 3.12.10
 powershell.exe : python.exe : Traceback (most recent call last):
 At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
@@ -8,12 +16,19 @@ At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
     + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-At D:\a\_temp\order.ps1:4 char:1
-+ & 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe' -u $py 2 ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+At D:\a\_temp\order.ps1:16 char:32
++ ... { & $py -V; & $py -c "import playwright,sys;print('playwright',playwr ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-  File "C:\Users\RUNNER~1\AppData\Local\Temp\job_combo_test_py.py", line 2, in <module>
-    from playwright.sync_api import sync_playwright
+  File "<string>", line 1, in <module>
 ModuleNotFoundError: No module named 'playwright'
+== egress ip ==
+{"ip":"20.169.60.140","city":"Phoenix","region":"Arizona","country":"US","loc":"33.4484,-112.0740","org":"AS8075 Microsoft Corporation","postal":"85003","timezone":"America/Phoenix","readme":"https://ipinfo.io/missingauth"}
+== reach ==
+OK  200  https://x.com
+ERR The remote server returned an error: (404) Not Found.  https://api.x.com
+OK  200  https://api.internal.temp-mail.io/api/v3/domains
+OK  200  https://api.mail.tm/domains
+OK  200  https://api.guerrillamail.com/ajax.php?f=get_email_address
