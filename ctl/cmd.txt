@@ -1,17 +1,25 @@
-# id: e2c4a7
+# id: f3b8d2
 $ErrorActionPreference = 'Continue'
-$py = 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe'
-& $py -m pip install --quiet --disable-pip-version-check playwright 2>&1 | Select-Object -Last 3
-& $py -c "import playwright; print('playwright installed')" 2>&1
-$chrome = 'C:\Program Files\Google\Chrome\Application\chrome.exe'
-& $py -c @"
-from playwright.sync_api import sync_playwright
-with sync_playwright() as p:
-    b = p.chromium.launch(headless=True, executable_path=r'$chrome', args=['--no-sandbox'])
-    pg = b.new_page()
-    pg.goto('https://x.com/i/flow/signup', wait_until='domcontentloaded', timeout=60000)
-    print('title:', pg.title())
-    print('url:', pg.url)
-    print('body:', pg.inner_text('body')[:400].replace(chr(10),' | '))
-    b.close()
-"@ 2>&1
+$dir = 'C:\warp'; New-Item -ItemType Directory -Force -Path $dir | Out-Null
+$rel = 'https://github.com/bepass-org/warp-plus/releases/latest/download/warp-plus_windows_amd64.zip'
+try {
+  Invoke-WebRequest -Uri $rel -OutFile "$dir\warp.zip" -TimeoutSec 120 -MaximumRedirection 10
+  Expand-Archive -Path "$dir\warp.zip" -DestinationPath $dir -Force
+  Get-ChildItem $dir | Select-Object Name, Length | Format-Table -AutoSize | Out-String
+} catch { "dl fail: $($_.Exception.Message)" }
+
+$exe = Get-ChildItem $dir -Filter '*.exe' | Select-Object -First 1
+if ($exe) {
+  Start-Process -FilePath $exe.FullName -ArgumentList '--bind','127.0.0.1:8086' -RedirectStandardOutput "$dir\w.log" -RedirectStandardError "$dir\w.err" -WindowStyle Hidden
+  Start-Sleep -Seconds 18
+} else { "no exe" }
+
+"== proxy ip test =="
+try {
+  $r = Invoke-RestMethod -Uri 'https://ipinfo.io/json' -Proxy 'socks5://127.0.0.1:8086' -TimeoutSec 40
+  $r | ConvertTo-Json -Compress
+} catch { "socks test fail: $($_.Exception.Message)" }
+
+"== warp log tail =="
+if (Test-Path "$dir\w.err") { Get-Content "$dir\w.err" -Tail 12 }
+if (Test-Path "$dir\w.log") { Get-Content "$dir\w.log" -Tail 12 }
