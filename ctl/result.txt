@@ -1,0 +1,6 @@
+account None
+password Trav1s!Sc0tt7
+url https://accounts.google.com/lifecycle/steps/signup/crossflowverification/initial
+final Loading
+Verify some info before creating an account
+Google needs to verify some info about your device or phone number before you can continue. This helps keep you and others safe online by preventing
