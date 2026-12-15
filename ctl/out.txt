@@ -1,8 +1,7 @@
-# id: b4e81f
-# ran: 2026-12-15 08:47:06  elapsed: 49s  host: GitHub Actions 1000000109
+# id: c5d92a
+# ran: 2026-12-15 08:48:52  elapsed: 43s  host: GitHub Actions 1000000109
 
 == run ==
-SIG: (self, **launch_options: Any)
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
 At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
@@ -21,32 +20,16 @@ At D:\a\_temp\order.ps1:8 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-C:\shots\job.py:38: LeakWarning: Canvas and WebGL readback return random data, as privacy.resistFingerprinting does in 
-LibreWolf, Tor Browser and Mullvad Browser. Stock Firefox does not do this, so the browser reads as a privacy-hardened 
-Firefox. It is on because the identity claims another OS or GPU than this machine's, whose canvas would show the real 
-one. Pass `canvas_noise=False` to keep stock canvas behaviour.
-If this is intentional, pass `i_know_what_im_doing=True`.
-  with Camoufox(headless=True, os="windows", locale="en-US",
---- c01_landing @ https://x.com/i/jf/onboarding/web?mode=signup
+--- e01_typed_email @ https://x.com/i/jf/onboarding/web?mode=signup
 TEXT: See what's happening |  | Select an option below: |  | Continue with phone |  | Continue with Google |  | Continue with Apple |  | or |  | Email or username |  | Continue |  | By continuing, you agree to our Terms of Service, Privacy Policy and Cookie Use.
 inputs: [('username_or_email', 'text'), ('password', 'password')]
-buttons: ['Continue with phone', 'Continue with Apple', '']
---- c02_phone @ https://x.com/i/jf/onboarding/web?mode=signup#/s/signup_phone/r-34xs8h
-TEXT: X - The Everything App / X |  | Enter your phone number |  | 🇺🇸 | +1 |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue
-inputs: [('prelude_dispatch_id', 'hidden'), ('phone', 'tel')]
-buttons: ['🇺🇸\n+1', 'Privacy Options', '', 'Privacy Options', '', '']
---- c03_filled @ https://x.com/i/jf/onboarding/web?mode=signup#/s/signup_phone/r-34xs8h
-TEXT: X - The Everything App / X |  | Enter your phone number |  | 🇺🇦 | +380 |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue
-inputs: [('prelude_dispatch_id', 'hidden'), ('phone', 'tel')]
-buttons: ['🇺🇦\n+380', 'Privacy Options', '', 'Continue', 'Privacy Options', '', 'Continue', '']
-submitted
---- c04_after @ https://x.com/i/jf/onboarding/web?mode=signup#/s/signup_phone/r-34xs8h
-TEXT: X - The Everything App / X |  | Enter your phone number |  | 🇺🇦 | +380 |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue |  | Sorry, something is not right. Please try using a different method to sign up.
-inputs: [('prelude_dispatch_id', 'hidden'), ('phone', 'tel')]
-buttons: ['🇺🇦\n+380', 'Privacy Options', '', 'Continue', 'Privacy Options', '', 'Continue', '']
-FINAL_URL: https://x.com/i/jf/onboarding/web?mode=signup#/s/signup_phone/r-34xs8h
+buttons: ['Continue with phone', 'Continue with Apple', 'Continue', 'Continue', '']
+clicked continue
+--- e02_after_continue @ https://x.com/i/jf/onboarding/web?mode=signup
+TEXT: See what's happening |  | Select an option below: |  | Continue with phone |  | Continue with Google |  | Continue with Apple |  | or |  | Email or username |  | Continue |  | Sorry, something is not right. Please try using a different method to sign up. |  | By continuing, you agree to our Terms of Service, Privacy Policy and Cookie Use.
+inputs: [('username_or_email', 'text'), ('password', 'password')]
+buttons: ['Continue with phone', 'Continue with Apple', 'Continue', 'Continue', '']
+FINAL_URL: https://x.com/i/jf/onboarding/web?mode=signup
 == uploads ==
-uploaded c01_landing.png
-uploaded c02_phone.png
-uploaded c03_filled.png
-uploaded c04_after.png
+uploaded e01_typed_email.png
+uploaded e02_after_continue.png
