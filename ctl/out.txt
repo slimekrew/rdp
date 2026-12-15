@@ -1,41 +1,39 @@
-# id: e8a24d
-# ran: 2026-12-15 08:42:27  elapsed: 87s  host: GitHub Actions 1000000109
+# id: f1d6b8
+# ran: 2026-12-15 08:45:21  elapsed: 71s  host: GitHub Actions 1000000109
 
-== run ==
-===== ATTEMPT ua phone=+380912644300 ua=desktop
---- ua_a_landing @ https://x.com/i/jf/onboarding/web?mode=signup
-TEXT: See what's happening |  | Select an option below: |  | Continue with phone |  | Continue with Google | Continue with Google |  | Continue with Apple |  | or |  | Email or username |  | Continue |  | By continuing, you agree to our Terms of Service, Privacy Policy and Cookie Use.
-inputs: [('username_or_email', 'text'), ('password', 'password')]
-buttons: ['Continue with phone', 'Continue with Apple', '']
-submitted via 'Continue'
---- ua_b_after @ https://x.com/i/jf/onboarding/web?mode=signup#/s/signup_phone/r-34xs8h
-TEXT: X - The Everything App / X |  | Enter your phone number |  | 🇺🇦 | +380 |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue |  | Sorry, something is not right. Please try using a different method to sign up.
-inputs: [('prelude_dispatch_id', 'hidden'), ('phone', 'tel')]
-buttons: ['🇺🇦\n+380', 'Privacy Options', '', 'Continue', 'Privacy Options', '', 'Continue', '']
-===== ATTEMPT ci phone=+2250151559572 ua=desktop
---- ci_a_landing @ https://x.com/i/jf/onboarding/web?mode=signup
-TEXT: See what's happening |  | Select an option below: |  | Continue with phone |  | Continue with Google | Continue with Google |  | Continue with Apple |  | or |  | Email or username |  | Continue |  | By continuing, you agree to our Terms of Service, Privacy Policy and Cookie Use.
-inputs: [('username_or_email', 'text'), ('password', 'password')]
-buttons: ['Continue with phone', 'Continue with Apple', '']
-submitted via 'Continue'
---- ci_b_after @ https://x.com/i/jf/onboarding/web?mode=signup#/s/signup_phone/r-34xs8h
-TEXT: X - The Everything App / X |  | Enter your phone number |  | 🇺🇸 | +1 |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue |  | Sorry, something is not right. Please try using a different method to sign up.
-inputs: [('prelude_dispatch_id', 'hidden'), ('phone', 'tel')]
-buttons: ['🇺🇸\n+1', 'Privacy Options', '', 'Continue', 'Privacy Options', '', 'Continue', '']
-===== ATTEMPT mob phone= ua=mobile
---- mob_a_landing @ https://x.com/i/jf/onboarding/web?mode=signup
-TEXT: See what's happening |  | Select an option below: |  | Continue with phone |  | Continue with Google | Continue with Google |  | Continue with Apple |  | or |  | Email or username |  | Continue |  | By continuing, you agree to our Terms of Service, Privacy Policy and Cookie Use.
-inputs: [('username_or_email', 'text'), ('password', 'password')]
-buttons: ['Continue with phone', 'Continue with Apple', '']
-enter fallback
---- mob_b_after @ https://x.com/i/jf/onboarding/web?mode=signup#/s/signup_phone/r-34xs8h
-TEXT: X - The Everything App / X |  | Enter your phone number |  | 🇺🇸 | +1 |  | Please fill out this field. |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue
-inputs: [('prelude_dispatch_id', 'hidden'), ('phone', 'tel')]
-buttons: ['🇺🇸\n+1', 'Privacy Options', '', 'Privacy Options', '', '']
-== uploads ==
-uploaded ci_a_landing.png
-uploaded ci_b_after.png
-uploaded mob_a_landing.png
-uploaded mob_b_after.png
-uploaded ua_a_landing.png
-uploaded ua_b_after.png
+== install camoufox ==
+camoufox <module 'camoucore.camoucat.__version__' from 'C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\camoucat\\__version__.py'>
+powershell.exe : python.exe : 
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
+At D:\a\_temp\0ecf7623-304f-47a4-b4d7-7806c47ad676.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (python.exe : C:...__init__.py:6: :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
+`import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
+now.
+At D:\a\_temp\order.ps1:6 char:1
++ & $py -c "import camoufox; print('camoufox', getattr(camoufox,'__vers ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  alias(globals(), "camoucore.camoucat")
+== fetch browser ==
+Extracting Camoucat: 
+C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
+9.0-beta.48-680adb4f
+  Extracting ---------------------------------------- 100%
+
+Camoucat v159.0-beta.48 installed.
+Path: 
+C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
+9.0-beta.48-680adb4f
+  Downloading GeoIP AIO by daijro -------------- 54.1/54.1 MB 75.1 MB/s 0:00:00
+  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
+Downloading fpgen model model-2/2026: 
+https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
+== cache dir ==
+no cache at C:\Users\runneradmin\AppData\Local\camoufox
