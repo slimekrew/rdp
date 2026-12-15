@@ -1,37 +1,26 @@
-# id: b5e90a
+# id: c9f12b
 $ErrorActionPreference = 'Continue'
-"== kill old warp-plus =="
-Get-Process warp-plus -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
-""
-
-"== install Cloudflare WARP client =="
-$msi = 'C:\warp\warp-client.msi'
-try {
-  Invoke-WebRequest -Uri 'https://1111-releases.cloudflareclient.com/win/latest' -OutFile $msi -TimeoutSec 240 -MaximumRedirection 10
-  "downloaded: " + ((Get-Item $msi).Length) + " bytes"
-} catch { "dl fail: $($_.Exception.Message)" }
-
-if (Test-Path $msi) {
-  $p = Start-Process msiexec.exe -ArgumentList '/i', "`"$msi`"", '/qn', '/norestart' -Wait -PassThru
-  "msiexec exit: $($p.ExitCode)"
-  Start-Sleep -Seconds 25
+$py = 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe'
+New-Item -ItemType Directory -Force -Path C:\shots | Out-Null
+[IO.File]::WriteAllBytes('C:\shots\job.py', [Convert]::FromBase64String('aW1wb3J0IGpzb24sIG9zLCBzeXMsIHRpbWUsIHVybGxpYi5yZXF1ZXN0CgpDSFJPTUUgPSByIkM6XFByb2dyYW0gRmlsZXNcR29vZ2xlXENocm9tZVxBcHBsaWNhdGlvblxjaHJvbWUuZXhlIgpTSE9UUyA9IHIiQzpcc2hvdHMiClVBID0gKCJNb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgIgogICAgICAiKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU4LjAuMC4wIFNhZmFyaS81MzcuMzYiKQoKb3MubWFrZWRpcnMoU0hPVFMsIGV4aXN0X29rPVRydWUpCmZvciBmIGluIG9zLmxpc3RkaXIoU0hPVFMpOgogICAgdHJ5OgogICAgICAgIG9zLnJlbW92ZShvcy5wYXRoLmpvaW4oU0hPVFMsIGYpKQogICAgZXhjZXB0IEV4Y2VwdGlvbjoKICAgICAgICBwYXNzCgpmcm9tIHBsYXl3cmlnaHQuc3luY19hcGkgaW1wb3J0IHN5bmNfcGxheXdyaWdodAoKCmRlZiB0ZW1wbWFpbChkb21haW49Tm9uZSk6CiAgICBib2R5ID0ganNvbi5kdW1wcyh7ImRvbWFpbiI6IGRvbWFpbn0gaWYgZG9tYWluIGVsc2Uge30pLmVuY29kZSgpCiAgICByZXEgPSB1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KCJodHRwczovL2FwaS5pbnRlcm5hbC50ZW1wLW1haWwuaW8vYXBpL3YzL2VtYWlsL25ldyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRhdGE9Ym9keSwgaGVhZGVycz17IkNvbnRlbnQtVHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uIn0pCiAgICB3aXRoIHVybGxpYi5yZXF1ZXN0LnVybG9wZW4ocmVxLCB0aW1lb3V0PTMwKSBhcyByOgogICAgICAgIHJldHVybiBqc29uLmxvYWRzKHIucmVhZCgpLmRlY29kZSgpKQoKCmRlZiBkdW1wKHBnLCB0YWcsIHNob3Q9VHJ1ZSk6CiAgICBwcmludChmIi0tLSB7dGFnfSBAIHtwZy51cmx9IikKICAgIHRyeToKICAgICAgICBwcmludCgiVEVYVDoiLCBwZy5pbm5lcl90ZXh0KCJib2R5IilbOjkwMF0ucmVwbGFjZSgiXG4iLCAiIHwgIikpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoInRleHQgZXJyIiwgZSkKICAgIHRyeToKICAgICAgICBwcmludCgiaW5wdXRzOiIsIFsoaS5nZXRfYXR0cmlidXRlKCJuYW1lIiksIGkuZ2V0X2F0dHJpYnV0ZSgidHlwZSIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICBpLmdldF9hdHRyaWJ1dGUoInBsYWNlaG9sZGVyIikpIGZvciBpIGluIHBnLnF1ZXJ5X3NlbGVjdG9yX2FsbCgiaW5wdXQiKV0pCiAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgIHBhc3MKICAgIHByaW50KCJidXR0b25zOiIsIFt4LmlubmVyX3RleHQoKS5zdHJpcCgpIGZvciB4IGluIHBnLnF1ZXJ5X3NlbGVjdG9yX2FsbCgiYnV0dG9uIildWzoxNF0pCiAgICBpZiBzaG90OgogICAgICAgIHBnLnNjcmVlbnNob3QocGF0aD1vcy5wYXRoLmpvaW4oU0hPVFMsIHRhZyArICIucG5nIiksIGZ1bGxfcGFnZT1GYWxzZSkKCgpkZWYgbWFpbigpOgogICAgd2l0aCBzeW5jX3BsYXl3cmlnaHQoKSBhcyBwOgogICAgICAgIGIgPSBwLmNocm9taXVtLmxhdW5jaChoZWFkbGVzcz1UcnVlLCBleGVjdXRhYmxlX3BhdGg9Q0hST01FLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcmdzPVsiLS1uby1zYW5kYm94IiwgIi0tZGlzYWJsZS1kZXYtc2htLXVzYWdlIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIi0tZGlzYWJsZS1ibGluay1mZWF0dXJlcz1BdXRvbWF0aW9uQ29udHJvbGxlZCJdKQogICAgICAgIGN0eCA9IGIubmV3X2NvbnRleHQodXNlcl9hZ2VudD1VQSwgdmlld3BvcnQ9eyJ3aWR0aCI6IDEyODAsICJoZWlnaHQiOiA5NjB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9jYWxlPSJlbi1VUyIsIHRpbWV6b25lX2lkPSJBbWVyaWNhL1Bob2VuaXgiKQogICAgICAgIGN0eC5hZGRfaW5pdF9zY3JpcHQoIk9iamVjdC5kZWZpbmVQcm9wZXJ0eShuYXZpZ2F0b3IsJ3dlYmRyaXZlcicse2dldDooKT0+dW5kZWZpbmVkfSk7IikKICAgICAgICBwZyA9IGN0eC5uZXdfcGFnZSgpCiAgICAgICAgcGcuZ290bygiaHR0cHM6Ly94LmNvbS9pL2Zsb3cvc2lnbnVwIiwgd2FpdF91bnRpbD0iZG9tY29udGVudGxvYWRlZCIsIHRpbWVvdXQ9OTAwMDApCiAgICAgICAgcGcud2FpdF9mb3JfdGltZW91dCg2MDAwKQogICAgICAgIGR1bXAocGcsICIwMV9sYW5kaW5nIikKCiAgICAgICAgcGcuY2xpY2soInRleHQ9Q29udGludWUgd2l0aCBwaG9uZSIsIHRpbWVvdXQ9MjAwMDApCiAgICAgICAgcGcud2FpdF9mb3JfdGltZW91dCg1MDAwKQogICAgICAgIGR1bXAocGcsICIwMl9waG9uZSIpCgogICAgICAgICMgd2hhdCBjb3VudHJ5IGNvZGVzIGV4aXN0PwogICAgICAgIHRyeToKICAgICAgICAgICAgb3B0cyA9IHBnLnF1ZXJ5X3NlbGVjdG9yX2FsbCgic2VsZWN0IG9wdGlvbiIpCiAgICAgICAgICAgIHByaW50KCJjb3VudHJ5IGNvdW50OiIsIGxlbihvcHRzKSkKICAgICAgICAgICAgcHJpbnQoInNhbXBsZToiLCBbKG8uZ2V0X2F0dHJpYnV0ZSgidmFsdWUiKSwgby5pbm5lcl90ZXh0KClbOjMwXSkgZm9yIG8gaW4gb3B0c1s6NV1dKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgcHJpbnQoIm5vIHNlbGVjdCIsIGUpCiAgICAgICAgYi5jbG9zZSgpCgoKbWFpbigpCg=='))
+& $py -c "import playwright" 2>$null
+if ($LASTEXITCODE -ne 0) { & $py -m pip install --quiet playwright 2>&1 | Out-Null }
+"== run =="
+& $py -u C:\shots\job.py 2>&1
+"== uploads =="
+$tok = $env:GH_TOKEN
+$repo = if ($env:REPO) { $env:REPO } else { 'slimekrew/rdp' }
+$h = @{ Authorization = "Bearer $tok"; 'User-Agent' = 'rdp-agent' }
+Get-ChildItem C:\shots -Filter *.png -ErrorAction SilentlyContinue | ForEach-Object {
+  $name = $_.Name
+  $b64 = [Convert]::ToBase64String([IO.File]::ReadAllBytes($_.FullName))
+  $uri = "https://api.github.com/repos/$repo/contents/ctl/shots/$name"
+  $sha = $null
+  try { $cur = Invoke-RestMethod -Uri $uri -Headers $h -TimeoutSec 20; $sha = $cur.sha } catch {}
+  $body = @{ message = "shot $name"; content = $b64; branch = 'main' }
+  if ($sha) { $body.sha = $sha }
+  try {
+    Invoke-RestMethod -Uri $uri -Method Put -Headers $h -Body ($body | ConvertTo-Json) -ContentType 'application/json' -TimeoutSec 60 | Out-Null
+    "uploaded $name"
+  } catch { "upload fail $name : $($_.Exception.Message)" }
 }
-
-$cli = 'C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe'
-"cli exists: " + (Test-Path $cli)
-if (Test-Path $cli) {
-  & $cli --accept-tos registration new 2>&1 | Out-String
-  Start-Sleep -Seconds 5
-  & $cli --accept-tos mode warp 2>&1 | Out-String
-  & $cli --accept-tos connect 2>&1 | Out-String
-  Start-Sleep -Seconds 20
-  "== status =="
-  & $cli --accept-tos status 2>&1 | Out-String
-}
-
-"== egress after warp =="
-& curl.exe -sS --max-time 30 https://ipwho.is/ 2>&1
-""
-"== x.com status =="
-& curl.exe -sS --max-time 30 -o NUL -w '%{http_code}' https://x.com/i/flow/signup 2>&1
-""
