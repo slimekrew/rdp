@@ -1,5 +1,5 @@
-# id: d2f4c6
-# ran: 2026-12-15 08:51:18  elapsed: 42s  host: GitHub Actions 1000000109
+# id: e6b1d9
+# ran: 2026-12-15 08:54:30  elapsed: 57s  host: GitHub Actions 1000000109
 
 == run ==
 powershell.exe : python.exe : 
@@ -20,17 +20,11 @@ At D:\a\_temp\order.ps1:8 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-===== us_dummy +14155550100
-RESULT: X - The Everything App / X |  | Confirm you're a human |  | Before signing into X, we need to verify that you're a real person |  | Your browser may prompt you to allow camera permissions. |  | Your photo will never be stored or used to identify you. This check flashes different colors. Use caution if you are photosensitive. |  | Confirm with Face
-===== uk_dummy +447700900123
-Traceback (most recent call last):
-  File "C:\shots\job.py", line 55, in <module>
-    main()
-  File "C:\shots\job.py", line 51, in main
-    try_number(pg, "uk_dummy", "+447700900123")
-  File "C:\shots\job.py", line 26, in try_number
-    inp.click()
-    ^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'click'
+===== ng_mtn +2347054405809
+RESULT: X - The Everything App / X |  | Enter your phone number |  | 🇳🇬 | +234 |  | We'll send an SMS verification code. By entering your number, you agree to receive transactional messaging about your account. Others will be able to find you by phone number. |  | Privacy Options |  | Continue |  | Sorry, something is not right. Please try using a different method to sign up.
+===== kg_beeline +996226568654
+no phone input
+===== kz_beeline +77018608210
+no phone input
 == uploads ==
-uploaded n_us_dummy.png
+uploaded n_ng_mtn.png
