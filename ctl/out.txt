@@ -1,43 +1,40 @@
-# id: rdt0013
-# ran: 2026-12-17 18:12:53  elapsed: 35s  host: GitHub Actions 1000000120
+# id: rdt0014
+# ran: 2026-12-17 18:15:24  elapsed: 56s  host: GitHub Actions 1000000120
 
-ADAPTERS:
-
-Name            Status InterfaceDescription                           
-----            ------ --------------------                           
-Ethernet 4      Up     Mellanox ConnectX-4 Lx Virtual Ethernet Adapter
-CloudflareWARP  Up     Cloudflare WARP Interface Tunnel               
-Ethernet 3      Up     Microsoft Hyper-V Network Adapter #3           
-vEthernet (nat) Up     Hyper-V Virtual Ethernet Adapter               
-
-
-
-disable ipv6 on CloudflareWARP enabled=True
-disable ipv6 on Ethernet 3 enabled=True
-disable ipv6 on vEthernet (nat) enabled=True
-Success
-Success
-TRACE:
-
-ip=2a09:bac5:6213:28::4:34f
-colo=SJC
-loc=US
-warp=on
-old=302
-GOTO OK https://old.reddit.com/ 200 reddit: the front page of the internet https://old.reddit.com/
-BODY START jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFU
-OLD USER wtfstillboolin uh h1hb56jyce6c855d17eb206cd0ffd4948e9fd3e601bb44eeae
-FETCH /api/v1/me.json 200 {"features": {"modmail_harassment_filter": true, "mod_service_mute_writes": true, "promoted_trend_blanks": true, "show_amp_link": true, "mweb_in_feed_refresh": {"owner": "growth", "variant": "random", "experiment_id": 507}, "mweb_comments_banner": {"owner": "ads", "variant": "control_2", "experiment
-FETCH /api/me.json 200 {"loid": "000000002h0rngzmz9", "loid_created": 1782120688129, "kind": "t2", "data": {"is_employee": false, "has_visited_new_profile": false, "is_friend": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "pref_show_trending": true, "subreddit": {"default_set": 
-FETCH /r/Baguio/about/rules.json?raw_json=1 200 {"rules": [], "site_rules": ["Spam", "Personal and confidential information", "Threatening, harassing, or inciting violence"], "site_rules_flow": [{"reasonTextToShow": "This is spam", "reasonText": "This is spam"}, {"nextStepHeader": "In what way?", "reasonTextToShow": "This is abusive or harassing"
-FETCH /r/Baguio/about.json?raw_json=1 200 {"kind": "t5", "data": {"user_flair_background_color": null, "submit_text_html": null, "restrict_posting": true, "user_is_banned": false, "free_form_reports": true, "wiki_enabled": true, "user_is_muted": false, "user_can_flair_in_sr": true, "display_name": "baguio", "header_img": null, "title": "Bag
-CONFIG none
-GOTO OK https://www.reddit.com/ 200 Reddit - The heart of the internet https://www.reddit.com/
-BODY START Skip to main content | Reddit - The heart of the internet | Advertise on Reddit |   | Open chat | Create | Create post | Open inbox | Expand user menu | For You | Following | Repost | How do you make new friends in Manila? | r/adviceph | • | 4 hr. ago | How do you make new friends in Manila? |  | Problem/Goal:  |  | How do you make new fr
-FETCH /api/v1/me.json 200 {"features": {"modmail_harassment_filter": true, "mod_service_mute_writes": true, "promoted_trend_blanks": true, "show_amp_link": true, "mweb_in_feed_refresh": {"owner": "growth", "variant": "random", "experiment_id": 507}, "mweb_comments_banner": {"owner": "ads", "variant": "control_2", "experiment
-FETCH /api/me.json 200 {"loid": "000000002h0rngzmz9", "loid_created": 1782120688129, "kind": "t2", "data": {"is_employee": false, "has_visited_new_profile": false, "is_friend": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "pref_show_trending": true, "subreddit": {"default_set": 
-FETCH /r/Baguio/about/rules.json?raw_json=1 200 {"rules": [], "site_rules": ["Spam", "Personal and confidential information", "Threatening, harassing, or inciting violence"], "site_rules_flow": [{"reasonTextToShow": "This is spam", "reasonText": "This is spam"}, {"nextStepHeader": "In what way?", "reasonTextToShow": "This is abusive or harassing"
-FETCH /r/Baguio/about.json?raw_json=1 200 {"kind": "t5", "data": {"user_flair_background_color": null, "submit_text_html": null, "restrict_posting": true, "user_is_banned": false, "free_form_reports": true, "wiki_enabled": true, "user_is_muted": false, "user_can_flair_in_sr": true, "display_name": "baguio", "header_img": null, "title": "Bag
-CONFIG none
-
-
+ME wtfstillboolin link 1 comment 0 modhash 4xd2enltss...
+ABOUT Baguio subs 72329 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT PinoyTraveller subs 21042 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT PinoyOFW subs 11764 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT PhilippinesTourism subs 9322 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT PHTravellers subs 3738 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT FilipinoAmericans subs 8557 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT FilipinoChinese subs 1524 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT PHGaming subs 7600 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT inthephilippines subs 45747 type any restrict_posting True restrict_commenting False subreddit_type public private False can_post? False
+ABOUT PHFoodies subs 37 type any restrict_posting True restrict_commenting False subreddit_type restricted private False can_post? False
+ABOUT cryptocurrencyph subs 464 type any restrict_posting True restrict_commenting False subreddit_type restricted private False can_post? False
+SUBMIT Baguio status 200 url https://old.reddit.com/r/Baguio/submit?selftext=true title baguio: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['INPUT', 'flair_enabled', 'flair_enabled', 'checkbox', 'on'], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'baguio'], ['BUTTON', '', '', 'submit', 'select'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SUBMIT PinoyTraveller status 200 url https://old.reddit.com/r/PinoyTraveller/submit?selftext=true title PinoyTraveller: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'PinoyTraveller'], ['BUTTON', '', '', 'submit', 'select'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SUBMIT PinoyOFW status 200 url https://old.reddit.com/r/PinoyOFW/submit?selftext=true title PinoyOFW: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['INPUT', 'flair_enabled', 'flair_enabled', 'checkbox', 'on'], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'PinoyOFW'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SUBMIT PhilippinesTourism status 200 url https://old.reddit.com/r/PhilippinesTourism/submit?selftext=true title PhilippinesTourism: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['INPUT', 'flair_enabled', 'flair_enabled', 'checkbox', 'on'], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'PhilippinesTourism'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SUBMIT PHTravellers status 200 url https://old.reddit.com/r/PHTravellers/submit?selftext=true title PHTravellers: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['INPUT', 'flair_enabled', 'flair_enabled', 'checkbox', 'on'], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'PHTravellers'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SUBMIT FilipinoAmericans status 200 url https://old.reddit.com/r/FilipinoAmericans/submit?selftext=true title FilipinoAmericans: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'FilipinoAmericans'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SUBMIT FilipinoChinese status 200 url https://old.reddit.com/r/FilipinoChinese/submit?selftext=true title FilipinoChinese: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['INPUT', 'flair_enabled', 'flair_enabled', 'checkbox', 'on'], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'FilipinoChinese'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SUBMIT PHGaming status 200 url https://old.reddit.com/r/PHGaming/submit?selftext=true title PHGaming: submit USER wtfstillboolin
+   TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-F
+   FIELDS [['BUTTON', '', 'redesign-beta-optin-btn', 'submit', 'GET NEW REDDIT'], ['INPUT', 'q', '', 'text', ''], ['INPUT', 'flair_enabled', 'flair_enabled', 'checkbox', 'on'], ['TEXTAREA', 'title', '', 'textarea', ''], ['TEXTAREA', 'text', '', 'textarea', ''], ['INPUT', 'submit_type', 'submit_type_profile', 'radio', 'profile'], ['INPUT', 'submit_type', 'submit_type_subreddit', 'radio', 'subreddit'], ['INPUT', 'sr', 'sr-autocomplete', 'text', 'PHGaming'], ['INPUT', 'sendreplies', 'sendreplies', 'checkbox', 'on'], ['BUTTON', 'submit', '', 'submit', 'submit']]
+SHOT SAVED
