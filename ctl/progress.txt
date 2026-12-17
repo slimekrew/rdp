@@ -1,4 +1,3 @@
-VISIT ERR FilipinoChinese Error
 FAIL FilipinoChinese 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 12/50 pluggingph img=proof2.jpg
 VISIT ERR pluggingph Error
@@ -78,3 +77,4 @@ FAIL BPOinPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted m
 VISIT ERR OnlineJobsPH Error
 VISIT ERR OnlineJobsPH Error
 FAIL OnlineJobsPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 36/50 cryptocurrencyph img=proof2.jpg
