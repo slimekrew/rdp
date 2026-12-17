@@ -1,6 +1,40 @@
-# id: rdt0010
+# id: rdt0011
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
-New-Item -ItemType Directory -Force -Path C:\shots | Out-Null
-[IO.File]::WriteAllBytes("C:\shots\reddit_submit_probe.py", [Convert]::FromBase64String("aW1wb3J0IHN5cywganNvbgpzeXMuc3Rkb3V0LnJlY29uZmlndXJlKGVuY29kaW5nPSJ1dGYtOCIsIGVycm9ycz0icmVwbGFjZSIpCmZyb20gY2Ftb3VjYXQuc3luY19hcGkgaW1wb3J0IENhbW91Y2F0CnRleHQgPSBvcGVuKHIiQzpccmVkZGl0LnR4dCIsIGVuY29kaW5nPSJ1dGYtOC1zaWciKS5yZWFkKCkKbGluZXMgPSBbbC5zdHJpcCgpIGZvciBsIGluIHRleHQuc3BsaXRsaW5lcygpIGlmIGwuc3RyaXAoKV0KY29va2llcyA9IHt9CmkgPSAwCndoaWxlIGkgPCBsZW4obGluZXMpOgogICAgaWYgbGluZXNbaV0gaW4gKCJyZWRkaXRfc2Vzc2lvbiIsICJ0b2tlbl92MiIpIGFuZCBpICsgMSA8IGxlbihsaW5lcyk6CiAgICAgICAgY29va2llc1tsaW5lc1tpXV0gPSBsaW5lc1tpKzFdOyBpICs9IDIKICAgIGVsc2U6IGkgKz0gMQp3aXRoIENhbW91Y2F0KGhlYWRsZXNzPVRydWUsIG9zPSJ3aW5kb3dzIiwgaHVtYW5pemU9VHJ1ZSwgZ2VvaXA9VHJ1ZSwgYmxvY2tfd2VicnRjPVRydWUsIGZpbmdlcnByaW50X3ByZXNldD1UcnVlLCBjYW52YXNfbm9pc2U9VHJ1ZSwgcGluX2NwdV9jb3Jlcz1UcnVlLCBpX2tub3dfd2hhdF9pbV9kb2luZz1UcnVlKSBhcyBicm93c2VyOgogICAgcGFnZSA9IGJyb3dzZXIubmV3X3BhZ2UoKQogICAgcGFnZS5jb250ZXh0LmFkZF9jb29raWVzKFt7Im5hbWUiOiBrLCAidmFsdWUiOiB2LCAiZG9tYWluIjogIi5yZWRkaXQuY29tIiwgInBhdGgiOiAiLyIsICJzZWN1cmUiOiBUcnVlLCAiaHR0cE9ubHkiOiBUcnVlLCAic2FtZVNpdGUiOiAiTGF4In0gZm9yIGssdiBpbiBjb29raWVzLml0ZW1zKCldKQogICAgcGFnZS5nb3RvKCJodHRwczovL29sZC5yZWRkaXQuY29tLyIsIHdhaXRfdW50aWw9ImRvbWNvbnRlbnRsb2FkZWQiLCB0aW1lb3V0PTYwMDAwKQogICAgcGFnZS53YWl0X2Zvcl90aW1lb3V0KDI1MDApCiAgICBwcmludCgiTE9HSU4gVVNFUjoiLCBwYWdlLmV2YWx1YXRlKCJkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCcjaGVhZGVyLWJvdHRvbS1yaWdodCAudXNlciBhJyk/LnRleHRDb250ZW50IHx8ICcnIiksIGZsdXNoPVRydWUpCiAgICBwcmludCgiVUggRklFTEQgSE9NRToiLCBwYWdlLmV2YWx1YXRlKCJkb2N1bWVudC5xdWVyeVNlbGVjdG9yKCdpbnB1dFtuYW1lPXVoXScpPy52YWx1ZSB8fCAnJyIpLCBmbHVzaD1UcnVlKQogICAgcHJpbnQoIlJFRERJVCBDT05GSUc6IiwgcGFnZS5ldmFsdWF0ZSgid2luZG93LnJlZGRpdCA/IE9iamVjdC5rZXlzKHdpbmRvdy5yZWRkaXQpLnNsaWNlKDAsMjApLmpvaW4oJywnKSA6ICdub25lJyIpLCBmbHVzaD1UcnVlKQogICAgZm9yIHVybCBpbiBbImh0dHBzOi8vb2xkLnJlZGRpdC5jb20vci9CYWd1aW8vc3VibWl0P3NlbGZ0ZXh0PXRydWUiXToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHIgPSBwYWdlLmdvdG8odXJsLCB3YWl0X3VudGlsPSJkb21jb250ZW50bG9hZGVkIiwgdGltZW91dD02MDAwMCkKICAgICAgICAgICAgcGFnZS53YWl0X2Zvcl90aW1lb3V0KDMwMDApCiAgICAgICAgICAgIHByaW50KCJHT1RPIiwgdXJsLCByLnN0YXR1cyBpZiByIGVsc2UgTm9uZSwgInRpdGxlOiIsIHBhZ2UudGl0bGUoKVs6MTAwXSwgInVybDoiLCBwYWdlLnVybCwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgcHJpbnQoIlRFWFQ6IiwgcGFnZS5ldmFsdWF0ZSgiZG9jdW1lbnQuYm9keS5pbm5lclRleHQuc2xpY2UoMCwxMjAwKS5yZXBsYWNlKC9cXG4vZywnIHwgJykiKSwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgZmllbGRzID0gcGFnZS5ldmFsdWF0ZSgiQXJyYXkuZnJvbShkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCdpbnB1dCx0ZXh0YXJlYSxidXR0b24sc2VsZWN0JykpLnNsaWNlKDAsNjApLm1hcChlID0+IFtlLnRhZ05hbWUsIGUubmFtZXx8JycsIGUuaWR8fCcnLCBlLnR5cGV8fCcnLCAoZS5pbm5lclRleHR8fGUudmFsdWV8fCcnKS5zbGljZSgwLDYwKV0pIikKICAgICAgICAgICAgZm9yIGYgaW4gZmllbGRzOiBwcmludCgiRklFTEQiLCBmLCBmbHVzaD1UcnVlKQogICAgICAgICAgICBwcmludCgiVUggRklFTEQgU1VCTUlUOiIsIHBhZ2UuZXZhbHVhdGUoImRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ2lucHV0W25hbWU9dWhdJyk/LnZhbHVlIHx8ICcnIiksIGZsdXNoPVRydWUpCiAgICAgICAgICAgIHBhZ2Uuc2NyZWVuc2hvdChwYXRoPXIiQzpcc2hvdHNcYmFndWlvX3N1Ym1pdC5wbmciKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgcHJpbnQoIkVSUiIsIHR5cGUoZSkuX19uYW1lX18sIHN0cihlKVs6MjAwXSwgZmx1c2g9VHJ1ZSkK"))
-& $py -u C:\shots\reddit_submit_probe.py 2>&1
+Write-Output "TRACE4:"
+& curl.exe -4 -s -m 20 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
+Write-Output "TRACE6:"
+& curl.exe -6 -s -m 20 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
+@'
+import sys
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+from camoucat.sync_api import Camoucat
+text = open(r"C:\reddit.txt", encoding="utf-8-sig").read()
+lines=[l.strip() for l in text.splitlines() if l.strip()]
+cookies={}
+i=0
+while i < len(lines):
+    if lines[i] in ("reddit_session","token_v2") and i+1 < len(lines):
+        cookies[lines[i]]=lines[i+1]; i+=2
+    else: i+=1
+for prefs in [{"network.dns.disableIPv6": True}, None]:
+    print("=== PREFS", prefs, flush=True)
+    try:
+        kw = dict(headless=True, os="windows", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, i_know_what_im_doing=True)
+        if prefs: kw["firefox_user_prefs"] = prefs
+        with Camoucat(**kw) as browser:
+            page = browser.new_page()
+            page.context.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in cookies.items()])
+            for attempt in range(3):
+                try:
+                    r = page.goto("https://old.reddit.com/", wait_until="domcontentloaded", timeout=45000)
+                    page.wait_for_timeout(2500)
+                    print("GOTO OK", r.status if r else None, page.title()[:80], page.url, "user", page.evaluate("document.querySelector('#header-bottom-right .user a')?.textContent || ''"), flush=True)
+                    break
+                except Exception as e:
+                    print("GOTO ERR", attempt, type(e).__name__, str(e)[:120], flush=True)
+                    page.wait_for_timeout(3000)
+    except Exception as e:
+        print("LAUNCH ERR", type(e).__name__, str(e)[:200], flush=True)
+'@ | Set-Content -Path C:\shots\warp_test2.py -Encoding utf8
+& $py -u C:\shots\warp_test2.py 2>&1
