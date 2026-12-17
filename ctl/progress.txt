@@ -58,3 +58,4 @@ FAIL Iloilo 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted me
 FAIL Pampanga 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 23/50 Batangas img=proof1.jpg
 FAIL Batangas 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 24/50 Cavite img=proof2.jpg
