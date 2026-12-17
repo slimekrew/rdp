@@ -61,3 +61,4 @@ FAIL Batangas 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted 
 ==== 24/50 Cavite img=proof2.jpg
 FAIL Cavite 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 25/50 Laguna img=proof1.jpg
+FAIL Laguna 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
