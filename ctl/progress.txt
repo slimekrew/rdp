@@ -1,5 +1,4 @@
 VISIT ERR PhilippinesTravel Error
-VISIT ERR PhilippinesTravel Error
 FAIL PhilippinesTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 28/50 PHJobs img=proof2.jpg
 VISIT ERR PHJobs Error
@@ -78,3 +77,4 @@ FAIL AskPinoyMen 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trust
 ==== 49/50 pinoyfood img=proof1.jpg
 FAIL pinoyfood 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 50/50 FilipinoTravel img=proof2.jpg
+FAIL FilipinoTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
