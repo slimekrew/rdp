@@ -1,4 +1,3 @@
-FAIL Baguio 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 8/50 PHGaming img=proof2.jpg
 FAIL PHGaming 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 9/50 inthephilippines img=proof1.jpg
@@ -78,3 +77,4 @@ VISIT ERR taxPH Error
 VISIT ERR taxPH Error
 FAIL taxPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 33/50 AntiworkPH img=proof1.jpg
+VISIT ERR AntiworkPH Error
