@@ -1,96 +1,40 @@
-# id: rdt0006
-# ran: 2026-12-17 17:56:09  elapsed: 46s  host: GitHub Actions 1000000120
+# id: rdt0007
+# ran: 2026-12-17 17:58:09  elapsed: 5s  host: GitHub Actions 1000000120
 
-ME 200 {"features": {"modmail_harassment_filter": true, "mod_service_mute_writes": true, "promoted_trend_blanks": true, "show_amp_link": true, "mweb_in_feed_refresh": {"owner": "growth", "variant": "random", "experiment_id": 507}, "mweb_comments_banner": {"owner": "ads", "variant": "control_2", "experiment_id": 364}, "is_email_permission_required": false, "mod_awards": true, "expensive_coins_package": true, "mweb_xpromo_revamp_v2": {"owner": "growth", "variant": "treatment_4", "experiment_id": 457}, "awards_on_streams": true, "mweb_xpromo_modal_listing_click_daily_dismissible_ios": true, "chat_subreddit": true, "modlog_copyright_removal": true, "do_not_track": true, "images_in_comments": true, "mod
-ACCOUNT wtfstillboolin link_karma 1 comment_karma 0 created_utc 1782120753 verified True suspended False
-SEARCH philippines 25
-SEARCH filipino 25
-SEARCH pinoy 25
-SEARCH pinay 25
-SEARCH manila 429
-SEARCH cebu 429
-SEARCH davao 429
-SEARCH philippine 429
-SEARCH ph 429
-SEARCH beermoneyph 429
-SEARCH phinvest 429
-SEARCH onlinejobsph 429
-SEARCH phmoney 429
-SEARCH phclassifieds 429
-SEARCH phmarketplace 429
-SEARCH phmoneymaking 429
-SEARCH pinoyearn 429
-SEARCH pinoyonline 429
-SEARCH gcash 429
-SEARCH phfinance 429
-CANDIDATES 70
-SUB Philippines subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB ChikaPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB OffMyChestPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB filipinofood subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB adultingph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB AskPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB pinoygamer subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB phtravel subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB pinoy subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PinoyVloggers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilmClubPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilipinoHistory subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB newsPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB 2philippines4u subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB phmigrate subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Philippines_Expats subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB insanepinoyfacebook subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB MANILA subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB AskPinoyMen subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PinoyAskMeAnything subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilipinoTravel subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PinoyCelebs subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB inthephilippines subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB pinoyfood subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Filipino subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB BestOfTikTokPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PinoyMillennials subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB ChinitaPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PinoyOFW subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilipinosStudyAbroad subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Philippinesbad subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PhilippinesTourism subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilipinoAmericans subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB TruePhilippinesExpats subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilipinosAgainstChina subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHTravellers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Philippines_ExpatsRAW subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilipinoGLfans subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB FilipinoChinese subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB CasualPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB beermoneyph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB OnlineJobsPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB BPOinPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB AntiworkPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB taxPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PinoyProgrammer subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PinoyTraveller subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PhilippinesTravel subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Cebu subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Davao subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PhilippinesMarketplace subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB pluggingph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB cryptocurrencyph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB ph_politics subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB phinvest subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB phcareers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHJobs subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB phmoneysaving subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHCreditCards subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHMotorcycles subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHGamers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHGaming subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHBuildAPC subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB PHFoodies subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Baguio subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Iloilo subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Pampanga subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Batangas subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Cavite subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
-SUB Laguna subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+powershell.exe : python.exe : Traceback (most recent call last):
+At D:\a\_temp\a93c9565-d0be-497f-9255-3289b880269e.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\a\_temp\order.ps1:5 char:1
++ & $py -u C:\shots\reddit_discover_slow.py 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\shots\reddit_discover_slow.py", line 34, in <module>
+    page.goto("https://old.reddit.com/", wait_until="domcontentloaded", timeout=60000)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 9875, 
+in goto
+    self._sync(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in 
+_sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_page.py", line 560, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_frame.py", line 156, in goto
+    await self._channel.send(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 76, in 
+send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 632, in 
+wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+Call log:
+  - navigating to "https://old.reddit.com/", waiting until "domcontentloaded"
