@@ -1,3 +1,3 @@
-alive 2026-12-17T08:18:01.5108057+00:00
-lastAck promo0002
-seen promo0002
+alive 2026-12-17T08:30:54.8320397+00:00
+lastAck promo0003
+seen promo0003
