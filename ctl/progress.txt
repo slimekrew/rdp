@@ -40,3 +40,4 @@ FAIL beermoneyph 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trust
 VISIT ERR PinoyMillennials Error
 VISIT ERR PinoyMillennials Error
 FAIL PinoyMillennials 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 16/50 PinoyAskMeAnything img=proof2.jpg
