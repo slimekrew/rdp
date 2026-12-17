@@ -36,3 +36,4 @@ FAIL phmigrate 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted
 VISIT ERR beermoneyph Error
 VISIT ERR beermoneyph Error
 FAIL beermoneyph 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 15/50 PinoyMillennials img=proof1.jpg
