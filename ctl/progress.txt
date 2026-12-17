@@ -1,5 +1,4 @@
 VISIT ERR MANILA Error
-VISIT ERR MANILA Error
 FAIL MANILA 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 27/50 PhilippinesTravel img=proof1.jpg
 VISIT ERR PhilippinesTravel Error
@@ -78,3 +77,4 @@ FAIL FilipinoGLfans 200 [["SUBREDDIT_NOTALLOWED", "This community only allows tr
 ==== 47/50 PinoyProgrammer img=proof1.jpg
 FAIL PinoyProgrammer 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 48/50 AskPinoyMen img=proof2.jpg
+FAIL AskPinoyMen 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
