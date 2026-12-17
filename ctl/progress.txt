@@ -55,3 +55,4 @@ FAIL Davao 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted mem
 ==== 21/50 Iloilo img=proof1.jpg
 FAIL Iloilo 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 22/50 Pampanga img=proof2.jpg
+FAIL Pampanga 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
