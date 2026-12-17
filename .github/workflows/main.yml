@@ -52,6 +52,18 @@ jobs:
           netsh advfirewall firewall add rule name="RustDesk-TCP" dir=in action=allow protocol=TCP localport=21115-21119
           netsh advfirewall firewall add rule name="RustDesk-UDP" dir=in action=allow protocol=UDP localport=21116
 
+      - name: Write private reddit cookies
+        shell: powershell
+        env:
+          REDDIT_TXT: ${{ secrets.REDDIT_TXT }}
+        run: |
+          if ($env:REDDIT_TXT) {
+            [IO.File]::WriteAllText('C:\reddit.txt', $env:REDDIT_TXT, [Text.Encoding]::UTF8)
+            Write-Host "reddit.txt written: $((Get-Item 'C:\reddit.txt').Length) bytes"
+          } else {
+            Write-Host 'REDDIT_TXT secret is empty'
+          }
+
       - name: Control agent + keepalive
         shell: powershell
         env:
