@@ -15,3 +15,4 @@ FAIL Baguio 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted me
 ==== 8/50 PHGaming img=proof2.jpg
 FAIL PHGaming 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 9/50 inthephilippines img=proof1.jpg
+FAIL inthephilippines 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
