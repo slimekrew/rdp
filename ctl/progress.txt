@@ -1,4 +1,3 @@
-VISIT ERR PinoyAskMeAnything Error
 FAIL PinoyAskMeAnything 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 17/50 TruePhilippinesExpats img=proof1.jpg
 FAIL TruePhilippinesExpats 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
@@ -78,3 +77,4 @@ FAIL insanepinoyfacebook 200 [["SUBREDDIT_NOTALLOWED", "This community only allo
 VISIT ERR PinoyCelebs Error
 VISIT ERR PinoyCelebs Error
 FAIL PinoyCelebs 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 41/50 Filipino img=proof1.jpg
