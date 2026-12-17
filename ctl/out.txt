@@ -1,15 +1,42 @@
-# id: rdt0003
-# ran: 2026-12-17 17:49:56  elapsed: 26s  host: GitHub Actions 1000000120
+# id: rdt0004
+# ran: 2026-12-17 17:52:11  elapsed: 20s  host: GitHub Actions 1000000120
 
-COOKIES ['reddit_session', 'token_v2']
-HTTP https://old.reddit.com/ 403 len 189906 flags ['blocked by network security', 'u/'] server None
-HTTP https://www.reddit.com/ 403 len 189906 flags ['blocked by network security', 'u/'] server None
-HTTP https://old.reddit.com/r/Philippines/ 403 len 189906 flags ['blocked by network security', 'u/'] server None
-CAMOUCAT LOGIN PROBE
-BROWSER cookies: ['reddit_session', 'token_v2']
-BROWSER https://old.reddit.com/ status 200 title reddit: the front page of the internet url https://old.reddit.com/ text jump to content GET NEW REDDIT MY SUBREDDITS HOME-POPULAR-ALL-USERS�|�PHILIPPINES-ADVICEPH-TANONGLANG�|�ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-FOOD-NOSLEEP-CREEPY-HISTORY-GIFS-INTERNETISBEAUTIFUL-GETMOTIVATED-GADGETS-ANNOUNCEMENTS-WRITINGPROMPTS-PHIL
-BROWSER https://old.reddit.com/api/v1/me.json status 200 title  url https://old.reddit.com/api/v1/me.json text {"features": {"modmail_harassment_filter": true, "mod_service_mute_writes": true, "promoted_trend_blanks": true, "show_amp_link": true, "mweb_in_feed_refresh": {"owner": "growth", "variant": "random", "experiment_id": 507}, "mweb_comments_banner": {"owner": "ads", "variant": "control_2", "experiment_id": 364}, "is_email_permission_required": false, "mod_awards": true, "expensive_coins_package": true, "mweb_xpromo_revamp_v2": {"owner": "growth", "variant": "treatment_4", "experiment_id": 457}, "a
-BROWSER https://www.reddit.com/settings status 200 title Settings - Account url https://www.reddit.com/settings text Skip to main content Settings - Account Advertise on Reddit   Open chat Create Create post Open inbox Expand user menu Settings Account Profile Privacy Preferences Notifications Email Confirm your age. Get the right experience for you. Confirm age General Email address kenstaana503@gmail.com Phone Number Password Create a Passkey Birthday Confirm your age Gender Man Location customization Use approximate location (based on IP) Account authorization Google Connect to log in to Reddit with your Go
-OLD HOME URL https://old.reddit.com/ TITLE reddit: the front page of the internet
-OLD HOME USER: wtfstillboolin
-OLD HOME TEXT: jump to content GET NEW REDDIT MY SUBREDDITS HOME-POPULAR-ALL-USERS�|�PHILIPPINES-ADVICEPH-TANONGLANG�|�ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-FOOD-NOSLEEP-CREEPY-HISTORY-GIFS-INTERNETISBEAUTIFUL-GETMOTIVATED-GADGETS-ANNOUNCEMENTS-WRITINGPROMPTS-PHILOSOPHY-DOCUMENTARIES-EARTHPORN-PHOTOSHOPBATTLES-LISTENTOTHIS-BLOG EDIT � reddit.com�besthotnewrisingcontroversialtopwiki wtfstillboolin�(1)|messages5|notifications|chat messages|preferences|logout Submit a new link Submit a new text post Create your own subreddit ...for your project. ...for your off
+ACCOUNT None link_karma None comment_karma None created_utc None verified None suspended None modhash False
+SEARCH philippines 25
+SEARCH filipino 25
+SEARCH pinoy 25
+SEARCH pinay 25
+SEARCH manila 25
+SEARCH cebu 25
+SEARCH davao 25
+SEARCH philippine 25
+SEARCH ph 25
+SEARCH beermoneyph 25
+SEARCH phinvest 25
+SEARCH onlinejobsph 25
+SEARCH phmoney 25
+SEARCH phclassifieds 25
+SEARCH phmarketplace 25
+SEARCH phmoneymaking 25
+SEARCH pinoyearn 25
+SEARCH pinoyonline 25
+SEARCH gcash 25
+SEARCH phfinance 25
+CANDIDATES 70
+powershell.exe : python.exe : Traceback (most recent call last):
+At D:\a\_temp\a93c9565-d0be-497f-9255-3289b880269e.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\a\_temp\order.ps1:5 char:1
++ & $py -u C:\shots\reddit_discover.py 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\shots\reddit_discover.py", line 87, in <module>
+    hits_promo = sorted(set(m.group(0).lower() for m in promo_kw.finditer(rtext))[:5])
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+TypeError: 'set' object is not subscriptable
