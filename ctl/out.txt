@@ -1,33 +1,15 @@
-# id: rdt0002
-# ran: 2026-12-17 17:48:06  elapsed: 14s  host: GitHub Actions 1000000120
+# id: rdt0003
+# ran: 2026-12-17 17:49:56  elapsed: 26s  host: GitHub Actions 1000000120
 
-COOKIES PARSED ['reddit_session', 'token_v2'] {'reddit_session': 730, 'token_v2': 1350}
-HTTP https://www.reddit.com/api/v1/me.json 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:1.5rem;--rem22:1.375rem;--rem20:1.25rem;--rem18:1.125rem;--rem16:1rem;--rem15:0.9375rem;--rem14:0.875rem;--rem12:0.75rem;--rem10:0.625rem;--rem8:0.5rem;--rem6:0.375rem;--rem4:0.25rem;--rem2:0.125rem;--rem1:0.0625rem;--spacer-4xs:0.125rem;--spacer-2xs:0.25rem;--spacer-xs:0.5rem;--spacer-sm:0.75rem;--spacer-md:1rem;--spacer-lg:1.5rem;--spacer-xl:2rem;--spacer-2xl:3rem;--spacer-a-px:0px;--spacer-button-lg-px:var(--spacer-lg);--spacer-button-md-px:var(--spacer-lg);--spacer-button-sm-px:var(--spacer-md);--spacer-input-padding-left:0px;--spacer-input-padding-top:0px;--spacer-label-default:0px;--spac
-HTTP https://old.reddit.com/api/v1/me.json 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:1.5rem;--rem22:1.375rem;--rem20:1.25rem;--rem18:1.125rem;--rem16:1rem;--rem15:0.9375rem;--rem14:0.875rem;--rem12:0.75rem;--rem10:0.625rem;--rem8:0.5rem;--rem6:0.375rem;--rem4:0.25rem;--rem2:0.125rem;--rem1:0.0625rem;--spacer-4xs:0.125rem;--spacer-2xs:0.25rem;--spacer-xs:0.5rem;--spacer-sm:0.75rem;--spacer-md:1rem;--spacer-lg:1.5rem;--spacer-xl:2rem;--spacer-2xl:3rem;--spacer-a-px:0px;--spacer-button-lg-px:var(--spacer-lg);--spacer-button-md-px:var(--spacer-lg);--spacer-button-sm-px:var(--spacer-md);--spacer-input-padding-left:0px;--spacer-input-padding-top:0px;--spacer-label-default:0px;--spac
-BEARER https://oauth.reddit.com/api/v1/me 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:1.5rem;--rem22:1.375rem;--rem20:1.25rem;--rem18:1.125rem;--rem16:1rem;--rem15:0.9375rem;--rem14:0.875rem;--rem12:0.75rem;--rem10:0.625rem;--rem8:0.5rem;--rem6:0.375rem;--rem4:0.25rem;--rem2:0.125rem;--rem1:0.0625rem;--spacer-4xs:0.125rem;--spacer-2xs:0.25rem;--spacer-xs:0.5rem;--spacer-sm:0.75rem;--spacer-md:1rem;--spacer-lg:1.5rem;--spacer-xl:2rem;--spacer-2xl:3rem;--spacer-a-px:0px;--spacer-button-lg-px:var(--spacer-lg);--spacer-button-md-px:var(--spacer-lg);--spacer-button-sm-px:var(--spacer-md);--spacer-input-padding-left:0px;--spacer-input-padding-top:0px;--spacer-label-default:0px;--spac
-BEARER https://oauth.reddit.com/api/v1/me.json 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:1.5rem;--rem22:1.375rem;--rem20:1.25rem;--rem18:1.125rem;--rem16:1rem;--rem15:0.9375rem;--rem14:0.875rem;--rem12:0.75rem;--rem10:0.625rem;--rem8:0.5rem;--rem6:0.375rem;--rem4:0.25rem;--rem2:0.125rem;--rem1:0.0625rem;--spacer-4xs:0.125rem;--spacer-2xs:0.25rem;--spacer-xs:0.5rem;--spacer-sm:0.75rem;--spacer-md:1rem;--spacer-lg:1.5rem;--spacer-xl:2rem;--spacer-2xl:3rem;--spacer-a-px:0px;--spacer-button-lg-px:var(--spacer-lg);--spacer-button-md-px:var(--spacer-lg);--spacer-button-sm-px:var(--spacer-md);--spacer-input-padding-left:0px;--spacer-input-padding-top:0px;--spacer-label-default:0px;--spac
-WARP TRACE
-fl=466f172
-h=www.cloudflare.com
-ip=2a09:bac1:76e0:28::1d2:9d
-ts=1797529674.000
-visit_scheme=https
-uag=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0
-colo=SJC
-sliver=none
-http=http/1.1
-loc=US
-tls=TLSv1.3
-sni=plaintext
-warp=on
-gateway=off
-rbi=off
-bext=off
-kex=X25519
-
-CAMOUCAT TEST
-BROWSER title: Reddit - The heart of the internet url: https://www.reddit.com/?rdt=58903
-BROWSER UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0
-BROWSER WEBRTC-ish: Win32 | en-US | America/Los_Angeles
-SCREENSHOT saved
-BROWSER ME: You've been blocked by network security. If you think you've been blocked by mistake, file a ticket below and we'll look into it. File a ticket
+COOKIES ['reddit_session', 'token_v2']
+HTTP https://old.reddit.com/ 403 len 189906 flags ['blocked by network security', 'u/'] server None
+HTTP https://www.reddit.com/ 403 len 189906 flags ['blocked by network security', 'u/'] server None
+HTTP https://old.reddit.com/r/Philippines/ 403 len 189906 flags ['blocked by network security', 'u/'] server None
+CAMOUCAT LOGIN PROBE
+BROWSER cookies: ['reddit_session', 'token_v2']
+BROWSER https://old.reddit.com/ status 200 title reddit: the front page of the internet url https://old.reddit.com/ text jump to content GET NEW REDDIT MY SUBREDDITS HOME-POPULAR-ALL-USERS�|�PHILIPPINES-ADVICEPH-TANONGLANG�|�ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-FOOD-NOSLEEP-CREEPY-HISTORY-GIFS-INTERNETISBEAUTIFUL-GETMOTIVATED-GADGETS-ANNOUNCEMENTS-WRITINGPROMPTS-PHIL
+BROWSER https://old.reddit.com/api/v1/me.json status 200 title  url https://old.reddit.com/api/v1/me.json text {"features": {"modmail_harassment_filter": true, "mod_service_mute_writes": true, "promoted_trend_blanks": true, "show_amp_link": true, "mweb_in_feed_refresh": {"owner": "growth", "variant": "random", "experiment_id": 507}, "mweb_comments_banner": {"owner": "ads", "variant": "control_2", "experiment_id": 364}, "is_email_permission_required": false, "mod_awards": true, "expensive_coins_package": true, "mweb_xpromo_revamp_v2": {"owner": "growth", "variant": "treatment_4", "experiment_id": 457}, "a
+BROWSER https://www.reddit.com/settings status 200 title Settings - Account url https://www.reddit.com/settings text Skip to main content Settings - Account Advertise on Reddit   Open chat Create Create post Open inbox Expand user menu Settings Account Profile Privacy Preferences Notifications Email Confirm your age. Get the right experience for you. Confirm age General Email address kenstaana503@gmail.com Phone Number Password Create a Passkey Birthday Confirm your age Gender Man Location customization Use approximate location (based on IP) Account authorization Google Connect to log in to Reddit with your Go
+OLD HOME URL https://old.reddit.com/ TITLE reddit: the front page of the internet
+OLD HOME USER: wtfstillboolin
+OLD HOME TEXT: jump to content GET NEW REDDIT MY SUBREDDITS HOME-POPULAR-ALL-USERS�|�PHILIPPINES-ADVICEPH-TANONGLANG�|�ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-FOOD-NOSLEEP-CREEPY-HISTORY-GIFS-INTERNETISBEAUTIFUL-GETMOTIVATED-GADGETS-ANNOUNCEMENTS-WRITINGPROMPTS-PHILOSOPHY-DOCUMENTARIES-EARTHPORN-PHOTOSHOPBATTLES-LISTENTOTHIS-BLOG EDIT � reddit.com�besthotnewrisingcontroversialtopwiki wtfstillboolin�(1)|messages5|notifications|chat messages|preferences|logout Submit a new link Submit a new text post Create your own subreddit ...for your project. ...for your off
