@@ -1,51 +1,6 @@
-# id: rdt0013
+# id: rdt0014
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
-$warpCli = "C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe"
-Write-Output "ADAPTERS:"
-Get-NetAdapter | Select-Object Name,Status,InterfaceDescription | Format-Table -AutoSize | Out-String | Write-Output
-Get-NetAdapterBinding -ComponentID ms_tcpip6 | ForEach-Object {
-  Write-Output "disable ipv6 on $($_.Name) enabled=$($_.Enabled)"
-  Disable-NetAdapterBinding -Name $_.Name -ComponentID ms_tcpip6 -ErrorAction SilentlyContinue
-}
-Start-Sleep -Seconds 3
-& $warpCli --accept-tos disconnect 2>&1
-Start-Sleep -Seconds 2
-& $warpCli --accept-tos connect 2>&1
-Start-Sleep -Seconds 12
-Write-Output "TRACE:"
-& curl.exe -s -m 15 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
-& curl.exe -s -m 15 -o NUL -w "old=%{http_code}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://old.reddit.com/
-@'
-import sys, json
-sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-from camoucat.sync_api import Camoucat
-text = open(r"C:\reddit.txt", encoding="utf-8-sig").read()
-lines=[l.strip() for l in text.splitlines() if l.strip()]
-cookies={}
-i=0
-while i < len(lines):
-    if lines[i] in ("reddit_session","token_v2") and i+1 < len(lines):
-        cookies[lines[i]]=lines[i+1]; i+=2
-    else: i+=1
-with Camoucat(headless=True, os="windows", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, i_know_what_im_doing=True) as browser:
-    page = browser.new_page()
-    page.context.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in cookies.items()])
-    def fetch(p):
-        return page.evaluate("""async (p)=>{try{const r=await fetch(p,{credentials:'include',headers:{'Accept':'application/json'}});return {s:r.status,t:(await r.text()).slice(0,600)}}catch(e){return {s:-1,t:String(e)}}}""", p)
-    for url in ["https://old.reddit.com/", "https://www.reddit.com/"]:
-        try:
-            r=page.goto(url, wait_until="domcontentloaded", timeout=40000)
-            page.wait_for_timeout(2500)
-            print("GOTO OK", url, r.status if r else None, page.title()[:80], page.url, flush=True)
-            print("BODY START", page.evaluate("document.body ? document.body.innerText.slice(0,300).replace(/\\n/g,' | ') : ''"), flush=True)
-            if "old.reddit" in url:
-                print("OLD USER", page.evaluate("document.querySelector('#header-bottom-right .user a')?.textContent || ''"), "uh", page.evaluate("document.querySelector('input[name=uh]')?.value || ''"), flush=True)
-            for p in ["/api/v1/me.json", "/api/me.json", "/r/Baguio/about/rules.json?raw_json=1", "/r/Baguio/about.json?raw_json=1"]:
-                res = fetch(p)
-                print("FETCH", p, res["s"], res["t"][:300].replace("\n"," "), flush=True)
-            print("CONFIG", page.evaluate("window.reddit && window.reddit.config ? JSON.stringify({modhash:window.reddit.config.modhash,user:window.reddit.config.user}) : 'none'"), flush=True)
-        except Exception as e:
-            print("GOTO ERR", url, type(e).__name__, str(e)[:140], flush=True)
-'@ | Set-Content -Path C:\shots\warp_test4.py -Encoding utf8
-& $py -u C:\shots\warp_test4.py 2>&1
+New-Item -ItemType Directory -Force -Path C:\shots | Out-Null
+[IO.File]::WriteAllBytes("C:\shots\reddit_submit_probe2.py", [Convert]::FromBase64String("aW1wb3J0IHN5cywganNvbiwgdGltZQpzeXMuc3Rkb3V0LnJlY29uZmlndXJlKGVuY29kaW5nPSJ1dGYtOCIsIGVycm9ycz0icmVwbGFjZSIpCmZyb20gY2Ftb3VjYXQuc3luY19hcGkgaW1wb3J0IENhbW91Y2F0CnRleHQgPSBvcGVuKHIiQzpccmVkZGl0LnR4dCIsIGVuY29kaW5nPSJ1dGYtOC1zaWciKS5yZWFkKCkKbGluZXMgPSBbbC5zdHJpcCgpIGZvciBsIGluIHRleHQuc3BsaXRsaW5lcygpIGlmIGwuc3RyaXAoKV0KY29va2llcyA9IHt9CmkgPSAwCndoaWxlIGkgPCBsZW4obGluZXMpOgogICAgaWYgbGluZXNbaV0gaW4gKCJyZWRkaXRfc2Vzc2lvbiIsICJ0b2tlbl92MiIpIGFuZCBpICsgMSA8IGxlbihsaW5lcyk6CiAgICAgICAgY29va2llc1tsaW5lc1tpXV0gPSBsaW5lc1tpKzFdOyBpICs9IDIKICAgIGVsc2U6IGkgKz0gMQpUQVJHRVRTID0gWyJCYWd1aW8iLCJQaW5veVRyYXZlbGxlciIsIlBpbm95T0ZXIiwiUGhpbGlwcGluZXNUb3VyaXNtIiwiUEhUcmF2ZWxsZXJzIiwiRmlsaXBpbm9BbWVyaWNhbnMiLCJGaWxpcGlub0NoaW5lc2UiLCJQSEdhbWluZyIsImludGhlcGhpbGlwcGluZXMiLCJQSEZvb2RpZXMiLCJjcnlwdG9jdXJyZW5jeXBoIl0Kd2l0aCBDYW1vdWNhdChoZWFkbGVzcz1UcnVlLCBvcz0id2luZG93cyIsIGh1bWFuaXplPVRydWUsIGdlb2lwPVRydWUsIGJsb2NrX3dlYnJ0Yz1UcnVlLCBmaW5nZXJwcmludF9wcmVzZXQ9VHJ1ZSwgY2FudmFzX25vaXNlPVRydWUsIHBpbl9jcHVfY29yZXM9VHJ1ZSwgaV9rbm93X3doYXRfaW1fZG9pbmc9VHJ1ZSkgYXMgYnJvd3NlcjoKICAgIHBhZ2UgPSBicm93c2VyLm5ld19wYWdlKCkKICAgIHBhZ2UuY29udGV4dC5hZGRfY29va2llcyhbeyJuYW1lIjprLCJ2YWx1ZSI6diwiZG9tYWluIjoiLnJlZGRpdC5jb20iLCJwYXRoIjoiLyIsInNlY3VyZSI6VHJ1ZSwiaHR0cE9ubHkiOlRydWUsInNhbWVTaXRlIjoiTGF4In0gZm9yIGssdiBpbiBjb29raWVzLml0ZW1zKCldKQogICAgZGVmIGZldGNoKHApOgogICAgICAgIHJldHVybiBwYWdlLmV2YWx1YXRlKCIiImFzeW5jIChwKT0+e3RyeXtjb25zdCByPWF3YWl0IGZldGNoKHAse2NyZWRlbnRpYWxzOidpbmNsdWRlJyxoZWFkZXJzOnsnQWNjZXB0JzonYXBwbGljYXRpb24vanNvbid9fSk7cmV0dXJuIHtzOnIuc3RhdHVzLHQ6YXdhaXQgci50ZXh0KCl9fWNhdGNoKGUpe3JldHVybiB7czotMSx0OlN0cmluZyhlKX19fSIiIiwgcCkKICAgIGZvciBhdHRlbXB0IGluIHJhbmdlKDMpOgogICAgICAgIHRyeToKICAgICAgICAgICAgcGFnZS5nb3RvKCJodHRwczovL29sZC5yZWRkaXQuY29tLyIsIHdhaXRfdW50aWw9ImRvbWNvbnRlbnRsb2FkZWQiLCB0aW1lb3V0PTQ1MDAwKQogICAgICAgICAgICBwYWdlLndhaXRfZm9yX3RpbWVvdXQoMjAwMCk7IGJyZWFrCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBwcmludCgiSE9NRSBFUlIiLCBhdHRlbXB0LCB0eXBlKGUpLl9fbmFtZV9fLCBmbHVzaD1UcnVlKTsgcGFnZS53YWl0X2Zvcl90aW1lb3V0KDI1MDApCiAgICBtZSA9IGZldGNoKCIvYXBpL21lLmpzb24iKQogICAgdHJ5OgogICAgICAgIG1kID0ganNvbi5sb2FkcyhtZVsidCJdKVsiZGF0YSJdCiAgICAgICAgcHJpbnQoIk1FIiwgbWQuZ2V0KCJuYW1lIiksICJsaW5rIiwgbWQuZ2V0KCJsaW5rX2thcm1hIiksICJjb21tZW50IiwgbWQuZ2V0KCJjb21tZW50X2thcm1hIiksICJtb2RoYXNoIiwgbWQuZ2V0KCJtb2RoYXNoIiwgIiIpWzoxMF0rIi4uLiIsIGZsdXNoPVRydWUpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGU6CiAgICAgICAgcHJpbnQoIk1FIEVSUiIsIG1lWyJzIl0sIG1lWyJ0Il1bOjIwMF0sIGZsdXNoPVRydWUpCiAgICBmb3Igc3ViIGluIFRBUkdFVFM6CiAgICAgICAgYWIgPSBmZXRjaChmIi9yL3tzdWJ9L2Fib3V0Lmpzb24/cmF3X2pzb249MSIpCiAgICAgICAgaWYgYWJbInMiXSA9PSAyMDA6CiAgICAgICAgICAgIGQgPSBqc29uLmxvYWRzKGFiWyJ0Il0pLmdldCgiZGF0YSIsIHt9KQogICAgICAgICAgICBwcmludCgiQUJPVVQiLCBzdWIsICJzdWJzIiwgZC5nZXQoInN1YnNjcmliZXJzIiksICJ0eXBlIiwgZC5nZXQoInN1Ym1pc3Npb25fdHlwZSIpLCAicmVzdHJpY3RfcG9zdGluZyIsIGQuZ2V0KCJyZXN0cmljdF9wb3N0aW5nIiksICJyZXN0cmljdF9jb21tZW50aW5nIiwgZC5nZXQoInJlc3RyaWN0X2NvbW1lbnRpbmciKSwgInN1YnJlZGRpdF90eXBlIiwgZC5nZXQoInN1YnJlZGRpdF90eXBlIiksICJwcml2YXRlIiwgZC5nZXQoImlzX3ByaXZhdGUiKSBpZiAiaXNfcHJpdmF0ZSIgaW4gZCBlbHNlIGQuZ2V0KCJvdmVyMTgiKSwgImNhbl9wb3N0PyIsIGQuZ2V0KCJ1c2VyX2lzX2Jhbm5lZCIpLCBmbHVzaD1UcnVlKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIHByaW50KCJBQk9VVCBFUlIiLCBzdWIsIGFiWyJzIl0sIGZsdXNoPVRydWUpCiAgICAgICAgdGltZS5zbGVlcCgxLjIpCiAgICBmb3Igc3ViIGluIFRBUkdFVFNbOjhdOgogICAgICAgIHRyeToKICAgICAgICAgICAgciA9IHBhZ2UuZ290byhmImh0dHBzOi8vb2xkLnJlZGRpdC5jb20vci97c3VifS9zdWJtaXQ/c2VsZnRleHQ9dHJ1ZSIsIHdhaXRfdW50aWw9ImRvbWNvbnRlbnRsb2FkZWQiLCB0aW1lb3V0PTQ1MDAwKQogICAgICAgICAgICBwYWdlLndhaXRfZm9yX3RpbWVvdXQoMTgwMCkKICAgICAgICAgICAgdHh0ID0gcGFnZS5ldmFsdWF0ZSgiZG9jdW1lbnQuYm9keSA/IGRvY3VtZW50LmJvZHkuaW5uZXJUZXh0LnNsaWNlKDAsNjAwKS5yZXBsYWNlKC9cXG4vZywnIHwgJykgOiAnJyIpCiAgICAgICAgICAgIGZpZWxkcyA9IHBhZ2UuZXZhbHVhdGUoIkFycmF5LmZyb20oZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnaW5wdXRbbmFtZV0sdGV4dGFyZWFbbmFtZV0sYnV0dG9uW3R5cGU9c3VibWl0XSxidXR0b24nKSkuZmlsdGVyKGU9PmUub2Zmc2V0UGFyZW50IT09bnVsbCkuc2xpY2UoMCwyNSkubWFwKGUgPT4gW2UudGFnTmFtZSwgZS5uYW1lfHwnJywgZS5pZHx8JycsIGUudHlwZXx8JycsIChlLmlubmVyVGV4dHx8ZS52YWx1ZXx8JycpLnNsaWNlKDAsNDApXSkiKQogICAgICAgICAgICBwcmludCgiU1VCTUlUIiwgc3ViLCAic3RhdHVzIiwgci5zdGF0dXMgaWYgciBlbHNlIE5vbmUsICJ1cmwiLCBwYWdlLnVybFs6MTAwXSwgInRpdGxlIiwgcGFnZS50aXRsZSgpWzo3MF0sICJVU0VSIiwgcGFnZS5ldmFsdWF0ZSgiZG9jdW1lbnQucXVlcnlTZWxlY3RvcignI2hlYWRlci1ib3R0b20tcmlnaHQgLnVzZXIgYScpPy50ZXh0Q29udGVudHx8JyciKSwgZmx1c2g9VHJ1ZSkKICAgICAgICAgICAgcHJpbnQoIiAgIFRFWFQiLCB0eHRbOjQwMF0sIGZsdXNoPVRydWUpCiAgICAgICAgICAgIHByaW50KCIgICBGSUVMRFMiLCBmaWVsZHMsIGZsdXNoPVRydWUpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgICAgICBwcmludCgiU1VCTUlUIEVSUiIsIHN1YiwgdHlwZShlKS5fX25hbWVfXywgc3RyKGUpWzoxMjBdLCBmbHVzaD1UcnVlKQogICAgICAgIHRpbWUuc2xlZXAoMS41KQogICAgdHJ5OgogICAgICAgIHBhZ2Uuc2NyZWVuc2hvdChwYXRoPXIiQzpcc2hvdHNccmVkZGl0X3N1Ym1pdF9wcm9iZS5wbmciKQogICAgICAgIHByaW50KCJTSE9UIFNBVkVEIiwgZmx1c2g9VHJ1ZSkKICAgIGV4Y2VwdCBFeGNlcHRpb246IHBhc3MK"))
+& $py -u C:\shots\reddit_submit_probe2.py 2>&1
