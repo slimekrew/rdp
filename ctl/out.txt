@@ -1,42 +1,19 @@
 # id: promo0004
-# ran: 2026-12-17 08:33:43  elapsed: 96s  host: GitHub Actions 1000000116
+# ran: 2026-12-17 11:39:39  elapsed: 1s  host: GitHub Actions 1000000118
 
-powershell.exe : python.exe : 
-C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
-At D:\a\_temp\9a953aab-cac8-48ba-9ae0-3a87fd8d37cd.ps1:61 char:17
+powershell.exe : python.exe : Traceback (most recent call last):
+At D:\a\_temp\2295c63f-cb4a-492b-942d-9c9a15bdc03f.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : C:...__init__.py:6: :String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
-`import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
-now.
 At D:\a\_temp\order.ps1:5 char:1
 + & $py -u C:\shots\promo3.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-  alias(globals(), "camoucore.camoucat")
-BING [make money online philippines blog] 10
-BING [investing blog philippines] 10
-BING [stock market philippines blog] 10
-BING [mutual funds philippines blog] 10
-BING [budgeting philippines blog] 10
-BING [side hustle philippines blog] 10
-BING [online business philippines blog] 10
-BING [passive income blog philippines] 10
-BING [crypto blog philippines] 10
-BING [personal finance blog philippines] 10
-BING [money saving tips philippines blog] 10
-BING [business blog philippines] 10
-BING [freelancing philippines blog] 10
-BING [gcash blog philippines] 10
-BING [digital banking philippines blog] 10
-ORIGINS 100
-WPOST 302 https://savingspinay.ph/life-and-money-lessons-2026/ -> https://savingspinay.ph/life-and-money-lessons-2026/?unapproved=307993&moderation-hash=438097016332b9b568e2cec
-WPOST 429 https://savingspinay.ph
-WPOST 500 https://www.mommypeach.com/2026/12/keeping-young-cheerleaders-cool-a-parents-guide-to-hydration-and-heat-safety/
-WPOST 500 https://www.mommypeach.com/2026/12/whats-for-breakfast-exploring-americas-regional-morning-food-traditions/
-WP_DONE ok=1/4 at 08:33:41
+  File "C:\shots\promo3.py", line 7, in <module>
+    from camoufox.sync_api import Camoufox
+ModuleNotFoundError: No module named 'camoufox'
