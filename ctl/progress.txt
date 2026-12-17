@@ -53,3 +53,4 @@ FAIL Cebu 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted memb
 ==== 20/50 Davao img=proof2.jpg
 FAIL Davao 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 21/50 Iloilo img=proof1.jpg
+FAIL Iloilo 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
