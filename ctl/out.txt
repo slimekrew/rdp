@@ -1,28 +1,24 @@
-# id: rdt0024
-# ran: 2026-12-17 18:34:39  elapsed: 196s  host: GitHub Actions 1000000120
+# id: rdt0025
+# ran: 2026-12-17 18:37:24  elapsed: 29s  host: GitHub Actions 1000000120
 
-INFO PREV 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:1.5rem;--rem22:1.375rem;--rem20:1.25rem;--rem18:1.125rem;--rem16:1rem;--rem15:0.9375rem;--rem14:0.87
-==== TARGET Baguio
-VISITED Baguio Baguio
-FLAIRS Baguio 403 [] CHOSEN None
-SUBMIT Baguio 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
-ERROR Baguio [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
-SLEEP 60
-==== TARGET PinoyOFW
-VISITED PinoyOFW PinoyOFW
-FLAIRS PinoyOFW 403 [] CHOSEN None
-SUBMIT PinoyOFW 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
-ERROR PinoyOFW [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
-SLEEP 49
-==== TARGET PhilippinesTourism
-VISITED PhilippinesTourism PhilippinesTourism
-FLAIRS PhilippinesTourism 403 [] CHOSEN None
-SUBMIT PhilippinesTourism 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
-ERROR PhilippinesTourism [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
-SLEEP 56
-==== TARGET PHTravellers
-VISITED PHTravellers PHTravellers
-FLAIRS PHTravellers 403 [] CHOSEN None
-SUBMIT PHTravellers 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
-ERROR PHTravellers [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
-BATCH DONE
+SUBMITTED 200
+POST PinoyTraveller | [ Removed by Reddit ] | /r/PinoyTraveller/comments/1yn9uza/removed_by_reddit/ | removed: content_takedown | score 0
+POST TanongLang | Earning app, earn 75 pesos above everyday! ? | /r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/ | removed: reddit | score 0
+POST PAGE https://www.reddit.com/r/PinoyTraveller/comments/1yn9uza/removed_by_reddit/ title [ Removed by Reddit ] : r/PinoyTraveller TEXT Skip to main content | [ Removed by Reddit ] : r/PinoyTraveller | Advertise on Reddit |   | Open chat | Create | Create post | Open inbox | Expand user menu | Reset Password | Promote Post | Go to PinoyTraveller | r/PinoyTraveller | • | 7m ago | u/wtfstillboolin | [ Removed by Reddit ] | local travel |  | [ Removed by Reddit on account of violating the content policy. ] |  | Sorry, this post was removed by Reddit. | Share |   | Comments Section |  | Be the first to comment |  | Nobody's responded to this post yet. Add your thoughts and get the conversation going. |  | Created Apr 13, 2019 | Public | 40K1.1K | MODERATORS | Message Mods | u/thnkdffrntly | View all m
+ABOUT AskReddit s 60418959 rp True stype public subtype self ban False muted False
+ABOUT phinvest s 824567 rp True stype public subtype any ban False muted False
+ABOUT Philippines s 3639715 rp True stype public subtype any ban False muted False
+ABOUT TanongLang s 136914 rp True stype public subtype self ban False muted False
+ABOUT CasualPH s 592720 rp True stype public subtype any ban False muted False
+ABOUT ERR pluggingph 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:
+ABOUT PHGaming s 7600 rp True stype public subtype any ban False muted False
+ABOUT PinoyTraveller s 21043 rp True stype public subtype any ban False muted False
+ABOUT FilipinoAmericans s 8558 rp True stype public subtype any ban False muted False
+ABOUT inthephilippines s 45747 rp True stype public subtype any ban False muted False
+ABOUT Baguio s 72329 rp True stype public subtype any ban False muted False
+ABOUT PinoyOFW s 11764 rp True stype public subtype any ban False muted False
+ABOUT ERR PhilippinesTourism 429 
+ABOUT ERR PHTravellers 429 
+ABOUT ERR PhilippinesPics 429 
+ABOUT ERR FilipinoChinese 429 
+ABOUT ERR PHFoodies 429 
