@@ -1,16 +1,157 @@
-# id: rdt0036
-# ran: 2026-12-17 19:02:18  elapsed: 11s  host: GitHub Actions 1000000120
+# id: rdt0037
+# ran: 2026-12-17 19:23:03  elapsed: 1151s  host: GitHub Actions 1000000120
 
-
-ASSET 200 {"args":{"action":"//reddit-uploaded-media.s3-accelerate.amazonaws.com","fields":[{"name":"x-amz-security-token","value":"IQoJb3JpZ2luX2VjEPP//////////wEaCXVzLWVhc3QtMSJIMEYCIQD9o/dsA6cxRpWQhYDYB36rvfV4cg6j/EsHL47+x1+kkwIhAPCpJGDmWZPqeaiyGoODc0w2JlRqlHaUrYBlKQdqhtpXKrACCLz//////////wEQABoMMjEwMjQ2MzI2MzMxIgw9xaEKQwbeQ3QUF2kqhAJn7zTHv0tLVzDsc8EGmiM+L3SrRWi869eJg8wgZXf+VEBusC8fCS0905E1OaDXDX6yabnSDV
-S3 201 <?xml version="1.0" encoding="UTF-8"?>
-<PostResponse><Location>https://reddit-uploaded-media.s3-accelerate.amazonaws.com/z5w9wu9v368i1</Location><Bucket>reddit-uploaded-media</Bucket><Key>z5w9wu9v368i1</Key><ETag>"ad1dc5cb7ad182f4d04b1f4835876d54"</ETag></PostResponse>
-IMGURL https://reddit-uploaded-media.s3-accelerate.amazonaws.com/z5w9wu9v368i1
-SUBMIT 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
-NAME None URL None ERRORS [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
-Name       Length
-----       ------
-proof1.jpg 255994
-proof2.jpg 228327
-
-
+==== 1/50 TanongLang img=proof1.jpg
+FAIL TanongLang 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 2/50 PinoyTraveller img=proof2.jpg
+FAIL PinoyTraveller 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 3/50 FilipinoAmericans img=proof1.jpg
+FAIL FilipinoAmericans 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 4/50 PhilippinesTourism img=proof2.jpg
+FAIL PhilippinesTourism 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 5/50 PHTravellers img=proof1.jpg
+FAIL PHTravellers 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 6/50 PinoyOFW img=proof2.jpg
+FAIL PinoyOFW 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 7/50 Baguio img=proof1.jpg
+FAIL Baguio 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 8/50 PHGaming img=proof2.jpg
+FAIL PHGaming 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 9/50 inthephilippines img=proof1.jpg
+FAIL inthephilippines 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 10/50 PHFoodies img=proof2.jpg
+VISIT ERR PHFoodies Error
+VISIT ERR PHFoodies Error
+FAIL PHFoodies 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 11/50 FilipinoChinese img=proof1.jpg
+VISIT ERR FilipinoChinese Error
+VISIT ERR FilipinoChinese Error
+FAIL FilipinoChinese 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 12/50 pluggingph img=proof2.jpg
+VISIT ERR pluggingph Error
+VISIT ERR pluggingph Error
+FAIL pluggingph 200 [["SUBREDDIT_NOEXIST", "Hmm, that community doesn't exist. Try checking the spelling.", "sr"]]
+==== 13/50 phmigrate img=proof1.jpg
+VISIT ERR phmigrate Error
+VISIT ERR phmigrate Error
+FAIL phmigrate 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 14/50 beermoneyph img=proof2.jpg
+VISIT ERR beermoneyph Error
+VISIT ERR beermoneyph Error
+FAIL beermoneyph 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 15/50 PinoyMillennials img=proof1.jpg
+VISIT ERR PinoyMillennials Error
+VISIT ERR PinoyMillennials Error
+FAIL PinoyMillennials 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 16/50 PinoyAskMeAnything img=proof2.jpg
+VISIT ERR PinoyAskMeAnything Error
+VISIT ERR PinoyAskMeAnything Error
+FAIL PinoyAskMeAnything 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 17/50 TruePhilippinesExpats img=proof1.jpg
+FAIL TruePhilippinesExpats 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 18/50 Philippines_ExpatsRAW img=proof2.jpg
+FAIL Philippines_ExpatsRAW 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 19/50 Cebu img=proof1.jpg
+FAIL Cebu 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 20/50 Davao img=proof2.jpg
+FAIL Davao 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 21/50 Iloilo img=proof1.jpg
+FAIL Iloilo 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 22/50 Pampanga img=proof2.jpg
+FAIL Pampanga 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 23/50 Batangas img=proof1.jpg
+FAIL Batangas 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 24/50 Cavite img=proof2.jpg
+FAIL Cavite 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 25/50 Laguna img=proof1.jpg
+FAIL Laguna 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 26/50 MANILA img=proof2.jpg
+VISIT ERR MANILA Error
+VISIT ERR MANILA Error
+FAIL MANILA 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 27/50 PhilippinesTravel img=proof1.jpg
+VISIT ERR PhilippinesTravel Error
+VISIT ERR PhilippinesTravel Error
+FAIL PhilippinesTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 28/50 PHJobs img=proof2.jpg
+VISIT ERR PHJobs Error
+VISIT ERR PHJobs Error
+FAIL PHJobs 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 29/50 PHMotorcycles img=proof1.jpg
+VISIT ERR PHMotorcycles Error
+VISIT ERR PHMotorcycles Error
+FAIL PHMotorcycles 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 30/50 PHGamers img=proof2.jpg
+VISIT ERR PHGamers Error
+VISIT ERR PHGamers Error
+FAIL PHGamers 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 31/50 PHBuildAPC img=proof1.jpg
+VISIT ERR PHBuildAPC Error
+VISIT ERR PHBuildAPC Error
+FAIL PHBuildAPC 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 32/50 taxPH img=proof2.jpg
+VISIT ERR taxPH Error
+VISIT ERR taxPH Error
+FAIL taxPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 33/50 AntiworkPH img=proof1.jpg
+VISIT ERR AntiworkPH Error
+VISIT ERR AntiworkPH Error
+FAIL AntiworkPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 34/50 BPOinPH img=proof2.jpg
+VISIT ERR BPOinPH Error
+VISIT ERR BPOinPH Error
+FAIL BPOinPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 35/50 OnlineJobsPH img=proof1.jpg
+VISIT ERR OnlineJobsPH Error
+VISIT ERR OnlineJobsPH Error
+FAIL OnlineJobsPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 36/50 cryptocurrencyph img=proof2.jpg
+VISIT ERR cryptocurrencyph Error
+VISIT ERR cryptocurrencyph Error
+FAIL cryptocurrencyph 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 37/50 ph_politics img=proof1.jpg
+VISIT ERR ph_politics Error
+VISIT ERR ph_politics Error
+FAIL ph_politics 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 38/50 2philippines4u img=proof2.jpg
+VISIT ERR 2philippines4u Error
+VISIT ERR 2philippines4u Error
+FAIL 2philippines4u 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 39/50 insanepinoyfacebook img=proof1.jpg
+VISIT ERR insanepinoyfacebook Error
+VISIT ERR insanepinoyfacebook Error
+FAIL insanepinoyfacebook 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 40/50 PinoyCelebs img=proof2.jpg
+VISIT ERR PinoyCelebs Error
+VISIT ERR PinoyCelebs Error
+FAIL PinoyCelebs 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 41/50 Filipino img=proof1.jpg
+VISIT ERR Filipino Error
+VISIT ERR Filipino Error
+FAIL Filipino 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 42/50 BestOfTikTokPH img=proof2.jpg
+VISIT ERR BestOfTikTokPH Error
+VISIT ERR BestOfTikTokPH Error
+FAIL BestOfTikTokPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 43/50 ChinitaPH img=proof1.jpg
+VISIT ERR ChinitaPH Error
+VISIT ERR ChinitaPH Error
+FAIL ChinitaPH 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 44/50 FilipinosStudyAbroad img=proof2.jpg
+FAIL FilipinosStudyAbroad 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 45/50 Philippinesbad img=proof1.jpg
+FAIL Philippinesbad 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 46/50 FilipinoGLfans img=proof2.jpg
+FAIL FilipinoGLfans 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 47/50 PinoyProgrammer img=proof1.jpg
+FAIL PinoyProgrammer 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 48/50 AskPinoyMen img=proof2.jpg
+FAIL AskPinoyMen 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 49/50 pinoyfood img=proof1.jpg
+FAIL pinoyfood 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 50/50 FilipinoTravel img=proof2.jpg
+FAIL FilipinoTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+FINAL submitted fetched 2
+  F PinoyTraveller | [ Removed by Reddit ] | /r/PinoyTraveller/comments/1yn9uza/removed_by_reddit/ | rem=content_takedown
+  F TanongLang | Earning app, earn 75 pesos above everyday! ? | /r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/ | rem=reddit
+SPAM BATCH DONE
