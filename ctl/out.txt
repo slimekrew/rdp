@@ -1,8 +1,8 @@
 # id: promo0004
-# ran: 2026-12-17 11:39:39  elapsed: 1s  host: GitHub Actions 1000000118
+# ran: 2026-12-17 17:39:09  elapsed: 5s  host: GitHub Actions 1000000119
 
 powershell.exe : python.exe : Traceback (most recent call last):
-At D:\a\_temp\2295c63f-cb4a-492b-942d-9c9a15bdc03f.ps1:61 char:17
+At D:\a\_temp\f2bbe510-fb08-48ca-9450-50267bb11571.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
