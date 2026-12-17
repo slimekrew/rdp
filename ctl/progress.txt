@@ -31,3 +31,4 @@ FAIL pluggingph 200 [["SUBREDDIT_NOEXIST", "Hmm, that community doesn't exist. T
 ==== 13/50 phmigrate img=proof1.jpg
 VISIT ERR phmigrate Error
 VISIT ERR phmigrate Error
+FAIL phmigrate 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
