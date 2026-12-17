@@ -68,3 +68,4 @@ VISIT ERR MANILA Error
 FAIL MANILA 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 27/50 PhilippinesTravel img=proof1.jpg
 VISIT ERR PhilippinesTravel Error
+VISIT ERR PhilippinesTravel Error
