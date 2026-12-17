@@ -1,203 +1,40 @@
-# id: rdt0009
-# ran: 2026-12-17 18:05:06  elapsed: 190s  host: GitHub Actions 1000000120
+# id: rdt0010
+# ran: 2026-12-17 18:07:07  elapsed: 6s  host: GitHub Actions 1000000120
 
-SUB beermoneyph subs 133089 type any banned False req ['aged', 'karma'] promo ['referral', 'self-promo', 'solicit', 'spam'] block ['ban', 'no self-promo', 'no spam', 'not allowed'] rules 12 title beermoneyph - Beermoney and anything about online work in the Philippines.
-   R: Mandatory Format & Watermarked Proof: Posts must include the app/platform name, how to earn, pay range, and payment method. Proof is required, show a successful withdrawal to a bank or e-wallet, or a redeemed gift card. 
-   R: Referral Transparency & Clean Links Required: Disclose all referral links and provide a clean (non-referral) link alongside it. No disguised, cloaked, shortened, or "DM me for the link" workarounds. All links must be in 
-   R: STRICTLY No "For Hire", Job Seeking, or Recruiting: Use other subreddits if you are looking for jobs, posting “For Hire” ads, or recruiting. This includes Reddit Tasks. Any other task-based opportunities must be reviewed
-   R: No Spam, Duplicates, or Karma Farming: You may not post more than once a day, especially on the same subject. Check for a dedicated platform megathread before posting. Duplicate posts will be removed. Asking for karma, u
-   R: Report Scams and Non-Payment: Report suspected scams or non-paying task givers to mods via Modmail with full details and screenshots. Scam reports involving off-platform individuals must go through Modmail only. Public c
-   R: No Self-Promotion or Personal Solicitation: Ads for personal services, products, content, or seeking buyers/sellers will be removed. This includes PayPal conversions or balance transfers, even with proof. Direct solicita
-   R: No Doxxing and Personal Information: Posting, sharing, or soliciting anyone's personal information, including real names, addresses, contact details, or financial data, is strictly prohibited and will result in an immedi
-   R: No NSFW or Adult Content: Posts or comments involving adult content, sexual services, romantic solicitation, adult cam sites, sugar dating, or any similar content are strictly prohibited and will result in an immediate b
-   R: Survey Transparency and Proof Requirement: Survey posts require mod review before posting. Posts must state the survey purpose, estimated time, compensation amount and payment method, whether it is anonymous or collects 
-   R: Be Civil: Derogatory or offensive posts/comments will result in a ban.
-SUB pluggingph subs None type None banned None req [] promo [] block [] rules 0 title 
-SUB PhilippinesMarketplace about 404
-SUB PinoyMillennials subs 23289 type any banned False req [] promo ['advertis', 'referral', 'self-promo', 'spam'] block ['no spam', 'will be removed'] rules 8 title PinoyMillennials
-   R: No spam or self-promo.: Bawal advertising, referral links, or repetitive spam. Self-promo only with mod approval
-   R: English, Tagalog, Taglish welcome.: Any of these are fine, but nonsense/gibberish/AI spam floods will be removed
-SUB PinoyAskMeAnything subs 60747 type self banned False req ['aged'] promo ['advertis', 'promot', 'self-promo', 'solicit', 'spam'] block ['ban', 'no spam', 'not allowed'] rules 9 title PinoyAskMeAnything
-   R: Be Respectful and Kind: Rudeness, racism, sexism, homophobia, transphobia, and other forms of hate speech will result in immediate bans.   We value respectful dialogue in all languages and dialects, whether in Tagalog, B
-   R: You Must Participate in Your AMA: If you post an AMA, you are expected to actively answer questions. This excludes VERIFIED AND SCHEDULED AMAs.  Otherwise, abandoned posts or low-effort responses may be removed.   Stay e
-   R: No Spam, Ads, Soliciting, or Self-promotion : Posting spam, advertisements, fundraising requests, or any form of soliciting is not allowed.  Self‑promotion (including promoting your own content, services, or social media
-   R: Avoid Long and Loaded AMAs: We encourage users to provide a bit of context for their AMA, but long and loaded AMAs — especially those bordering on venting — are not allowed.  If a post is essentially a long-winded person
-SUB PinoyOFW subs 11764 type any banned False req [] promo [] block [] rules 0 title PinoyOFW
-SUB PhilippinesTourism subs 9321 type any banned False req [] promo [] block [] rules 0 title PhilippinesTourism
-SUB FilipinoAmericans subs 8557 type any banned False req [] promo [] block [] rules 1 title Someone, somewhere is Filipino
-SUB TruePhilippinesExpats subs 4499 type any banned False req [] promo ['advertis'] block [] rules 6 title TruePhilippinesExpats
-   R:  No Unauthorized Advertisements: All advertisements must be authorized by the moderators.
-SUB PHTravellers subs 3738 type any banned False req [] promo [] block [] rules 0 title PHTravellers
-SUB Philippines_ExpatsRAW subs 1628 type any banned False req [] promo ['advertis', 'promot', 'spam'] block ['ban', 'no spam', 'not allowed'] rules 3 title Philippines_ExpatsRAW
-   R: No spam: Excessive promotion, spam, or advertising of any kind is not allowed.
-   R: English is the baseline language but Filipino languages are not explicitly banned: English is the baseline language for the sub. The post flair “Tagalish” must be used when using Filipino languages. In general, there is 
-SUB FilipinoChinese subs 1524 type any banned False req [] promo [] block [] rules 1 title FilipinoChinese
-SUB Cebu subs 137271 type any banned False req [] promo ['advertis', 'selling'] block ['ban', 'will be removed'] rules 8 title Queen City of the South
-   R: No Doxxing: Posts and comments containing information that could doxx someone be it someone's location, full name, and private social media handles will be removed. 
-   R: TAG YOUR POST PROPERLY.: Select the appropriate post flair for your posts. Incorrect post flairs will be removed without notice. Untagged NSFW will be banned.
-   R: Do not make posts to intentionally incite or continue drama.: Making posts to intentionally incite and/or continue drama will result to permanent ban. Keep this sub drama-free. Definitely NO POLITICS & RELIGION posts. [Z
-   R: No Buying/Selling or Advertising/Classifieds: Refrain from buying/selling items or posting advertisements and classifieds here. This includes job postings and hiring. If you wish to sell something or advertise or post a 
-SUB Davao subs 107650 type any banned False req [] promo ['advertis', 'marketplace', 'selling', 'solicit'] block ['not allowed', 'prohibit'] rules 5 title Madayaw!
-   R: Stay relevant to Davao: Posts must have clear relevance to Davao City or the wider Davao Region (e.g., food, travel, culture, history, events, services, community discussions). This also prohibits R4R posts and similar g
-   R: No buying, selling, or trading: Commercial transactions, advertisements, marketplace posts, and solicitation belong elsewhere. Job postings require prior moderator approval.
-SUB Baguio subs 72329 type any banned False req [] promo [] block [] rules 0 title Baguio
-SUB Iloilo subs 51871 type any banned False req [] promo ['advertis', 'promot', 'self-promo', 'spam'] block ['no spam', 'prohibit', 'will be removed'] rules 5 title Iloilo! The Heart of the Philippines!
-   R: Respect Everyone: Maintain courtesy and respect in all interactions. Hate speech, harassment, personal attacks, trolling, or discrimination based on race, ethnicity, gender, sexuality, is strictly prohibited.
-   R: No Spam or Self-Promotion: Avoid repetitive posting, advertising, or excessive self-promotion. Commercial posts must seek moderator approval first. Tasteful advertising are allowed on a case-by-case basis.
-   R: Tag NSFW and Sensitive Content: Clearly mark sensitive or NSFW content to respect all community members. Explicit content without proper tags will be removed.
-   R: No Illegal or Unethical Content: Posting content promoting illegal activities, piracy, drugs, gambling, or unethical behavior is strictly forbidden.
-SUB Pampanga subs 195800 type any banned False req [] promo ['advertis', 'promot', 'solicit', 'spam'] block ['ban', 'do not post', 'not allowed', 'will be removed'] rules 10 title Pampanga
-   R:  No Unsolicited Advertisements, Spam, or Business Reviews.: Do not post links to your personal business, blog, or social media pages unless they're directly relevant to a discussion and add value.  Do not use the subredd
-   R: All Content Must Be Relevant to Pampanga.: Posts should be about things happening in or related to the province of Pampanga.  This includes news, events, local culture, history, food, places, and discussions relevant to 
-   R: R4R & Person-to-Person Requests: We do not allow posts seeking individual, one-on-one personal connections. These belong in dedicated R4R or matchmaking spaces, not on the main feed.  Examples of what is NOT allowed:  "L
-   R: No Doxxing or Sharing Personal Information: Do not post or share private information, personal addresses, phone numbers, or unverified personal details. This is a strict Reddit site-wide rule.  Rule Details: r/Pampanga s
-SUB Batangas subs 15266 type any banned False req [] promo ['spam'] block ['ban'] rules 10 title Batangas
-   R: Bawal ang Kasukalan (Spam) Dine: Ipinagbabawal na lubha dini ang anumang uri ng kasukalan o basurang lathalain. Ang mga post na maipalalagay na kasukalan ay aalisin agad nang walang pasabi, at ang naglathala ay mangyayar
-   R: Mangyayaring Magbili ng Bagay (Magingat, Ipinagbabawal ang Illegal!): Mangyayaring maglathala ng mga bagay na ipinagbibili basta't ire'y dini laang sa loob ng lalawigan ng Batangas.  Datapua'y, ipinagbabawal ang mga 'pre
-SUB Cavite subs 61012 type any banned False req ['days old'] promo ['solicit', 'spam'] block ['do not post', 'no links', 'not allowed', 'prohibit'] rules 15 title Cavite, Philippines 
-   R: Reddit sitewide rules apply to all and are strictly enforced.: https://redditinc.com/policies/reddit-rules  1. No harassment, bullying, and threats of violence. 2. Do not spam or engage in disruptive behaviors. 3. Do not
-   R: No ads of any form are allowed.: No business ads, classified ads, unintentional ads, job seeking ads, employment ads, government ads, and all other types of ads.  We will remove posts that are deemed as ads, regardless o
-   R: No surveys allowed. No soliciting for money or donations are allowed.: Posts requesting for survey participants for any purpose will be removed, regardless if you are students, researchers, or any type of entity. Posts r
-   R: Posts and comments made by accounts less than 3 days old are automatically removed.: Accounts created less than 3 days ago will get their posts and comments automatically removed.  This is mainly for preventing spam from
-   R: Sensitive news must have credible sources (no blind items allowed).: Divisive topics and posts containing personally identifiable information require a credible source. Speculative posts where the subject's identity is h
-   R: No posts or comments that will end in a private discussion.: Posts or comments that will require a private discussion or transaction as an endpoint is not allowed as it bears little to no benefit for future readers. If a
-   R: Posts or comments not in English or Filipino must include a translation.: You may post in other Philippine languages or dialects, but a full English or Filipino translation is required so the community and mods can under
-   R: Post or comments in all caps and emoji-only are not allowed. Emoji/numbers/symbols-only not allowed.: Please do not post or comment in all caps. They will be automatically removed and you will have to post again in norma
-   R: No standalone housing or rental posts allowed.: Posts looking for or offering housing, apartments, condo sharing, rooms, bedspaces, or sublets on the main feed are not allowed. All rental inquiries and listings must be p
-   R: Duplicate posts about a trending topic will be removed.: If a certain event is [trending](https://www.google.com/search?q=trending+definition), it may cause multiple users to post the same topic within the same period of
-SUB Laguna subs 19016 type any banned False req [] promo ['solicit'] block [] rules 10 title Laguna
-   R: No Solicitations: No Solicitations. You are better off posting in the main sub where a lot of people can help you better.
-SUB MANILA subs 90101 type any banned False req [] promo ['advertis', 'promot'] block [] rules 5 title Manila
-   R: Civil Discourse: All here share a common interest, but have differing views, perspectives and opinions. Respect is essential to promote our ongoing dialog. No inflammatory remarks, personal attacks or insults.
-   R: Unacceptable material: r/Manila  does not accept or condone materials from trolls (and strongly discourages troll feeding), commercial advertising or NSFW content.
-SUB PinoyTraveller subs 21042 type any banned False req [] promo [] block [] rules 0 title PinoyTraveller
-SUB PhilippinesTravel subs 6861 type any banned False req [] promo ['affiliate', 'promot', 'self-promo', 'spam'] block ['no self-promo', 'will be removed'] rules 8 title Philippines Travel
-   R: Stay on topic (Philippines travel only).: Posts must relate to traveling in, to, or around the Philippines such as itineraries, destinations, food, transport, and tips. Off-topic or political posts will be removed.
-   R: No self-promotion or spam.: No affiliate links, blog links, YouTube videos, or social media posts that mainly promote yourself or your business unless approved first by admins.
-   R: Share accurate information only.: Post from personal experience or trusted sources. Scams, fake info, or unsafe tips will be removed.
-SUB PHJobs subs 127954 type any banned False req [] promo ['advertis', 'promot', 'solicit'] block ['do not post', 'not allowed', 'prohibit', 'will be removed'] rules 11 title PhJobs
-   R: Avoid Duplication: Before posting a new topic, please check the recently submitted posts to avoid duplication. Duplicate posts will be removed.
-   R: Make Detailed Inquiries : When making inquiries, ensure that your post is well-detailed and easy to understand. Vague or confusing posts will be removed to maintain clarity and facilitate meaningful discussions.
-   R: No Unauthorized Advertisements : If you want to promote a product or service, please contact the top moderator.
-   R: No Illegal Content: Do not post or promote any illegal activities, including but not limited to piracy, fraud, or any activities that violate local laws.
-   R: No NSFW/SPG Content: NSFW/SPG content is strictly prohibited. This includes any material that is inappropriate for a general audience.
-   R: No Solicitation of Funds : Members are not allowed to solicit, borrow, lend, or give funds in this community unless it is authorized by the moderators. 
-SUB PHMotorcycles subs 146286 type self banned False req [] promo ['affiliate', 'promot', 'selling'] block ['ban', 'do not post', 'no links', 'not allowed'] rules 12 title PHMotorcycles
-   R: Posts should be relevant to the community.: Stay local. All posts are expected to be relevant to the motorcycling culture, experience, and community in the Philippines.  Looking for groups to ride with will be allowed bu
-   R: No witch hunting/brigading/"looking for owner of this plate number", etc.: We are not the local authorities. If you need to identify someone who hit you, etc, please go to the local authorities.  Do not post information 
-   R: No links: Facebook posts, other Reddit Posts and affiliate links.: Links to Facebook and Reddit posts outside of r/PHMotorcycles are not allowed.  Affiliate links strictly not allowed, we will give a warning the first ti
-   R: No ads, promotions, affiliate links/codes or surveys of any kind.: No ads, promotions, affiliate links/codes or surveys of any kind. (e.g. posting of apps they made, sharing apps with affiliate codes, other subreddits, l
-   R: No Buying or Selling posts.: Posts offering items or services for purchase, sale, or trade are strictly prohibited.
-   R: Moderators of r/PHMotorcycles reserve the right to remove posts and ban users at their discretion.: Moderators of r/PHMotorcycles reserve the right to remove posts and ban users at their discretion.  Even if those posts/
-SUB PHGamers subs 198107 type any banned False req [] promo ['marketplace', 'self-promo', 'selling', 'spam'] block ['ban', 'not allowed', 'will be removed'] rules 10 title PHGamers: Laro tayo!
-   R: Follow Reddit's Rules & Reddiquette: [Reddit's rules](https://www.reddit.com/wiki/contentpolicy) disallow bigotry, hate speech, doxxing, spamming, vote manipulation, ban evasion, and others.  [Reddiquette](https://www.re
-   R: No requesting, linking and dropping hints to piracy sources: This sub tolerates piracy posts/comments as long as there's no requests, links and hints about sources.   *Do not request/link piracy sources. This includes po
-   R: Posts that are not allowed (Read Description): * PC and Laptop builds and other related posts. Post at r/PHbuildapc instead. * Looking for group/member posts, including Discord servers. Instead, head over to r/PHGamerPal
-   R: Spamming, Low-Effort and Engagement-Bait Posts: These aforementioned posts will be removed upon review by the mod team.   Self-promotional posts may be exempted provided that the conditions stated at our recent announcem
-   R: No Buying/Selling/Trading: Posts/comments about buying, selling, trading, price checks or any veiled attempts to bypass this rule, are not allowed here. Consider r/ClassifiedsPH, r/HardwareSwap, r/PHGamers Discord server
-   R: Posts Requiring Approval: These types of posts toe the line between useful content and spam, and thus need prior consent from mods before posting:  * Surveys/Studies or any crowdsourcing post * Giveaways * Donations  Obt
-SUB PHGaming subs 7600 type any banned False req [] promo [] block [] rules 1 title PHGaming
-SUB PHBuildAPC subs 186986 type any banned False req ['aged'] promo ['advertis', 'affiliate', 'self-promo', 'selling', 'spam'] block ['ban', 'no self-promo', 'no spam', 'will be removed'] rules 14 title r/PHbuildapc - Advice on building, upgrading, or buying a computer/laptop in the
-   R: No selling, trading, or request for valuations. Valuations will be directed to the Discord Server: If you want to buy, sell, or trade hardware in the Philippines you should do so on /r/classifiedsph. Price evaluations sh
-   R: No self-promotion, advertising. Surveys (e.g. Thesis) subject to Mod Approval: This includes self-serving advertisements of your own services/content/fundraising, or begging of any form.  Affiliate Links should be disclo
-   R: No excessive posting (more than one submission in 24 hours): To prevent spam and allow everyone to receive they help they want, only one post per 24 hours is permitted. If you are unhappy with the attention your post got
-   R: Ban Appeals: [Ban appeals must be conducted via modmail](https://reddit.com/message/compose?to=%2Fr%2FPHbuildapc). Any public appeals will be removed and rejected.
-   R: Rules for Company Representatives: A representative from a company, blog or review website may not post on /r/PHbuildapc until they have messaged the moderators, discussed their situation, agreed to [these rules](https:/
-   R: Warnings and Bans: There will be warning counts for Light Rule Violations. Three Counts will incur a ban. Ban will be appealed thru mod mail.  Moderate Violations will be subject to 1 Day ban.  Severe Violations will be 
-   R: No Spam: 	No Spam. Please make sure comments have value. For recommedations, it should be relevant and valueable and not just blindly sending links.
-SUB PHFoodies subs 37 type any banned False req [] promo [] block [] rules 0 title PHFoodies
-SUB taxPH subs 163072 type any banned False req [] promo ['promot', 'spam'] block ['ban', 'do not post'] rules 6 title taxPH
-   R: Look at FAQS before posting/commenting: This subreddit promotes self learning and to do that, we encourage our would-be posters and commenters to look at the FAQS located in ____ before asking questions.   Queries that w
-   R: No posting of personal information: We value privacy here so please do not post any information that would incriminate someone or any organization. Consultants will also not ask for your personal information unless neces
-   R: Always respect others: Any action that would entail disrespect towards anything will be deleted, banned or muted.
-   R: Orus: All discussions regarding ORUS should be posted in the Weekly ORUS Thread. This is to avoid spamming of the subreddit and to give visibility to other topics. Thank you.
-SUB AntiworkPH subs 65454 type any banned False req [] promo ['promot', 'self-promo', 'solicit'] block ['ban', 'not allowed', 'will be removed'] rules 7 title Filipino r/Antiwork / r/WorkReform
-   R: No bullying or hate speech.: This is against the community rules and we are here for healthy discussions and debates. Any bullying or hate speech will be subject for being banned in this subreddit
-   R: No solicitation or self- promotion. : This community is dedicated to discussions on work reform and unfair labor practices. Any content that includes solicitation, self-promotion, or unrelated URLs will be removed. Repea
-   R: No Low-effort memes.: Memes should be original, creative, and contribute to the community's discussion. Reposted, text-only, or unedited template images will be removed.
-   R: Company name discussion.: It's the redditor's choice to name-drop companies they wish to discuss. However, please note that doxxing Reddit users or HR personnel is NOT ALLOWED, out of respect for their privacy.
-   R: Discussion on trending news.: Trending issues should align with the subreddit’s topic or theme. Off-topic trending news will be removed. Just linking to any trending image or article without adding any context, opinion, 
-SUB BPOinPH subs 215747 type any banned False req ['aged'] promo ['advertis', 'self-promo', 'spam'] block [] rules 11 title IT-BPO Industry in the Philippines.
-   R: Job Posts and Spam: We welcome job openings related to the BPO industry in the Philippines. However, please note that the subreddit does not accept payments for job advertisements. While sharing opportunities is encourag
-   R: Follow Reddit's Rules: In addition to our community-specific guidelines, please adhere to Reddit's site-wide rules and guidelines. This includes rules related to spam, harassment, and content policy.
-SUB OnlineJobsPH subs 9054 type any banned False req [] promo ['self-promo', 'spam'] block ['ban', 'not allowed', 'will be removed'] rules 7 title OnlineJobsPH
-   R: All Posts Require Flairs: Posting with no flairs is not allowed.  Post Flairs Guidelines:  ⭐CAREER PATH: For skills, decisions, or advices  ⭐MILESTONE: For sharing career wins and significant job development  ⭐WORK ENVIR
-   R: No Off-Topic Posts: Topics that are against the spirit and purpose of the sub will be removed. Other community may be more fitting for the following content.  Posts should be related to earning income online. Topics incl
-   R: Self-Promotion Posts Should Also Follow Rule #1: Posts containing self-promotion (websites, groups, blogs, vlogs, etc.) is required to follow Rule #1.  General Rule: Self-promotion is secondary to adding value to the com
-   R: Spam Posts Will Be Removed & Banned: What is considered spam? Any content that is excessively posted, repetitive, or irrelevant to the subreddit and conversation.  If your goal is just to get users or members, you must f
-SUB cryptocurrencyph subs 464 type any banned False req [] promo [] block [] rules 0 title CryptoCurrencyPH
-SUB ph_politics subs 7330 type any banned False req [] promo ['advertis', 'self-promo'] block ['no advertising', 'not allowed'] rules 5 title Philippine political discussion
-   R: 3.) No advertising or self-promotion: Do not submit any form of advertising or self-promotion. This includes written work, social media, medium, youtube, apps, or any other channel/material you are associated with.  
-   R: 5.) spreading mis/disinformation is not allowed: this space is not for the spreading of false information or malicious propaganda
-SUB 2philippines4u subs 145807 type any banned False req ['karma'] promo ['spam'] block ['ban', 'prohibit', 'will be removed'] rules 10 title r/2philippines4u
-   R: Follow Reddit's TOS: Breaking [Reddit's TOS](https://www.reddithelp.com/hc/en-us/articles/205926439) or site-wide rules will get you permanently nutri-banned from the subreddit. Keep it legal so the admins don't nuke us.
-   R: Don't be stupid: This is a pro-Philippines shitposting sub, not a pro-Marcos or pro-Duterte, or pro-Leni echo chamber. Everyone is fair game, if you get easily triggered by satire, feel free to scroll past.  Subreddit be
-   R: No Disinformation or Unironic Propaganda: Spreading fake news, historical revisionism (e.g., Martial Law denialism), AI deepfakes, spliced/out-of-context clips, or unironic pro-CCP/MAGA propaganda is strictly prohibited.
-   R: No Reposts And Spam: Check before you post. Frequent reposts, karma-farming bots, and spamming repetitive automod copypastas will be removed.
-   R: Mods Have The Last Say: Mods reserve the right to remove content or issue bans to keep the subreddit running smoothly. Don't rules-lawyer your way out of a ban. Enjoy your ban.
-SUB insanepinoyfacebook subs 98205 type any banned False req [] promo [] block ["don't post", 'not allowed'] rules 11 title insanepinoyfacebook
-   R: Don't post personal information.: Please remove anything that could identify the subject(s).   Public figures are exempted
-   R: Fake news peddling: Propagating fake news is not allowed
-   R: Insane pinoy posts from social media  only.: Text posts are not allowed unless you are part of the mods.  Someone can't understand what screen shot only means that is why I created a new rules to specify that text posts 
-   R: Posting of full names (unless they are politicians, influencers or celebrities) is not allowed: Please blur all full names or surnames in screenshots. Public figures—including vloggers, celebrities, politicians, and infl
-SUB PinoyCelebs subs 54218 type any banned False req [] promo ['advertis', 'monetiz', 'promot', 'self-promo', 'solicit'] block ['ban', 'do not post', 'no self-promo', 'not allowed'] rules 15 title PinoyCelebs
-   R: Celebrity-related Contents Only: > Posts must be directly related to celebrities. Off-topic content, including memes, personal stories, or general discussions unrelated to celebrities, will be removed.
-   R: Respect everyone's privacy: > Do not post or speculate about a celebrity’s—including other users—personal information, such as their current location, home address, phone number, or family details. If a photo or screensh
-   R: No fake news.: > Please do not post any unverified statements or claims. This will result in an immediate ban.
-   R: No sexual or suggestive content. : > This is a SFW community. Please do not share or encourage the sharing of sexual, abusive, or suggestive content in this sub. This is especially true for content involving minors. Viol
-   R: No Brigading: Contents that promote, encourage, and participate in brigading (coordinated harassment, mass-downvoting, or targeted posting from other communities/platforms) are strictly prohibited.
-   R: No Fan Wars and Posts with political or ideological opinions.: This subreddit is for **Pinoy entertainment and fun**. Posts with **political or ideological views**, or content that **causes fandom fights or unnecessary d
-   R: No impersonation: > You don’t have to use your real name to use Reddit, but don’t impersonate an individual or an entity in a misleading or deceptive manner. Accounts found impersonating others will be banned from the co
-   R: No Self-promotion, Solicitation, Advertising, and Monetization: > Posts or comments that attempt to promote, advertise, or profit from products, services, or personal accounts are not allowed.  All such content will be r
-   R: No Low-Effort / Rant-Style (“Off My Chest”) Posts: > Posts that offer little to no value to discussions about Pinoy celebrities or the local entertainment industry are not allowed. This includes rant-style or emotional v
-   R: Celeb Appreciation, Not Promotion: Go ahead, show some love to your fave Pinoy celeb, they deserve their flowers. But let’s keep it authentic and discussion-worthy, not a mini press release. **This isn’t a promo sub, bes
-SUB Filipino subs 26569 type any banned False req [] promo ['advertis', 'affiliate', 'promot', 'solicit', 'spam'] block ['ban', "don't post", 'no advertising', 'not allowed'] rules 11 title r/Filipino: All Things Filipino
-   R: No sexpats or passport bros: Sexpats and passport bros are not welcome in r/Filipino. People who fetishize the culture or the people are not allowed and will be immediately banned.
-   R: No solicitations: DO NOT ask for FB likes, IG hearts, follows, subscriptions, views, upvotes, website clicks, questionnaire, or anything similar.  You will get banned if you have been spamming the same post/post format o
-   R: Keep modern politics and issues in the Philippines in r/Philippines: r/Filipino is a place to discuss Filipino culture. However, this is not a place to talk about current issues in the Philippines. Current issues like tr
-   R: No advertising: Don't advertise health/beauty/weight loss/other products. This is a general site-wide practice, otherwise the whole website would be flooded with people asking, "Hey, buy my X thing!" for clout and custom
-   R: Promoting a celebrity: Posts about popular Filipinos are allowed. Just keep advertising to a minimum and be truthful about them and their work.  Don't post scandalous/clickbait headlines such as "KRIS AQUINO HAS WHAT IN 
-   R: Being a racist towards Filipinos: Racism towards Filipinos or targeted harassment towards a Filipino individual will not be tolerated and will result in a permanent ban.
-   R: No AI Slop: AI slop is not allowed in this subreddit. The Philippines has a rich cultural history from real people. We discourage AI garbage.
-   R: Keep politics to a minimum: While politics in the Philippines plays a role in how the culture is shaped as a whole, most people are interested in learning the culture and its history rather than the current political lan
-   R: Spam: DO NOT SPAM THIS SUBREDDIT WITH YOUR BLOG, VLOG, TIKTOK OR YOUTUBE VIDEOS. Repeated offences will result in a PERMANENT BAN from this subreddit.
-SUB BestOfTikTokPH subs 25007 type link banned False req [] promo ['promot'] block ['not allowed', 'will be removed'] rules 9 title BestOfTikTokPH
-   R: No Offensive or Harmful Content and Comment: Any videos or comments that promote harassment, violence, discrimination, or contain abusive, derogatory, or belittling tones, including sexual misconduct, pedophilic remarks,
-   R: Posts with political or ideological stances are not allowed.: This subreddit is focused on entertainment and community enjoyment. Any content that promotes, debates, or subtly pushes political views or ideological stance
-   R: No Repetitive Or Redundant Posts.: Duplicate submissions or content that has already been posted recently will be removed to keep the feed fresh and engaging. Before posting, please check if a similar video or topic has 
-   R: No Personal and Confidential Information: Posts or videos that reveal someone’s private moments, identity, or any content taken without their consent are not allowed. This includes clips from TikTok or any platform where
-   R: Post Titles Must Be Clear and Relevant: Post titles should clearly describe the content of your post. Vague, misleading, clickbait, or nonsensical titles are not allowed. A good title helps members understand the topic a
-SUB ChinitaPH subs 21483 type link banned False req [] promo ['promot', 'spam'] block ['ban', 'no promo', 'no spam', 'not allowed'] rules 9 title ChinitaPH
-   R: Posts must relate to Chinita Filipina.: - Photos must relate to Chinita Filipina. - Chinita: a Chinese-looking person or noticeable Asian features. When you see a girl whose eye shape is similar to people from China, you
-   R: No Personal Information: - To avoid doxing, avoid posting any personal information. - This includes photos showing any identifiable personal information. - No requesting of source, perosonal information, and social media
-   R: Titles should only include the first name or nick name: - Do not include social media links or usernames - Post titles are strictly for the first name or nickname, no last name. - Titles with "do you know her?", "any mor
-   R: Post Quality: - Posts must contain atleast 5 images. - First image should be classy/wholesome. - Face should be visible on the first image, no face masks, covered face, or pics from behind. - Avoid low-quality images as 
-   R: Keep it classy and respectful: - Submissions and comments that are abusive, harassing, sexually explicit, or inappropriate are removed and can result in a ban: no "jerkoff" posts, comments, or usernames. This is a zero-t
-   R: No Sellers. No Spam: - No promoting of telegram channels - No promoting of discord groups - No promoting of paid content sites - No promoting of blogposts - No promoting of personal websites - No spamming of the same pos
-   R: No Minors: - Post should be from 18+  - Do not include any photos in the album if it includes minors or children. - Avoid posting photos of when they were still a minor even if they are 18+ now. - If your post is suspect
-   R: No AI content: - Content must be of a real person, AI content or AI generated images/videos are not allowed.  - Filters or heavy use of filters are unavoidable depending on the content.
-   R: No Violence and Similar Acts: - Post should not include any violence against women, violence in general, simulated rape, gore, or any Not Safe For Life post. - No trib posts. No jerk off posts.  This is an insta-ban with
-SUB FilipinosStudyAbroad subs 10633 type any banned False req [] promo ['self-promo', 'selfpromo', 'spam'] block ['no spam'] rules 6 title FilipinosStudyAbroad
-   R: No spam or self-promotion.: Please read this wiki: https://www.reddit.com/wiki/selfpromotion
-SUB Philippinesbad subs 10521 type any banned False req [] promo ['spam'] block ['not allowed', 'will be removed'] rules 7 title Philippinesbad
-   R: No unironic "Philippines bad" posts: Spam posts or unironic posts about venting how actually bad the Philippines is strictly not allowed in this Subreddit.
-   R: Keep it within context : Comments and posts that try to hijack the topic in-context will be removed. 
-SUB FilipinoGLfans subs 1600 type any banned False req [] promo ['promot', 'selling'] block [] rules 8 title FilipinoGLfans
-   R: Walang direct selling at MLM, at lalong walang illicit, unlicensed goods for sale.: Hindi po ito buy and sell group. Magusap na lang kayo sa chat kung may transaction kayo. Iwasan ang pag promote ng pirated copies, illeg
-SUB PinoyProgrammer subs 297300 type any banned False req [] promo ['promot', 'selling'] block ['not allowed'] rules 9 title Place for Pinoy Programmers to Hangout
-   R: No product selling, monetary ads or (self) promotion with monetary intent: Any post which sells products, monetary ads or (self) promotion with monetary intent are not allowed.
-SUB AskPinoyMen subs 87649 type any banned False req [] promo ['advertis', 'self-promo', 'solicit', 'spam'] block ['ban', 'no spam', 'prohibit', 'will be removed'] rules 12 title AskPinoyMen
-   R: Do NOT sell, advertise or solicit anything. No spam, no personal ads, and no hookup or chat invites: No ads, low-effort links, self-promo, chat or dm invites. Keep posts thoughtful and community-focused.  Anyone who viol
-   R: No Troll Posts or Bait: Don’t post just to provoke people or create drama. If it’s not in good faith, it will be removed.
-   R: Other prohibited types of questions: 1. Questions that are just seeking validation/attention (ex. Do men like petite/curvy women? etc)  2. "Turn-off" questions (ex. turn-off ba sa inyo ang balbon/may tattoo? etc)  3. Can
-SUB pinoyfood subs 32870 type any banned False req [] promo ['spam'] block ['no spam', 'will be removed'] rules 5 title A sub full of Filipino food and the like!
-   R: No Spam!: Spam will be removed. Keep things authentic!
-SUB FilipinoTravel subs 60713 type any banned False req [] promo ['promot', 'selling'] block ['no promo', 'will be removed'] rules 12 title FilipinoTravel
-   R: Adhere to the proper posting: no ALL UPPERCASE posts and/or comments.: Posting in all uppercase is a rediquette violation (https://support.reddithelp.com/hc/en-us/articles/205926439-Reddiquette), and will be removed. Min
-   R: No promotions/selling: No promotions/selling allowed (this includes referal codes for Klook, Airalo, and the like). 
-SUB inthephilippines subs 45747 type any banned False req [] promo [] block [] rules 1 title PHILIPPINES
-429 sleep /r/phmigrate/about.json?raw_json=1
-429 sleep /r/phmigrate/about.json?raw_json=1
-429 sleep /r/phmigrate/about.json?raw_json=1
-429 sleep /r/phmigrate/about.json?raw_json=1
-SUB phmigrate about 429
+powershell.exe : python.exe : Traceback (most recent call last):
+At D:\a\_temp\a93c9565-d0be-497f-9255-3289b880269e.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\a\_temp\order.ps1:5 char:1
++ & $py -u C:\shots\reddit_submit_probe.py 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\shots\reddit_submit_probe.py", line 15, in <module>
+    page.goto("https://old.reddit.com/", wait_until="domcontentloaded", timeout=60000)
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 9875, 
+in goto
+    self._sync(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in 
+_sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_page.py", line 560, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_frame.py", line 156, in goto
+    await self._channel.send(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 76, in 
+send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 632, in 
+wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+Call log:
+  - navigating to "https://old.reddit.com/", waiting until "domcontentloaded"
