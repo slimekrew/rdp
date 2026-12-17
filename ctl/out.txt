@@ -1,10 +1,18 @@
-# id: rdt0019
-# ran: 2026-12-17 18:23:46  elapsed: 21s  host: GitHub Actions 1000000120
+# id: rdt0020
+# ran: 2026-12-17 18:25:34  elapsed: 24s  host: GitHub Actions 1000000120
 
-iframe count 1
-iframe box after scroll {'x': 10, 'y': 553.5, 'width': 304, 'height': 78} viewport {'width': 1280, 'height': 720}
-CLICK locator ok
-ANCHOR ARIA false
-FRAMES ['https://old.reddit.com/r/Baguio/submit?selftext=true', 'https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0cHM6Ly9vbGQucmVkZGl0', 'about:blank', 'about:blank', 'https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC']
-BFRAME TEXT Select all squares with | bicycles | 	 | 	 | 	 |  |  | 	 | 	 | 	 |  |  | 	 | 	 | 	 |  |  | 	 | 	 | 	 | SKIP
-DONE
+token_v2 len 1350
+OAUTH ME 200 {"is_employee": false, "seen_layout_switch": false, "has_visited_new_profile": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "seen_redesign_modal": false, "pref_show_trending": true, "subreddit": {"default_set": true, "user_is_contributor": false, "banner_img": "", "restrict_posting": true, "user_is_banned": false, "free_form_reports": true, "community_icon": null, "show_media": true, "icon_color": "#51E9F4", "user_is_muted": null, "display_name": "u_wt
+CTX OAuth 200 {"is_employee": false, "seen_layout_switch": false, "has_visited_new_profile": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "seen_redesign_modal": false, "pref_show_trending": true, "subreddit": {"default_set": true, "user_is_contributor": false, "banner_img": "", "restrict_posting": true, "user_is_banned": false, "free_form_reports": true, "community_ic
+NEW URL https://www.reddit.com/r/Baguio/submit?selftext=true 200 => https://www.reddit.com/r/Baguio/submit/?selftext=true title Submit to r/baguio
+NEW TEXT Skip to main content | Submit to r/baguio | Advertise on Reddit |   | Open chat | Create | Create post | Open inbox | Expand user menu |   | Body text* |  |  |  |  | Skip to community selector | r/baguio | Welcome to r/Baguio where the fog is thick, the air is thin, and the patience of the locals evaporated sometime around the 8th hour of traffic. We’ve got cold weather and traffic so legendary it deserves its own museum exhibit. The views are stunning, the food will heal your soul. A place where the locals are powered by brewed coffee! | 48K | Weekly visitors | 963 | Weekly contributions | FROM THE MODS OF R/BAGUIO | Please refer to the Community Guidelines @ https://www.reddit.com/r/baguio/wiki/index | SET USER FLAIR | wtfstillboolin | Reddit Rules | Privacy Policy | User Agreement | Your Privacy Choices | Accessibility | • | Reddit, Inc. © 2026. All
+NFIELD ['BUTTON', '', 'header-action-item-chat-button', '', 'Open chat']
+NFIELD ['BUTTON', '', 'expand-user-drawer-button', '', 'Expand user menu']
+NFIELD ['DIV', 'body', '', '', '\n']
+NFIELD ['BUTTON', '', 'flex-nav-expand-button', '', 'Expand Navigation']
+NEW URL https://www.reddit.com/submit?community=Baguio 200 => https://www.reddit.com/submit?community=Baguio title Submit to Reddit
+NEW TEXT Skip to main content | Submit to Reddit | Advertise on Reddit |   | Open chat | Create | Create post | Open inbox | Expand user menu |   | Body text (optional) |  |  |  |  | Skip to community selector | Reddit Rules | Privacy Policy | User Agreement | Your Privacy Choices | Accessibility | • | Reddit, Inc. © 2026. All rights reserved. | Expand Navigation
+NFIELD ['BUTTON', '', 'header-action-item-chat-button', '', 'Open chat']
+NFIELD ['BUTTON', '', 'expand-user-drawer-button', '', 'Expand user menu']
+NFIELD ['DIV', 'body', '', '', '\n']
+NFIELD ['BUTTON', '', 'flex-nav-expand-button', '', 'Expand Navigation']
