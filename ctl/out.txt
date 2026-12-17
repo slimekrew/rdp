@@ -1,27 +1,9 @@
-# id: rdt0031
-# ran: 2026-12-17 18:51:06  elapsed: 12s  host: GitHub Actions 1000000120
+# id: rdt0032
+# ran: 2026-12-17 18:52:32  elapsed: 12s  host: GitHub Actions 1000000120
 
-title = "Earning app, earn 75 pesos above everyday! ?"
-selftext = "EARN 75 ABOVE EVERYDAY! BAGONG SITE GUYSSS!!! FREE 50 AGAD PAG REGISTER, BAGONG BAGO PALANG TO GATASAN NA NATEN?  \n\nGrow a farm with me on EarnValley \u2014 \u20b150 free when you sign up: https://earnvalley.xyz/register?ref=EVDEMO75"
-is_self = true
-url = "https://www.reddit.com/r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/"
-media = null
-secure_media = null
-thumbnail = "self"
-thumbnail_width = null
-thumbnail_height = null
-link_flair_text = "\ud83d\udcac Tanong lang"
-link_flair_template_id = "5fd07e54-44e9-11f0-85af-3614420b0d65"
-removed_by_category = "reddit"
-removed_by = null
-banned_by = null
-author = "wtfstillboolin"
-created_utc = 1797528068.0
-num_comments = 3
-score = 0
-permalink = "/r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/"
-KEYS ['all_awardings', 'allow_live_comments', 'approved_at_utc', 'approved_by', 'archived', 'author', 'author_flair_background_color', 'author_flair_css_class', 'author_flair_richtext', 'author_flair_template_id', 'author_flair_text', 'author_flair_text_color', 'author_flair_type', 'author_fullname', 'author_is_blocked', 'author_patreon_flair', 'author_premium', 'awarders', 'banned_at_utc', 'banned_by', 'can_gild', 'can_mod_post', 'category', 'clicked', 'content_categories', 'contest_mode', 'created', 'created_utc', 'discussion_type', 'distinguished', 'domain', 'downs', 'edited', 'gilded', 'gildings', 'hidden', 'hide_score', 'id', 'is_created_from_ads_ui', 'is_crosspostable', 'is_meta', 'is_original_content', 'is_reddit_media_domain', 'is_robot_indexable', 'is_self', 'is_video', 'likes', 'link_flair_background_color', 'link_flair_css_class', 'link_flair_richtext', 'link_flair_template_id', 'link_flair_text', 'link_flair_text_color', 'link_flair_type', 'locked', 'media', 'media_embed', 'media_only', 'mod_note', 'mod_reason_by', 'mod_reason_title', 'mod_reports', 'name', 'no_follow', 'num_comments', 'num_crossposts', 'num_duplicates', 'num_reports', 'over_18', 'permalink', 'pinned', 'pwls', 'quarantine', 'removal_reason', 'removed_by', 'removed_by_category', 'report_reasons', 'rte_mode', 'saved', 'score', 'secure_media', 'secure_media_embed', 'selftext', 'selftext_html', 'send_replies', 'spoiler', 'stickied', 'subreddit', 'subreddit_id', 'subreddit_name_prefixed', 'subreddit_subscribers', 'subreddit_type', 'suggested_sort', 'thumbnail', 'thumbnail_height', 'thumbnail_width', 'title', 'top_awarded_type', 'total_awards_received', 'treatment_tags', 'ups', 'upvote_ratio', 'url', 'user_reports', 'view_count', 'visited', 'wls']
-COMMENT COUNT 3
-  C AutoModerator | Hi everyone,  Friendly reminder: Please read the rules before commenting so your comment doesn't get removed. Thank you!  ___   **Details of the post: | /r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/19u9oxqv9z1ya/
-  C AutoModerator |  Hi everyone,  Friendly reminder: Please read the rules before commenting so your comment doesn't get removed. Thank you!  ---   **Details of the post | /r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/19u9oxqdip1gg/
-  C AutoModerator |  Hi Everyone,   **We're currently looking for new moderators** to join the r/TanongLang mod team!   Interested? [Click here to apply!](https://www.red | /r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/19u9oxrjozbmo/
+NEWJSON 403 189906
+PARSE ERR Expecting value: line 1 column 1 (char 0) <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:
+S ERR earn 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem
+S ERR earnvalley 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem
+S ERR 75 pesos 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem
+S ERR gcash 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem
