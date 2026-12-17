@@ -1,20 +1,34 @@
-# id: rdt0038
-# ran: 2026-12-17 19:24:10  elapsed: 15s  host: GitHub Actions 1000000120
+# id: rdt0039
+# ran: 2026-12-17 19:44:06  elapsed: 7s  host: GitHub Actions 1000000122
 
-Success
-Status update: Disconnected
-Reason: Settings Changed
---- TRACE ---
+powershell.exe : & : The term 'C:\\Program Files\\Cloudflare\\Cloudflare WARP\\warp-cli.exe' is not recognized as the 
+name of a cmdlet, 
+At D:\a\_temp\134e9517-a4b1-46bd-a6a4-96ff6d982a8e.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (& : The term 'C...e of a cmdlet, :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the 
+path is correct and try again.
+At D:\a\_temp\order.ps1:4 char:3
++ & $w connect
++   ~~
+    + CategoryInfo          : ObjectNotFound: (C:\\Program Fil...P\\warp-cli.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+& : The term 'C:\\Program Files\\Cloudflare\\Cloudflare WARP\\warp-cli.exe' is not recognized as the name of a cmdlet, 
+function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the 
+path is correct and try again.
+At D:\a\_temp\order.ps1:6 char:3
++ & $w status
++   ~~
+    + CategoryInfo          : ObjectNotFound: (C:\\Program Fil...P\\warp-cli.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
 
-ip=40.65.61.146
+ip=172.206.30.80
 loc=US
 warp=off
---- TEST POST ---
-ASSET 200 {"args":{"action":"//reddit-uploaded-media.s3-accelerate.amazonaws.com","fields":[{"name":"x-amz-algorithm","value":"AWS4-HMAC-SHA256"},{"name":"x-amz-credential","value":"ASIATB45ILA5RLID6SAH/20261217/us-east-1/s3/aws4_request"},{"name":"key","value":"b15y76qr768i1"},{"name":"Content-Type","value":"image/jpeg"},{"name":"success_action_status","value":"201"},{"name":"x-amz-date","value":"20261217T
-S3 201 <?xml version="1.0" encoding="UTF-8"?>
-<PostResponse><Location>https://reddit-uploaded-media.s3-accelerate.amazonaws.com/b15y76qr768i1</Location><Bucket>reddit-uploaded-media</Bucket><Key>b15y76qr768i1</Key><ETag>"ad1dc5cb7ad182f4d04b1f4835876d54"</ETag></PostResponse>
-IMGURL https://reddit-uploaded-media.s3-accelerate.amazonaws.com/b15y76qr768i1
-SUBMIT 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
-NAME None URL None ERRORS [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
 
 
