@@ -1,5 +1,5 @@
-# id: rdt0005
-# ran: 2026-12-17 17:54:21  elapsed: 35s  host: GitHub Actions 1000000120
+# id: rdt0006
+# ran: 2026-12-17 17:56:09  elapsed: 46s  host: GitHub Actions 1000000120
 
 ME 200 {"features": {"modmail_harassment_filter": true, "mod_service_mute_writes": true, "promoted_trend_blanks": true, "show_amp_link": true, "mweb_in_feed_refresh": {"owner": "growth", "variant": "random", "experiment_id": 507}, "mweb_comments_banner": {"owner": "ads", "variant": "control_2", "experiment_id": 364}, "is_email_permission_required": false, "mod_awards": true, "expensive_coins_package": true, "mweb_xpromo_revamp_v2": {"owner": "growth", "variant": "treatment_4", "experiment_id": 457}, "awards_on_streams": true, "mweb_xpromo_modal_listing_click_daily_dismissible_ios": true, "chat_subreddit": true, "modlog_copyright_removal": true, "do_not_track": true, "images_in_comments": true, "mod
 ACCOUNT wtfstillboolin link_karma 1 comment_karma 0 created_utc 1782120753 verified True suspended False
@@ -7,184 +7,90 @@ SEARCH philippines 25
 SEARCH filipino 25
 SEARCH pinoy 25
 SEARCH pinay 25
-SEARCH manila 25
-SEARCH cebu 25
-SEARCH davao 25
-SEARCH philippine 25
-SEARCH ph 25
-SEARCH beermoneyph 25
-SEARCH phinvest 25
-SEARCH onlinejobsph 25
-SEARCH phmoney 25
-SEARCH phclassifieds 25
-SEARCH phmarketplace 25
-SEARCH phmoneymaking 25
-SEARCH pinoyearn 25
-SEARCH pinoyonline 25
-SEARCH gcash 25
-SEARCH phfinance 25
+SEARCH manila 429
+SEARCH cebu 429
+SEARCH davao 429
+SEARCH philippine 429
+SEARCH ph 429
+SEARCH beermoneyph 429
+SEARCH phinvest 429
+SEARCH onlinejobsph 429
+SEARCH phmoney 429
+SEARCH phclassifieds 429
+SEARCH phmarketplace 429
+SEARCH phmoneymaking 429
+SEARCH pinoyearn 429
+SEARCH pinoyonline 429
+SEARCH gcash 429
+SEARCH phfinance 429
 CANDIDATES 70
-SUB Philippines subs 3639704 type any over18 False subscribed True banned False req [] promo ['marketplace', 'self promo', 'social media', 'solicit'] block ['ban', 'do not post', 'no links', 'not allowed', 'prohibit'] rules 13 snip 
-   RULE: Posts should be relevant to the Philippines: Posts should be about the Philippines or are relevant to the country. Posts not related to the Philippines will be removed.
-   RULE: No links to Facebook: We do not allow any links to Facebook; post screenshots instead. To protect the privacy of those involved as well your own, we require certain information of non-public individuals in the screenshot be completely redacted.
-   RULE: Censor personal information: Do not post someone's personal information, or post links to personal information. This includes but is not limited to: photos of cars with visible license numbers, photos of private individuals with faces not blurred (specially mi
-   RULE: No pornography: Posting pornographic content is inappropriate in this subreddit�and it will get you banned.
-   RULE: No classified ads, self promotions and solicitations: This subreddit is not a marketplace nor a place for posting job offerings or self promotions. Asking for monetary assistance or donations is also prohibited. Please post in an appropriate [subreddit](https:
-   RULE: No spoilers: Posting spoilers is not allowed. A scene from a book, movie, or video game may be counted as spoiler (or not) depending on how known the story is to the public.  General rule:   Movies - 6 months   Shows - 2 months
-   RULE: No reposts: Search for duplicates before posting. Reposts will be removed.
-SUB ChikaPH subs 1147110 type any over18 False subscribed False banned False req [] promo ['advertis', 'business', 'promot', 'selling', 'social media', 'tiktok'] block ['ban', 'not allowed', 'prohibit', 'will be removed'] rules 13 snip 
-   RULE: Not a chika: These are topics that are not mentioned in the flairs available in sub. Screenshots of a comment section from Facebook, Twitter (X), TikTok, or any social media site is NOT a chika. "Off my chest" types of posts are also not a chika.
-   RULE: Use the appropriate flair.: Label your chika with the proper flair. Repeat offenses can result to 3-day ban.
-   RULE: Posting PII is prohibited.: This is applicable to any Personal Identifiable Information (PII), which includes private home addresses, personal contact numbers, etc.
-   RULE: Blur the name or socmed handle of your source.: This is only applicable to non-celebrities or non-public figures, including alt account from Twitter (X) and other social media sites.  You can repost as long as the username is censored.
-   RULE: No political propaganda/indoctrination/persuasion.: Political figures and events are allowed when it comes to discussion � political ideology isn�t.  Campaign posts and endorsements are not allowed.
-   RULE: No brigading.: For both good and bad causes, discussions with the purpose of sending users to attack others in different subreddits or social media sites are not allowed.
-   RULE: No merch selling or advertising.: Promotion of businesses, social media accounts, and other subreddits�whether big or small�is prohibited.
-   RULE: No AI-generated content.: Using AI-generated content on posts, comments, etc. is not allowed, and will be removed. Repeat offenses can result in a permanent ban.
-SUB OffMyChestPH subs 1094569 type self over18 False subscribed False banned False req ['aged', 'karma'] promo ['advertis', 'social media', 'solicit'] block ['ban', 'not allowed', 'will be removed'] rules 14 snip arassing posts and comments. || No low-effort posts: One-liner posts are discouraged. The sub is for *unloading*, so please utilize the space allotted for sharing your thoughts and feelings. || No personal ads, classifie
-   RULE: No low-effort posts: One-liner posts are discouraged. The sub is for *unloading*, so please utilize the space allotted for sharing your thoughts and feelings.
-   RULE: No personal ads, classified ads, or any kind of advertising: This is NOT the place to look for friends to talk to or hangout with, hookups, employers, or employees. There are other subs for that.
-   RULE: No casual posts/discussions: Posts like asking for other people's general opinion about something, commute directions, what brand of something is good, song recommendations, and the like are NOT APPROPRIATE for this subreddit.  Titles in question form, albeit 
-   RULE: NO FAKE STORIES/UNTRUTHFUL POSTS: The rule speaks for itself. Once we find irregularities or inconsistencies in your post, it will be removed and may result in your ban.  No karma-farming, no fake sob stories to solicit donations.  Using another person's story
-   RULE: NO SOLICITATION: 
-   RULE: Please respect the OP and do not share their stories without their permission.: People share their stories and sentiments here for a reason, and not other social media platforms. Please have the human decency to not share the posts you see here elsewhere. If y
-   RULE: No sharing of personal information: We want to protect the privacy of everyone involved. Unless it's a known personality, any post with names or identifying information (doxxing) will be removed and the offender will get a permanent ban.
-   RULE: No posting on behalf of someone else: ALL posts should be your own experience, thoughts, etc. Being asked to post other people's stories are not allowed.
-SUB phinvest subs 824567 type any over18 False subscribed False banned False req [] promo ['blog', 'self-promo', 'spam'] block ['ban', 'do not post', 'not allowed', 'will be removed'] rules 9 snip 
-   RULE: Posts should meet standards of effort.: Do not post just an article; highlight the parts you find relevant or offer some commentary. Some posts (like breaking news and announcements) may not require body text for relevancy. The point of this rule is to keep th
-   RULE: Posts containing self-promotion links (blogs, vlogs, etc) need to adhere to Rule 1 body text effort: Self-promotion posts **are permitted**, but only if Rule 1 (standards of effort) is maintained by including information in the body text that can help drive di
-   RULE: "I have THIS_MUCH_MONEY, what should I do with it?" posts will be removed. : Obviously, this includes the even more mundane "I have THIS_MUCH_MONEY" posts.  Investing is something that requires the investor to do his/her own research (due diligence), because e
-   RULE: "Customer service" posts will be removed; post your app-related questions to the weekly thread.: Things that can be easily googled will be removed.
-   RULE: Ads are not allowed. Pls post in r/classifiedsph or r/phclassifieds instead.: Spammers will be banned.
-   RULE: Be kind, be polite, and remember that the other user is a human.: When posting and responding to comments in this subreddit, please try to keep it friendly and avoid ad hominem replies to other users. Rude posts will be removed. Offensive/aggressive posts will
-SUB phcareers subs 651821 type self over18 False subscribed False banned False req [] promo ['business', 'promot', 'spam'] block ['not allowed', 'will be removed'] rules 6 snip 
-   RULE: No Job Posting: We only accept career related discussions.  Job listing, hire me, for hire, part-time, full time, remote job, internship offer or any equivalent ask will be removed.   Consider r/phjobs instead for job hunting ask or offer.  **NOTE:**  > Mentio
-   RULE: No Off-Topic Post: **Not allowed:**  * Any kind of promotion  * Political mention  **To be redirected:**  ^(see list of related communities)  * Company expos� or labor exploitation  * Overseas career or migration query  * Undergrad course decision  * Zero idea
-   RULE: Follow Reddiquette: Remember the human.  We expect a wholesome environment for our members. Name calling, hate speech, personal attacks and other bad behaviors are not allowed. Check the [general reddiquette](https://www.reddithelp.com/hc/en-us/articles/205926
-   RULE: No Survey / Interview Request: We don't allow information gathering for below reasons.  * to protect our members from doxxing * survey sample size discrepancy and survey bias will only lead to disinformation * surveys tend to be spammy and do not bring valuabl
-SUB filipinofood subs 650923 type any over18 False subscribed False banned False req ['karma'] promo ['business', 'link post', 'self-promo', 'selfpromo', 'solicit', 'spam'] block ['ban', 'not allowed', 'will be removed'] rules 12 snip | Low effort post: Posts that are obviously low effort and are just fishing for karma will be removed.   Say something about your topic. For example, posts like these with no other content wil be deleted:  "Suggest kayo 
-   RULE: Only Filipino food-related discussions, articles, pictures, reviews, and videos are allowed.: For link posts like articles, videos, etc., please use the original title of the content as crawled by Reddit. Before asking a question, please search the sub if it h
-   RULE: For videos, only recipe videos are allowed.: **No mukbangs.** Thumbnail must clearly showcase the dish so people wondering how to cook Filipino food would be able to learn conveniently. If you're a video content creator, please do mind [Reddit's 10:1 self-prom
-   RULE: Comments along the lines of "this is not how this recipe is made" will be removed.: Filipinos come from different islands and different culinary experiences. Comments along the lines of "this is not how this dish is made" or "this is not Filipino food" only se
-   RULE: Always treat everyone with respect.: This subreddit is to celebrate Filipino cuisine, not a place where you can have a bone to pick with other redditors.   Observe [reddiquette](https://reddit.zendesk.com/hc/en-us/articles/205926439-Reddiquette) and remember t
-   RULE: No Solicitation of Sales: No solicitation of sales posts. This is not a buy and sell subreddit.
-   RULE: Repetitive Posts: Repetitive posts within a 30-day period are not allowed.  Posts showcasing original content of your own cooked and prepared Filipino food dishes are allowed. However, instant Filipino food cooked with no additional or useful information poste
-   RULE: Low effort post: Posts that are obviously low effort and are just fishing for karma will be removed.   Say something about your topic. For example, posts like these with no other content wil be deleted:  "Suggest kayo ulam today."  "Food ideas for business."  
-SUB adultingph subs 599947 type any over18 False subscribed False banned False req [] promo ['advertis', 'promot', 'solicit'] block ['do not post', 'not allowed', 'prohibit', 'will be removed'] rules 11 snip 
-   RULE: Avoid Duplication: Before posting a new topic, please check the recently submitted posts to avoid duplication. Duplicate posts will be removed.
-   RULE: Make Detailed Inquiries: When making inquiries, ensure that your post is well-detailed and easy to understand. Vague or confusing posts will be removed to maintain clarity and facilitate meaningful discussions.
-   RULE: No unauthorized advertisements, solicitation, personal ads, and hookup/chat invites: Any form of advertisement, whether it's a service, product, or marketing campaign, is ABSOLUTELY not allowed. This is not phclassifieds or r4r.  
-   RULE: No Illegal Content: Do not post or promote any illegal activities, including but not limited to piracy, fraud, or any activities that violate local laws.
-   RULE: No NSFW/SPG Content: NSFW/SPG content is strictly prohibited. This includes any material that is inappropriate for a general audience.
-   RULE: Other Prohibited Posts: * Rant/vent - Either you post it in the weekly rant and vent megathread or in r/offmychestPH instead  * Relationship related - Post this in r/relationship_advicePH or r/advicePH instead. This includes romantic, platonic and familial rel
-SUB CasualPH subs 592718 type any over18 False subscribed False banned False req ['karma', 'minimum'] promo ['advertis', 'business', 'promot', 'referral', 'self-promo', 'spam'] block ['ban', 'do not post', 'no spam', 'not allowed', 'will be removed'] rules 11 snip User must have a minimum of 200 Karma in order to Post and Comment: This measure is intended to help curb the activity of newly created alternate accounts, trolls, disruptive be
-   RULE: User must have a minimum of 200 Karma in order to Post and Comment: This measure is intended to help curb the activity of newly created alternate accounts, trolls, disruptive behavior, and previously banned users attempting to rejoin the community.
-   RULE: No hate speech or harassment.: No hate speech or harassment.Attacks based on gender, sexuality, religion, ethnicity, region, or appearance are not welcome. Personal attacks, bullying, or dogpiling will be removed.
-   RULE: No NSFW or explicit sexual content.: Keep posts safe for general browsing. Explicit content, porn, or graphic sexual discussions are not allowed.
-   RULE: No job ads, recruitment, or self-promotion: This is not a job board. Posts hiring people, promoting businesses, referral links, or advertising services will be removed.
-   RULE: No spam, scams, or suspicious links.: No spam, scams, or suspicious links.Posts/Comments designed to farm engagement, push external platforms, or promote questionable opportunities are not allowed.
-   RULE: No doxxing or sharing private information.: Do not post personal details, private messages, phone numbers, or identifiable information about others.
-SUB phmoneysaving subs 520848 type any over18 False subscribed False banned False req [] promo ['affiliate', 'business', 'monetiz', 'promot', 'referral', 'solicit'] block ['no promo', 'not allowed'] rules 6 snip 
-   RULE: No Promotion / Soliciting: This includes but not limited to:  � Promotion of web content, products, services, companies, or anything else **owned by you (or anyone affiliated with you)**, even if not monetized  � Accounts with promotional profiles or usernames
-   RULE: No Off-Topic Posts: We don't allow the following:  * Political or moralizing issues > soapboxing, petitions or calls-to-action, political baiting  * Legal or Business discussions > legal issues, topics about starting, funding, or running a business, corporatio
-   RULE: Follow Reddiquette: Remember the human.  We expect a wholesome environment for our members. Name calling, hate speech, personal attacks and other bad behaviors are not allowed. Check the [general reddiquette](https://www.reddithelp.com/hc/en-us/articles/205926
-SUB AskPH subs 519021 type self over18 False subscribed False banned False req ['karma', 'minimum'] promo ['advertis', 'selling', 'solicit', 'spam'] block ['ban', 'no spam', 'not allowed', 'prohibit', 'will be removed'] rules 14 snip User must have a minimum of 200 Karma in order to Post and Comment: This measure is intended to help curb the activity of newly created alternate accounts, trolls, disruptive be
-   RULE: User must have a minimum of 200 Karma in order to Post and Comment: This measure is intended to help curb the activity of newly created alternate accounts, trolls, disruptive behavior, and previously banned users attempting to rejoin the community.
-   RULE: Avoid personal advice questions: AskPH is NOT your personal advice platform. Posts asking for advice must be generic and not specific to your situation alone.    Rants disguised as questions will be removed.
-   RULE: No classifieds: - Selling or advertising is prohibited. - Begging or soliciting is not allowed. - R4R (Redditor for Redditor) posts are prohibited. - No asking others to chat in private.
-   RULE: Maintain SFW Environment: - Keep all discussions within the boundaries of Safe for Work (SFW) content. - NSFW (Not Safe for Work) comments are strictly prohibited in non-NSFW threads. - NSFW posts are allowed but must be appropriately tagged and confined to de
-   RULE: Compliance with Reddit Sitewide Rules: - No harassment/bullying   - No threatening violence   - No hate based on identity/vulnerability   - No spam   - No personal/confidential information   - No intimate/sexual media   - No sexual/suggestive content involving
-SUB pinoygamer subs 467820 type any over18 False subscribed False banned False req [] promo ['affiliate', 'monetiz', 'promot', 'referral', 'self-promo', 'spam'] block ['no referral', 'will be removed'] rules 5 snip 
-   RULE: Giveaway / Trade / Contest / Item for sale: No product requests, giveaways, trades, contests, or items for sale.  Put simply, you can't ask for free stuff here, and you can't host giveaways here either.  Trade posts and contests hosted on the subreddit will be
-   RULE: Spam / Excessive self-promotion: Don't spam. No referral or affiliate links.  We understand you have a youtube and/or streaming channel. Posts to your personal videos or channels may be removed even if you're not monetizing them, just getting started or just t
-SUB phclassifieds subs 424891 type any over18 False subscribed False banned False req ['karma'] promo [] block ['ban', 'not allowed', 'will be removed'] rules 5 snip ne Law: Keep things legal, else, post will be removed and OP will be banned. || Karma Farming: Karma Farming is not allowed on this sub. || Violation of Reddit User Agreement: The post violate Reddit Terms. Please read t
-   RULE: Scam/Fraudulent Acts: Members reported or exposed for committing fraudulent transactions shall be permanently banned from the sub.
-   RULE: Violation of Philippine Law: Keep things legal, else, post will be removed and OP will be banned.
-   RULE: Karma Farming: Karma Farming is not allowed on this sub.
-SUB PhilippinesPics subs 379005 type link over18 False subscribed False banned False req [] promo [] block [] rules 0 snip 
-SUB phtravel subs 361338 type any over18 False subscribed False banned False req ['aged'] promo ['promot', 'self-promo', 'spam'] block ['ban', 'prohibit', 'will be removed'] rules 10 snip  concise with your title  You may use Filipino in the body but English is encouraged || No low effort posts: Posts that can be easily searched in the internet such as how to apply a visa, what things can I bring in the c
-   RULE: Post titles must be descriptive and in English. : No vague titles (e.g. Help, Solo traveller, 3D2N in xxx). Please be clear and concise with your title  You may use Filipino in the body but English is encouraged
-   RULE: No clickbait, spam, memes, ads, classifieds, surveys, r4r and self-promotion.: Clickbait, spam, memes, ads, brochures, classifieds, surveys or self-promotion will be removed. This is not Facebook.
-   RULE: Do not promote any illegal activities: Promoting illegal activity according to the common law will be prohibited especially when it comes to travel advice.
-   RULE: No rants, doomerism, or "Philippines bad" posts: This is not r/Offmychest, this is not r/Ph, this is not facebook. We're here to discuss travel in the Philippines.   All nationalities have bad apples. See something wrong? Talk to the person. If you yourself di
-SUB InternetPH subs 332498 type any over18 False subscribed False banned False req ['aged'] promo ['referral', 'spam'] block ['no spam', 'not allowed'] rules 6 snip liability, performance, and other factors may vary by location. Users are encouraged to research and compare ISPs by their own. || No "is <ISP> down [in this area]?" posts : Service interruptions depend on a lot of facto
-   RULE: No Shortened or Referral Links: 
-   RULE: No Spam Contents: 
-   RULE: No Internet Service Provider recommendations: Asking or providing recommendations for Internet Service Providers (ISPs) are not allowed, as service reliability, performance, and other factors may vary by location. Users are encouraged to research and compare I
-SUB adviceph subs 317035 type self over18 False subscribed True banned False req ['karma'] promo ['promot', 'self-promo', 'solicit', 'spam'] block ['no spam', 'not allowed', 'will be removed'] rules 14 snip  experiences, use generic or low-effort AI content, or appear mass-produced for karma farming, spam, or self-promotion.  AI should assist, not replace, your genuine human perspective. || Follow Reddit's Site-Wide Rules: 
-   RULE: CLEARLY State Your Purpose: Your Title and Problem section must clearly explain what your post is about and why it belongs on r/adviceph.  If you're asking for advice: Clearly state the problem, question, or decision you want help with.  If you're giving advic
-   RULE: Follow the Required Post Format: All posts must start with the required format below. Posts that do not follow the format will be removed.  Asking for advice? Problem/Goal: Context: Previous Attempts:  Giving advice? Problem/Goal: My Advice:
-   RULE: Keep Titles Suitable for General Audience (G): Post titles must be appropriate for a General Audience (G). Avoid explicit sexual language, graphic descriptions, or vulgar language that would not be appropriate for a G-rated audience.  Sexual and health-related
-   RULE: Keep Criticism Constructive: Keep criticism of the OP, anyone involved in their story, and other commenters constructive. Personal attacks, name-calling, and comments that offer only insults, blame, or judgment without constructive advice are not allowed.  Cri
-   RULE: Self-Promotion Must Give VALUE to the Community: Self-promotion is allowed if it directly addresses community needs or adds genuine value to discussions. For example, sharing advice then links to your professional services (e.g., legal advice) relevant to the 
-   RULE: No Illegal or Harmful Advice: Do not solicit or offer advice that is illegal, harmful, or violates Reddit's content policy.
-   RULE: No Spam, Solicitation or Begging: Spam will be defined in r/adviceph as  excessive self-promotion - which means you are putting promotion over providing value to the community first. Promotional content should be relevant and contribute to the discussion.  No 
-   RULE: AI-Written Content Must Reflect Real Human Experience: AI-written content is often perceived as less credible. AI-assisted content is allowed, but must reflect the poster�s genuine situation, experience, or reasoning, whether asking or giving advice.  Posts/co
-SUB pinoy subs 308005 type any over18 False subscribed False banned False req ['karma'] promo ['advertis', 'social media'] block ['ban'] rules 9 snip sino man ang laging susuway sa mga 'to ma-ban agad.  || Bawal ang manghingi ng "karma". : Mahigpit na ipinagbabawal ang manghingi ng karma dito sa subreddit. Mag-participate ka sa mga diskusyon para magkaroon ka ng karma
-   RULE: Sumunod sa Reddit site-wide rules at Reddiquette. : Inaasahan namin na susunod kayo sa Reddit's site-wide rules and Rediquette. Please see the guidelines here : [Reddiquette](https://support.reddithelp.com/hc/en-us/articles/205926439-Reddiquette) and [Site-wid
-   RULE: Bawal ang manghingi ng "karma". : Mahigpit na ipinagbabawal ang manghingi ng karma dito sa subreddit. Mag-participate ka sa mga diskusyon para magkaroon ka ng karma hindi 'yung manghihingi ka lang. 
-   RULE: Bawal mag-advertise dito. : Mahigpit na ipinagbabawal ang mag-advertise dito ng produkto o serbisyo. social media pages, survey o kahit anong anyo ng classifieds. Paki-post na lang sa tamang subreddit kagaya ng r/classifiedsph.
-   RULE: Panatilihin ang respeto at pakikipagkapwa-tao sa subreddit. : Kung maaari lamang ay maging marespeto at panatilihin ang pakikipagkapwa-tao sa subreddit. Normal lang na magkaroon ng sagutan at banggaan ng opinyon sa tuwing may diskusyon at argumento. Pero hindi
-   RULE: Tanging may kinalaman lamang sa mga Pilipino at sa Pilipinas ang tatanggapin namin na media.: Hanggang sa maaari, mga bagay na may kinalaman sa mga Pilipino at Pilipinas lamang ang tinatanggap naming photo o video. Kung ang konteksto ng ipo-post mong litrato o
-SUB PinoyVloggers subs 288598 type self over18 False subscribed False banned False req ['karma'] promo ['business', 'promot', 'self-promo', 'social media', 'spam', 'youtube'] block ['ban', 'do not post', 'no spam', 'will be removed'] rules 12 snip ement Bait: Posts with vague screenshots, �Thoughts?� without input, or obvious karma-bait will be removed. Always add value to the discussion. || No Posting Screenshots of This Subreddit: No screenshots of other users, 
-   RULE: Avoid Repetitive Posts: Check for existing discussions before posting. Duplicates or reposts of active topics will be removed.
-   RULE: No Doxxing or Personal Information: Do not post or speculate on vloggers� personal details�home, phone number, family, location, etc. This results in an immediate ban.
-   RULE: No Spam or Self-Promotion: Do not promote your own YouTube videos, channels, social media, or business unless explicitly allowed by the mods.
-   RULE:  No Low-Effort, Thought Farming, or Engagement Bait: Posts with vague screenshots, �Thoughts?� without input, or obvious karma-bait will be removed. Always add value to the discussion.
-   RULE: No NSFW, Sexual, or Suggestive Contents: PinoyVloggers remains strictly a Safe For Work (SFW) community. The sharing of non-consensual intimate media, sexually suggestive content, or abusive material will not be tolerated, and any violation will result in imme
-   RULE: Mod Discretion: The moderators reserve the right to remove content or ban users that violate the spirit of this community, even if a specific rule isn�t explicitly broken. Play nice.
-SUB ShopeePH subs 254458 type any over18 False subscribed False banned False req [] promo ['affiliate', 'promot'] block ['ban', 'will be removed'] rules 5 snip 
-   RULE: Reddiquette is required: Debating points is fine, attacks are off topic and not necessary to present a differing opinion. No vote complaining. Insults, flame wars, trolling, brigading, or antagonism towards the subreddit participants, the moderators, or even t
-   RULE: Improper Affiliate/Promotion: Affiliate Links are allowed but needs proper review. (refer to announcement regarding affiliates)  Violations will be a ban, no exceptions or appeals
-SUB FilmClubPH subs 249445 type any over18 False subscribed False banned False req ['karma'] promo ['selling', 'social media', 'spam'] block ['not allowed', 'will be removed'] rules 10 snip ts of social media posts if user is not a celebrity.  || No low quality posts.: Karma farming, spamming, and no context posts  will be removed.  Film/TV reviews belong in the Weekly Reviews thread.  Film/TV suggestions b
-   RULE: No piracy.: Any post or reply containing mention(s) of and link(s) to piracy website(s) will be removed.
-   RULE: Use spoiler tags.: Posts and comments with spoilers will be removed. 
-   RULE: Respect privacy: Censor usernames in screenshots of social media posts if user is not a celebrity. 
-   RULE: No low quality posts.: Karma farming, spamming, and no context posts  will be removed.  Film/TV reviews belong in the Weekly Reviews thread.  Film/TV suggestions belong in the Weekly Suggestions thread.  
-   RULE: Celebrity gossip posts are not allowed.: 
-   RULE: All AI-generated content (images, videos, memes, etc.) are not allowed.: Discussions on AI-generated content in general and in films are allowed, as long as the content itself is not posted.
-   RULE: No buy and sell posts: Selling and buying tickets is not the purpose of this sub. Use the available Helpdesk megathread instead to sell or buy tickets and other services. Asking for feedback or advice about certain cinemas should also be made under the megathr
-   RULE: Rants About Etiquette Not Allowed: Rant posts regarding theater etiquette are no longer permitted, as they do not contribute to discussions about Filipino cinema. Please direct such content to dedicated rant subreddits like r/GigilAko.
-SUB FilipinoHistory subs 218186 type any over18 False subscribed False banned False req ['aged', 'karma'] promo ['advertis', 'self promo', 'spam'] block ['ban', 'no spam', 'not allowed', 'will be removed'] rules 12 snip serves as a community in which friendly debate, discussion, questions are encouraged and welcome. Contents thereof should provide credible and trustworthy sources that are proven to be unbiased and purely historical with
-   RULE: Rule #2 | No Spam or Advertisements: Spam, advertisements, or self promotion is not allowed unless given permission by our moderators.
-   RULE: Rule #3 | Provide Quality Content: r/FilipinoHistory serves as a community in which friendly debate, discussion, questions are encouraged and welcome. Contents thereof should provide credible and trustworthy sources that are proven to be unbiased and purely hi
-   RULE: Rule #4 | No Providing Personal Information: For safety and privacy purposes, providing personal information in regards to a users specific location, age, name, date of birth, IP, social security, etc. that can identify a certain user is not allowed.
-   RULE: Rule #5 | No Reposts: Reposts are not allowed unless there is a valid reason.
-   RULE: Rule #7 | New Accounts/Low Karma Count: Posts with accounts that are less than 1 day old and/or has -10 karma will be removed as an anti-spam precaution.
-   RULE: Rule #8 | Argument Instigation/Logical Fallacies: Debates are allowed but arguments that do not serve the purpose to educate or have logical fallacies are frowned upon and discouraged.
-   RULE: Rule #9 | Inappropriate, derogatory, etc.: Any comment deemed inappropriate, derogatory, or any form of harassment is not allowed. Redditors that violate this rule may be subject to a ban upon a mod's discretion.
-   RULE: Rule #11 | Political Post: Any political post that is deemed irrelevant or inappropriate is not allowed. Upon mod discretion.
-SUB newsPH subs 217693 type any over18 False subscribed False banned False req [] promo ['solicit', 'spam'] block ['no spam', 'not allowed', 'will be removed'] rules 8 snip 
-   RULE: Always cite the source of your post: News item must be sourced from either:  1. a reputable and verified news org / outlet; or 2. a public personality; or 3. a company or entity  User-submitted posts must include at least one (1) reference link to the source a
-   RULE: Avoid Fake News, Vet Your Sources: Make sure when sharing from an external source, those sources are valid and respected. No spam sites, phishing websites, etc. Conspiracy theories will also be removed.   If the community comments and responds to the fake news
-   RULE: Civil Discussions at All Times: Making fun of other people's situation or circumstances are all not allowed. Political discourse is allowed but be civil and keep the discussion on topic and not on personal attacks. People will post topics that may not be well 
-   RULE: No cursing, insults or vulgar words: Words that do not contribute to or encourage healthy discussion (such as insults, vulgar words, or profanity) are not allowed.  Exceptions would be made for content that has public interest value (such as news reports or hi
-   RULE: Post title must be a headline or description: No additional comments in the post title such as unsolicited rants or personal opinion in relation to the news item.
-SUB DigitalbanksPh subs 208887 type any over18 False subscribed False banned False req ['minimum'] promo ['promot', 'selling', 'spam'] block ['ban', 'no spam', 'not allowed', 'will be removed'] rules 4 snip will not be tolerated.   Members who commit these offenses will be banned for a minimum of 7 days. || No Selling, Paid Surveys, or Off-Topic Links: We strive to make our community a safe space. We don't allow selling of 
-   RULE: Stay On-Topic: Posts must be related to banks in the Philippines and their products.   Off-topic content is not allowed and will be removed.
-   RULE: Respect Every Member: We aim to create a safe space for everyone. Harassment, personal attacks, bullying, offensive remarks about members' race, religion, culture, gender, or identity, and the use of abusive language directed at others will not be tolerated.  
-   RULE: No Selling, Paid Surveys, or Off-Topic Links: We strive to make our community a safe space. We don't allow selling of products & services, conducting paid surveys, or sharing off-topic links.
-   RULE: No Spam Posts or Comments: We don�t allow spammy posts or comments, especially those repeatedly made to promote personal subreddits, products, mobile apps, and websites.
-SUB PhR4Friends subs 191110 type self over18 False subscribed False banned False req ['minimum'] promo ['advertis', 'spam'] block ['ban', 'do not post', 'not allowed', 'will be removed'] rules 13 snip don't type random characters, song lyrics, repeating letters, just to reach the minimum characters required. Any post trying to circumvent this rule will be removed and will get temporarily banned from posting.* || NO CA
-   RULE: This is a STRICTLY WHOLESOME subreddit: **NO** *"can be SFW or NSFW"*, *"open to NSFW"*, or any version of the same idea. Posting the same ad in a STRICTLY NSFW subreddit is not allowed. Posting a clean version (NSFW removed) of a post looking for such in a di
-   RULE: STRICTLY PLATONIC connections only: True to our subreddit name, we will only allow posts that are looking for friendship/platonic relationships. If you're looking to flirt or date someone, post somewhere else.  Vague statements like "looking for friends or som
-powershell.exe : python.exe : Traceback (most recent call last):
-At D:\a\_temp\a93c9565-d0be-497f-9255-3289b880269e.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-At D:\a\_temp\order.ps1:5 char:1
-+ & $py -u C:\shots\reddit_discover.py 2>&1
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-  File "C:\shots\reddit_discover.py", line 100, in <module>
-    print("   RULE:", txt[:260].replace("\n", " "), flush=True)
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\encodings\cp1252.py", line 19, in encode
-    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f343' in position 100: character maps to <undefined>
-   RULE: 
+SUB Philippines subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB ChikaPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB OffMyChestPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB filipinofood subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB adultingph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB AskPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB pinoygamer subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB phtravel subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB pinoy subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PinoyVloggers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilmClubPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilipinoHistory subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB newsPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB 2philippines4u subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB phmigrate subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Philippines_Expats subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB insanepinoyfacebook subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB MANILA subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB AskPinoyMen subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PinoyAskMeAnything subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilipinoTravel subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PinoyCelebs subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB inthephilippines subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB pinoyfood subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Filipino subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB BestOfTikTokPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PinoyMillennials subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB ChinitaPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PinoyOFW subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilipinosStudyAbroad subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Philippinesbad subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PhilippinesTourism subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilipinoAmericans subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB TruePhilippinesExpats subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilipinosAgainstChina subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHTravellers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Philippines_ExpatsRAW subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilipinoGLfans subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB FilipinoChinese subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB CasualPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB beermoneyph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB OnlineJobsPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB BPOinPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB AntiworkPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB taxPH subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PinoyProgrammer subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PinoyTraveller subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PhilippinesTravel subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Cebu subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Davao subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PhilippinesMarketplace subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB pluggingph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB cryptocurrencyph subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB ph_politics subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB phinvest subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB phcareers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHJobs subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB phmoneysaving subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHCreditCards subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHMotorcycles subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHGamers subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHGaming subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHBuildAPC subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB PHFoodies subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Baguio subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Iloilo subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Pampanga subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Batangas subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Cavite subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
+SUB Laguna subs None type None over18 None subscribed None banned None req [] promo [] block [] rules 0 snip 
