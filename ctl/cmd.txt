@@ -1,10 +1,20 @@
-# id: rdt0011
+# id: rdt0012
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
-Write-Output "TRACE4:"
-& curl.exe -4 -s -m 20 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
-Write-Output "TRACE6:"
-& curl.exe -6 -s -m 20 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
+$warpCli = "C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe"
+function Probe($label) {
+  Write-Output "--- $label"
+  & curl.exe -s -m 15 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
+  & curl.exe -s -m 15 -o NUL -w "old4=%{http_code} www4=%{http_code}\n" -4 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://old.reddit.com/
+  & curl.exe -s -m 15 -o NUL -w "old6=%{http_code}\n" -6 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://old.reddit.com/
+  & curl.exe -s -m 15 -o NUL -w "www=%{http_code}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://www.reddit.com/
+}
+Probe "BEFORE"
+& $warpCli --accept-tos disconnect 2>&1
+Start-Sleep -Seconds 3
+& $warpCli --accept-tos connect 2>&1
+Start-Sleep -Seconds 15
+Probe "AFTER WARP RECONNECT"
 @'
 import sys
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -17,24 +27,15 @@ while i < len(lines):
     if lines[i] in ("reddit_session","token_v2") and i+1 < len(lines):
         cookies[lines[i]]=lines[i+1]; i+=2
     else: i+=1
-for prefs in [{"network.dns.disableIPv6": True}, None]:
-    print("=== PREFS", prefs, flush=True)
-    try:
-        kw = dict(headless=True, os="windows", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, i_know_what_im_doing=True)
-        if prefs: kw["firefox_user_prefs"] = prefs
-        with Camoucat(**kw) as browser:
-            page = browser.new_page()
-            page.context.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in cookies.items()])
-            for attempt in range(3):
-                try:
-                    r = page.goto("https://old.reddit.com/", wait_until="domcontentloaded", timeout=45000)
-                    page.wait_for_timeout(2500)
-                    print("GOTO OK", r.status if r else None, page.title()[:80], page.url, "user", page.evaluate("document.querySelector('#header-bottom-right .user a')?.textContent || ''"), flush=True)
-                    break
-                except Exception as e:
-                    print("GOTO ERR", attempt, type(e).__name__, str(e)[:120], flush=True)
-                    page.wait_for_timeout(3000)
-    except Exception as e:
-        print("LAUNCH ERR", type(e).__name__, str(e)[:200], flush=True)
-'@ | Set-Content -Path C:\shots\warp_test2.py -Encoding utf8
-& $py -u C:\shots\warp_test2.py 2>&1
+with Camoucat(headless=True, os="windows", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, i_know_what_im_doing=True) as browser:
+    page = browser.new_page()
+    page.context.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in cookies.items()])
+    for url in ["https://www.reddit.com/", "https://www.reddit.com/r/Baguio/", "https://old.reddit.com/", "https://old.reddit.com/r/Baguio/"]:
+        try:
+            r = page.goto(url, wait_until="domcontentloaded", timeout=40000)
+            page.wait_for_timeout(2500)
+            print("GOTO OK", url, r.status if r else None, page.title()[:80], page.url, "len", page.evaluate("document.body ? document.body.innerText.length : 0"), flush=True)
+        except Exception as e:
+            print("GOTO ERR", url, type(e).__name__, str(e)[:120], flush=True)
+'@ | Set-Content -Path C:\shots\warp_test3.py -Encoding utf8
+& $py -u C:\shots\warp_test3.py 2>&1
