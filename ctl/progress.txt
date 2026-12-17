@@ -77,3 +77,4 @@ FAIL PHJobs 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted me
 ==== 29/50 PHMotorcycles img=proof1.jpg
 VISIT ERR PHMotorcycles Error
 VISIT ERR PHMotorcycles Error
+FAIL PHMotorcycles 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
