@@ -1,3 +1,3 @@
-alive 2026-12-17T08:10:12.5429430+00:00
-lastAck camo0001
-seen camo0001
+alive 2026-12-17T08:12:29.6816322+00:00
+lastAck promo0001
+seen promo0001
