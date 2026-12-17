@@ -19,3 +19,4 @@ FAIL inthephilippines 200 [["SUBREDDIT_NOTALLOWED", "This community only allows 
 ==== 10/50 PHFoodies img=proof2.jpg
 VISIT ERR PHFoodies Error
 VISIT ERR PHFoodies Error
+FAIL PHFoodies 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
