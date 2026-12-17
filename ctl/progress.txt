@@ -9,3 +9,4 @@ FAIL PhilippinesTourism 200 [["SUBREDDIT_NOTALLOWED", "This community only allow
 ==== 5/50 PHTravellers img=proof1.jpg
 FAIL PHTravellers 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 6/50 PinoyOFW img=proof2.jpg
+FAIL PinoyOFW 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
