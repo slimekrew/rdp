@@ -1,22 +1,23 @@
-# id: rdt0012
+# id: rdt0013
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $warpCli = "C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe"
-function Probe($label) {
-  Write-Output "--- $label"
-  & curl.exe -s -m 15 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
-  & curl.exe -s -m 15 -o NUL -w "old4=%{http_code} www4=%{http_code}\n" -4 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://old.reddit.com/
-  & curl.exe -s -m 15 -o NUL -w "old6=%{http_code}\n" -6 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://old.reddit.com/
-  & curl.exe -s -m 15 -o NUL -w "www=%{http_code}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://www.reddit.com/
+Write-Output "ADAPTERS:"
+Get-NetAdapter | Select-Object Name,Status,InterfaceDescription | Format-Table -AutoSize | Out-String | Write-Output
+Get-NetAdapterBinding -ComponentID ms_tcpip6 | ForEach-Object {
+  Write-Output "disable ipv6 on $($_.Name) enabled=$($_.Enabled)"
+  Disable-NetAdapterBinding -Name $_.Name -ComponentID ms_tcpip6 -ErrorAction SilentlyContinue
 }
-Probe "BEFORE"
-& $warpCli --accept-tos disconnect 2>&1
 Start-Sleep -Seconds 3
+& $warpCli --accept-tos disconnect 2>&1
+Start-Sleep -Seconds 2
 & $warpCli --accept-tos connect 2>&1
-Start-Sleep -Seconds 15
-Probe "AFTER WARP RECONNECT"
+Start-Sleep -Seconds 12
+Write-Output "TRACE:"
+& curl.exe -s -m 15 https://www.cloudflare.com/cdn-cgi/trace | Select-String '^(ip|loc|warp|colo)='
+& curl.exe -s -m 15 -o NUL -w "old=%{http_code}\n" -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:142.0) Gecko/20100101 Firefox/142.0" https://old.reddit.com/
 @'
-import sys
+import sys, json
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 from camoucat.sync_api import Camoucat
 text = open(r"C:\reddit.txt", encoding="utf-8-sig").read()
@@ -30,12 +31,21 @@ while i < len(lines):
 with Camoucat(headless=True, os="windows", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, i_know_what_im_doing=True) as browser:
     page = browser.new_page()
     page.context.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in cookies.items()])
-    for url in ["https://www.reddit.com/", "https://www.reddit.com/r/Baguio/", "https://old.reddit.com/", "https://old.reddit.com/r/Baguio/"]:
+    def fetch(p):
+        return page.evaluate("""async (p)=>{try{const r=await fetch(p,{credentials:'include',headers:{'Accept':'application/json'}});return {s:r.status,t:(await r.text()).slice(0,600)}}catch(e){return {s:-1,t:String(e)}}}""", p)
+    for url in ["https://old.reddit.com/", "https://www.reddit.com/"]:
         try:
-            r = page.goto(url, wait_until="domcontentloaded", timeout=40000)
+            r=page.goto(url, wait_until="domcontentloaded", timeout=40000)
             page.wait_for_timeout(2500)
-            print("GOTO OK", url, r.status if r else None, page.title()[:80], page.url, "len", page.evaluate("document.body ? document.body.innerText.length : 0"), flush=True)
+            print("GOTO OK", url, r.status if r else None, page.title()[:80], page.url, flush=True)
+            print("BODY START", page.evaluate("document.body ? document.body.innerText.slice(0,300).replace(/\\n/g,' | ') : ''"), flush=True)
+            if "old.reddit" in url:
+                print("OLD USER", page.evaluate("document.querySelector('#header-bottom-right .user a')?.textContent || ''"), "uh", page.evaluate("document.querySelector('input[name=uh]')?.value || ''"), flush=True)
+            for p in ["/api/v1/me.json", "/api/me.json", "/r/Baguio/about/rules.json?raw_json=1", "/r/Baguio/about.json?raw_json=1"]:
+                res = fetch(p)
+                print("FETCH", p, res["s"], res["t"][:300].replace("\n"," "), flush=True)
+            print("CONFIG", page.evaluate("window.reddit && window.reddit.config ? JSON.stringify({modhash:window.reddit.config.modhash,user:window.reddit.config.user}) : 'none'"), flush=True)
         except Exception as e:
-            print("GOTO ERR", url, type(e).__name__, str(e)[:120], flush=True)
-'@ | Set-Content -Path C:\shots\warp_test3.py -Encoding utf8
-& $py -u C:\shots\warp_test3.py 2>&1
+            print("GOTO ERR", url, type(e).__name__, str(e)[:140], flush=True)
+'@ | Set-Content -Path C:\shots\warp_test4.py -Encoding utf8
+& $py -u C:\shots\warp_test4.py 2>&1
