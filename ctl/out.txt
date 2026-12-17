@@ -1,4 +1,16 @@
-# id: rdt0035
-# ran: 2026-12-17 18:56:57  elapsed: 7s  host: GitHub Actions 1000000120
+# id: rdt0036
+# ran: 2026-12-17 19:02:18  elapsed: 11s  host: GitHub Actions 1000000120
 
-ERR Expecting value: line 1 column 1 (char 0) Skip to main content
+
+ASSET 200 {"args":{"action":"//reddit-uploaded-media.s3-accelerate.amazonaws.com","fields":[{"name":"x-amz-security-token","value":"IQoJb3JpZ2luX2VjEPP//////////wEaCXVzLWVhc3QtMSJIMEYCIQD9o/dsA6cxRpWQhYDYB36rvfV4cg6j/EsHL47+x1+kkwIhAPCpJGDmWZPqeaiyGoODc0w2JlRqlHaUrYBlKQdqhtpXKrACCLz//////////wEQABoMMjEwMjQ2MzI2MzMxIgw9xaEKQwbeQ3QUF2kqhAJn7zTHv0tLVzDsc8EGmiM+L3SrRWi869eJg8wgZXf+VEBusC8fCS0905E1OaDXDX6yabnSDV
+S3 201 <?xml version="1.0" encoding="UTF-8"?>
+<PostResponse><Location>https://reddit-uploaded-media.s3-accelerate.amazonaws.com/z5w9wu9v368i1</Location><Bucket>reddit-uploaded-media</Bucket><Key>z5w9wu9v368i1</Key><ETag>"ad1dc5cb7ad182f4d04b1f4835876d54"</ETag></PostResponse>
+IMGURL https://reddit-uploaded-media.s3-accelerate.amazonaws.com/z5w9wu9v368i1
+SUBMIT 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
+NAME None URL None ERRORS [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
+Name       Length
+----       ------
+proof1.jpg 255994
+proof2.jpg 228327
+
+
