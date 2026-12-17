@@ -1,1 +1,2 @@
 ==== 1/50 TanongLang img=proof1.jpg
+FAIL TanongLang 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
