@@ -1,5 +1,4 @@
 VISIT ERR beermoneyph Error
-VISIT ERR beermoneyph Error
 FAIL beermoneyph 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 15/50 PinoyMillennials img=proof1.jpg
 VISIT ERR PinoyMillennials Error
@@ -78,3 +77,4 @@ FAIL ph_politics 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trust
 ==== 38/50 2philippines4u img=proof2.jpg
 VISIT ERR 2philippines4u Error
 VISIT ERR 2philippines4u Error
+FAIL 2philippines4u 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
