@@ -1,11 +1,8 @@
-# id: rdt0038
+# id: rdt0039
 $ErrorActionPreference = "Continue"
 $py = "C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe"
 $w = "C:\\Program Files\\Cloudflare\\Cloudflare WARP\\warp-cli.exe"
-& $w disconnect
-Start-Sleep -Seconds 4
+& $w connect
+Start-Sleep -Seconds 6
 & $w status
-write-output "--- TRACE ---"
 curl.exe -s --max-time 20 https://www.cloudflare.com/cdn-cgi/trace | Select-String "ip=|warp=|loc="
-write-output "--- TEST POST ---"
-& $py -u C:\\shots\\reddit_img_post_test.py 2>&1
