@@ -1,7 +1,28 @@
-# id: rdt0023
-# ran: 2026-12-17 18:29:50  elapsed: 17s  host: GitHub Actions 1000000120
+# id: rdt0024
+# ran: 2026-12-17 18:34:39  elapsed: 196s  host: GitHub Actions 1000000120
 
-FLAIRS [('de36412e-3bed-11f1-8bad-2e03be8d13df', 'visa'), ('edbeb798-3bed-11f1-9cc7-8659afdb6869', 'immigration'), ('fb329c3c-3bed-11f1-ac6a-66b519f103eb', 'local travel'), ('0935b27e-3bee-11f1-9652-66b519f103eb', 'international travel'), ('ca5ddb4a-4047-11f1-8ec5-320a4d68ea60', 'general')]
-CHOSEN fb329c3c-3bed-11f1-ac6a-66b519f103eb local travel
-SUBMIT 200 {"json": {"errors": [], "data": {"url": "https://www.reddit.com/r/PinoyTraveller/comments/1yn9uza/small_daily_gcash_earner_for_ph_folks_sharing/", "drafts_count": 0, "id": "1yn9uza", "name": "t3_1yn9uza"}}}
-NEWPAGE []
+INFO PREV 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:1.5rem;--rem22:1.375rem;--rem20:1.25rem;--rem18:1.125rem;--rem16:1rem;--rem15:0.9375rem;--rem14:0.87
+==== TARGET Baguio
+VISITED Baguio Baguio
+FLAIRS Baguio 403 [] CHOSEN None
+SUBMIT Baguio 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
+ERROR Baguio [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
+SLEEP 60
+==== TARGET PinoyOFW
+VISITED PinoyOFW PinoyOFW
+FLAIRS PinoyOFW 403 [] CHOSEN None
+SUBMIT PinoyOFW 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
+ERROR PinoyOFW [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
+SLEEP 49
+==== TARGET PhilippinesTourism
+VISITED PhilippinesTourism PhilippinesTourism
+FLAIRS PhilippinesTourism 403 [] CHOSEN None
+SUBMIT PhilippinesTourism 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
+ERROR PhilippinesTourism [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
+SLEEP 56
+==== TARGET PHTravellers
+VISITED PHTravellers PHTravellers
+FLAIRS PHTravellers 403 [] CHOSEN None
+SUBMIT PHTravellers 200 {"json": {"errors": [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]}}
+ERROR PHTravellers [['SUBREDDIT_NOTALLOWED', 'This community only allows trusted members to post here', 'sr']]
+BATCH DONE
