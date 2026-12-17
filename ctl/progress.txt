@@ -65,3 +65,4 @@ FAIL Laguna 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted me
 ==== 26/50 MANILA img=proof2.jpg
 VISIT ERR MANILA Error
 VISIT ERR MANILA Error
+FAIL MANILA 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
