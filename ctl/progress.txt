@@ -1,4 +1,3 @@
-FAIL PhilippinesTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 28/50 PHJobs img=proof2.jpg
 VISIT ERR PHJobs Error
 VISIT ERR PHJobs Error
@@ -78,3 +77,4 @@ FAIL pinoyfood 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted
 ==== 50/50 FilipinoTravel img=proof2.jpg
 FAIL FilipinoTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 FINAL submitted fetched 2
+  F PinoyTraveller | [ Removed by Reddit ] | /r/PinoyTraveller/comments/1yn9uza/removed_by_reddit/ | rem=content_takedown
