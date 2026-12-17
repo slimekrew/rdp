@@ -1,5 +1,4 @@
 VISIT ERR PHJobs Error
-VISIT ERR PHJobs Error
 FAIL PHJobs 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 29/50 PHMotorcycles img=proof1.jpg
 VISIT ERR PHMotorcycles Error
@@ -78,3 +77,4 @@ FAIL FilipinoTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows tr
 FINAL submitted fetched 2
   F PinoyTraveller | [ Removed by Reddit ] | /r/PinoyTraveller/comments/1yn9uza/removed_by_reddit/ | rem=content_takedown
   F TanongLang | Earning app, earn 75 pesos above everyday! ? | /r/TanongLang/comments/1yn84ye/earning_app_earn_75_pesos_above_everyday/ | rem=reddit
+SPAM BATCH DONE
