@@ -1,5 +1,5 @@
-# id: promo0001
-# ran: 2026-12-17 08:11:47  elapsed: 12s  host: GitHub Actions 1000000116
+# id: promo0002
+# ran: 2026-12-17 08:14:35  elapsed: 84s  host: GitHub Actions 1000000116
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -19,10 +19,34 @@ At D:\a\_temp\order.ps1:5 char:1
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-  Downloading GeoIP AIO by daijro ------------- 54.3/54.3 MB 263.9 MB/s 0:00:00
-  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
-Traceback (most recent call last):
-  File "C:\shots\promo.py", line 73, in <module>
-    page = browser.pages[0] if browser.pages else browser.new_page()
-                               ^^^^^^^^^^^^^
-AttributeError: 'Browser' object has no attribute 'pages'
+BING [make money online philippines blog] 10
+BING [investing philippines blog] 10
+BING [crypto philippines blog] 10
+BING [passive income philippines] 10
+BING [gcash earning app blog] 10
+BING [online investment philippines blog] 10
+BING [personal finance philippines blog] 10
+BING [pinoy money blog] 10
+ORIGINS 64
+COMMENT 403 https://pinoymoneytalk.com post=12711
+COMMENT 403 https://pinoymoneytalk.com post=8584
+COMMENT 401 https://savingspinay.ph post=6665
+COMMENT 401 https://savingspinay.ph post=6646
+COMMENT 401 https://www.mommypeach.com post=16235
+COMMENT 401 https://www.mommypeach.com post=16222
+WP https://akosiallan.com posts=10 comments=closed
+COMMENT 401 https://jeaperez.com post=6106
+COMMENT 401 https://jeaperez.com post=6077
+WP https://northstarph.com posts=10 comments=closed
+WP https://makezine.com posts=10 comments=closed
+WP https://en.androidayuda.com posts=10 comments=closed
+WP_SITES 8 COMMENTS_OK 0/8
+TELEGRAPH https://telegra.ph/EarnValley---daily-GCash-payouts-from-a-small-farm-slot-12-17
+TELEGRAPH https://telegra.ph/EarnValley-PH---start-with-P200-and-earn-daily-12-17
+TELEGRAPH https://telegra.ph/How-I-earn-daily-GCash-with-EarnValley-12-17
+TELEGRAPH https://telegra.ph/EarnValley-review---farm-slots-that-pay-every-24-hours-12-17
+WRITEAS unexpected
+RENTRY {"status": "200", "content": "OK", "url": "https://rentry.co/earnvalley-4474", "url_short": "earnvalley-4474", "edit_code": "WTikjgAe"}
+RENTRY {"status": "200", "content": "OK", "url": "https://rentry.co/earnvalley-4618", "url_short": "earnvalley-4618", "edit_code": "Kg5pu9uS"}
+RENTRY {"status": "200", "content": "OK", "url": "https://rentry.co/earnvalley-9332", "url_short": "earnvalley-9332", "edit_code": "DENnVxhN"}
+DONE 2026-12-17 08:14:34 pages=4 comments=0
