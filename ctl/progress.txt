@@ -50,3 +50,4 @@ FAIL TruePhilippinesExpats 200 [["SUBREDDIT_NOTALLOWED", "This community only al
 FAIL Philippines_ExpatsRAW 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 19/50 Cebu img=proof1.jpg
 FAIL Cebu 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 20/50 Davao img=proof2.jpg
