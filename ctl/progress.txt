@@ -3,3 +3,4 @@ FAIL TanongLang 200 [["SUBREDDIT_NOTALLOWED", "This community only allows truste
 ==== 2/50 PinoyTraveller img=proof2.jpg
 FAIL PinoyTraveller 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 3/50 FilipinoAmericans img=proof1.jpg
+FAIL FilipinoAmericans 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
