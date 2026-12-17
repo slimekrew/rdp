@@ -1,23 +1,48 @@
-# id: e1a7f5
-# ran: 2026-12-17 08:04:53  elapsed: 10s  host: GitHub Actions 1000000116
+# id: camo0001
+# ran: 2026-12-17 08:07:37  elapsed: 81s  host: GitHub Actions 1000000116
 
-== run ==
-powershell.exe : python.exe : Traceback (most recent call last):
+PY: C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+Name: camoufox
+Version: 0.5.11
+Summary: Camoufox is now Camoucat: install camoucat instead
+powershell.exe : python.exe : 
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
 At D:\a\_temp\9a953aab-cac8-48ba-9ae0-3a87fd8d37cd.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (python.exe : C:...__init__.py:6: :String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-At D:\a\_temp\order.ps1:8 char:1
-+ & $py -u C:\shots\job.py 2>&1
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
+`import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
+now.
+At D:\a\_temp\order.ps1:17 char:1
++ & $py -u C:\shots\camou_test.py 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-  File "C:\shots\job.py", line 115, in <module>
-    main()
-  File "C:\shots\job.py", line 49, in main
-    from camoufox.sync_api import Camoufox
-ModuleNotFoundError: No module named 'camoufox'
-== uploads ==
+  alias(globals(), "camoucore.camoucat")
+Downloading package: 
+https://github.com/daijro/camoucat/releases/download/v159.0-beta.48/camoucat-15
+9.0-beta.48-win.x86_64.zip
+  Downloading ------------------------------------ 1.4/1.4 GB 75.1 MB/s 0:00:00
+Extracting Camoucat: 
+C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
+9.0-beta.48-680adb4f
+  Extracting ---------------------------------------- 100%
+
+Camoucat v159.0-beta.48 installed.
+Path: 
+C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
+9.0-beta.48-680adb4f
+Downloading fpgen model model-2/2026: 
+https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
+C:\shots\camou_test.py:2: LeakWarning: Canvas and WebGL readback return random data, as privacy.resistFingerprinting 
+does in LibreWolf, Tor Browser and Mullvad Browser. Stock Firefox does not do this, so the browser reads as a 
+privacy-hardened Firefox. It is on because the identity claims another OS or GPU than this machine's, whose canvas 
+would show the real one. Pass `canvas_noise=False` to keep stock canvas behaviour.
+If this is intentional, pass `i_know_what_im_doing=True`.
+  with Camoufox(headless=True, os="windows", humanize=True) as b:
+TITLE: Example Domain
+UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0
