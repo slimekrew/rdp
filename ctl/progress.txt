@@ -34,3 +34,4 @@ VISIT ERR phmigrate Error
 FAIL phmigrate 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 14/50 beermoneyph img=proof2.jpg
 VISIT ERR beermoneyph Error
+VISIT ERR beermoneyph Error
