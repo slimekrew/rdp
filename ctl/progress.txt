@@ -70,3 +70,4 @@ FAIL MANILA 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted me
 VISIT ERR PhilippinesTravel Error
 VISIT ERR PhilippinesTravel Error
 FAIL PhilippinesTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 28/50 PHJobs img=proof2.jpg
