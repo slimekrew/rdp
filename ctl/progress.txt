@@ -47,3 +47,4 @@ FAIL PinoyAskMeAnything 200 [["SUBREDDIT_NOTALLOWED", "This community only allow
 ==== 17/50 TruePhilippinesExpats img=proof1.jpg
 FAIL TruePhilippinesExpats 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
 ==== 18/50 Philippines_ExpatsRAW img=proof2.jpg
+FAIL Philippines_ExpatsRAW 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
