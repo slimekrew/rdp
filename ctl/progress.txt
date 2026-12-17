@@ -24,3 +24,4 @@ FAIL PHFoodies 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted
 VISIT ERR FilipinoChinese Error
 VISIT ERR FilipinoChinese Error
 FAIL FilipinoChinese 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
+==== 12/50 pluggingph img=proof2.jpg
