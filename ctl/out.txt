@@ -1,36 +1,32 @@
-# id: rdt0011
-# ran: 2026-12-17 18:08:37  elapsed: 27s  host: GitHub Actions 1000000120
+# id: rdt0012
+# ran: 2026-12-17 18:09:53  elapsed: 33s  host: GitHub Actions 1000000120
 
-TRACE4:
+--- BEFORE
 
-ip=104.28.201.73
-colo=SJC
-loc=US
-warp=on
-TRACE6:
 ip=2a09:bac1:7680:28::1d2:9d
 colo=SJC
 loc=US
 warp=on
-=== PREFS {'network.dns.disableIPv6': True}
-GOTO ERR 0 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+old4=302 www4=302
+old6=000
+www=200
+Success
+Success
+--- AFTER WARP RECONNECT
+ip=2a09:bac1:76c0:28::4:34f
+colo=SJC
+loc=US
+warp=on
+old4=302 www4=302
+old6=000
+www=200
+GOTO OK https://www.reddit.com/ 200 Reddit - The heart of the internet https://www.reddit.com/ len 24168
+GOTO OK https://www.reddit.com/r/Baguio/ 200 Baguio https://www.reddit.com/r/baguio/ len 1547
+GOTO ERR https://old.reddit.com/ Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
 Call log:
   - navigating to "https://old.reddit.com/", waiting until "domcontentl
-GOTO ERR 1 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+GOTO ERR https://old.reddit.com/r/Baguio/ Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
 Call log:
-  - navigating to "https://old.reddit.com/", waiting until "domcontentl
-GOTO ERR 2 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
-Call log:
-  - navigating to "https://old.reddit.com/", waiting until "domcontentl
-=== PREFS None
-GOTO ERR 0 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
-Call log:
-  - navigating to "https://old.reddit.com/", waiting until "domcontentl
-GOTO ERR 1 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
-Call log:
-  - navigating to "https://old.reddit.com/", waiting until "domcontentl
-GOTO ERR 2 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
-Call log:
-  - navigating to "https://old.reddit.com/", waiting until "domcontentl
+  - navigating to "https://old.reddit.com/r/Baguio/", waiting until "do
 
 
