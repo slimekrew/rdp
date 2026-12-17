@@ -1,40 +1,36 @@
-# id: rdt0010
-# ran: 2026-12-17 18:07:07  elapsed: 6s  host: GitHub Actions 1000000120
+# id: rdt0011
+# ran: 2026-12-17 18:08:37  elapsed: 27s  host: GitHub Actions 1000000120
 
-powershell.exe : python.exe : Traceback (most recent call last):
-At D:\a\_temp\a93c9565-d0be-497f-9255-3289b880269e.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-At D:\a\_temp\order.ps1:5 char:1
-+ & $py -u C:\shots\reddit_submit_probe.py 2>&1
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-  File "C:\shots\reddit_submit_probe.py", line 15, in <module>
-    page.goto("https://old.reddit.com/", wait_until="domcontentloaded", timeout=60000)
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 9875, 
-in goto
-    self._sync(
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in 
-_sync
-    return task.result()
-           ^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_page.py", line 560, in goto
-    return await self._main_frame.goto(**locals_to_params(locals()))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_frame.py", line 156, in goto
-    await self._channel.send(
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 76, in 
-send
-    return await self._connection.wrap_api_call(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 632, in 
-wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.Error: Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+TRACE4:
+
+ip=104.28.201.73
+colo=SJC
+loc=US
+warp=on
+TRACE6:
+ip=2a09:bac1:7680:28::1d2:9d
+colo=SJC
+loc=US
+warp=on
+=== PREFS {'network.dns.disableIPv6': True}
+GOTO ERR 0 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
 Call log:
-  - navigating to "https://old.reddit.com/", waiting until "domcontentloaded"
+  - navigating to "https://old.reddit.com/", waiting until "domcontentl
+GOTO ERR 1 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+Call log:
+  - navigating to "https://old.reddit.com/", waiting until "domcontentl
+GOTO ERR 2 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+Call log:
+  - navigating to "https://old.reddit.com/", waiting until "domcontentl
+=== PREFS None
+GOTO ERR 0 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+Call log:
+  - navigating to "https://old.reddit.com/", waiting until "domcontentl
+GOTO ERR 1 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+Call log:
+  - navigating to "https://old.reddit.com/", waiting until "domcontentl
+GOTO ERR 2 Error Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+Call log:
+  - navigating to "https://old.reddit.com/", waiting until "domcontentl
+
+
