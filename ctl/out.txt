@@ -1,10 +1,42 @@
-# id: rdt0015
-# ran: 2026-12-17 18:18:06  elapsed: 110s  host: GitHub Actions 1000000120
+# id: rdt0016
+# ran: 2026-12-17 18:19:04  elapsed: 16s  host: GitHub Actions 1000000120
 
-HOME reddit: the front page of the internet https://old.reddit.com/ user wtfstillboolin
-SUBMIT PAGE 200 https://old.reddit.com/r/Baguio/submit?selftext=true baguio: submit
-BUTTONS ['GET NEW REDDIT', '', 'save', 'cancel', 'select', 'submit']
-AFTER URL https://old.reddit.com/r/Baguio/submit?selftext=true
-AFTER TITLE baguio: submit
-AFTER TEXT jump to content | GET NEW REDDIT | MY SUBREDDITS | HOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MILDLYINTERESTING-DIY-VIDEOS-OLDSCHOOLCOOL-TWOXCHROMOSOMES-TIFU-MUSIC-BOOKS-LIFEPROTIPS-DATAISBEAUTIFUL-AWW-SCIENCE-SPACE-SHOWERTHOUGHTS-ASKSCIENCE-JOKES-ART-IAMA-FUTUROLOGY-SPORTS-UPLIFTINGNEWS-FOOD-NOSLEEP-CREEPY-HISTORY-GIFS-INTERNETISBEAUTIFUL-GETMOTIVATED-GADGETS-ANNOUNCEMENTS-WRITINGPROMPTS-PHILOSOPHY-DOCUMENTARIES-EARTHPORN-PHOTOSHOPBATTLES-LISTENTOTHIS-BLOG | EDIT » | reddit.com baguio: submit | wtfstillboolin (1)|messages5|notifications|chat messages|preferences|logout | baguio | join | Show my flair on this subreddit. It looks like: | wtfstillboolin(edit) |  | Baguio |  | created by igorotNative | a community for 14 years | MODERATORS | MESSAGE THE MODS | igorotNative | Ormus__Cama | capricornikigaiGrumpy Local | Old_Masterpiece_2349 | NefarioxKingNa-uyong nga Local | Affectionate-Bite-70Mangitan | about moderation team » |  | account activity |  | submit to baguio | linktext | You are submitting a text-based post. Speak your mind. A title is required, but expanding further in the text field is not. Beginning your title with "vote up if" is violation of intergalactic law. | title | text | formatting help | content policy | choose where to post | Your profile | A subreddit: | your subscribed subreddits | advicephPhilippinesTanongLang | choose a flair | (none) | select | options | send replies to my inbox | That was a tricky one. Why don't you try that aga
-ERRS ['', '', '', '', '', '', '', '']
+pushed shots/rdt0015_before.png
+pushed shots/rdt0015_after.png
+SUBMITTED 200 {"kind": "Listing", "data": {"after": null, "dist": 1, "modhash": "cp8abpxtf6393043aa3595644ba850f645ca4cf9b5c9621c49", "geo_filter": "", "children": [{"kind": "t3", "data": {"approved_at_utc": null, "subreddit": "TanongLang", "selftext": "EARN 75 ABOVE EVERYDAY! BAGONG SITE GUYSSS!!! FREE 50 AGAD PAG REGISTER, BAGONG BAGO PALANG TO GATASAN NA NATEN?  \n\nGrow a farm with me on EarnValley \u2014 \u20b150 free when you sign up: https://earnvalley.xyz/register?ref=EVDEMO75", "author_fullname": "t2_2h0rngzmz9", "saved": false, "mod_reason_title": null, "gilded": 0, "clicked": false, "title": "Earning app, earn 75 pesos above everyday! ?", "link_flair_richtext": [], "subreddit_name_prefixed": "r/TanongLang", "hidden": false, "pwls": 6, "link_flair_css_class": "", "downs": 0, "thumbnail_height": null, "top_awarded_type": null, "hide_score": false, "name": "t3_1yn84ye", "quarantine": false, "link_flair_text_color": "dark", "upvote_ratio": 1.0, "author_flair_background_color": null, "subreddit_type": "public", "ups": 1, "total_awards_received": 0, "media_embed": {}, "thumbnail_width": null, "author_flair_template_id": null, "is_original_content": false, "user_reports": [], "secure_media": null, "is_reddit_media_domain": false, "is_meta": false, "category": null, "secure_media_embed": {}, "link_flair_text": "\ud83d\udcac Tanong lang", "can_mod_post": false, "score": 1, "approved_by": null, "is_created_from_ads_ui": false, "author_premium": false, "thumbnail": "self", "edited": false, "author_flair_css_class": null, "author_flair_richtext": [], "gildings": {}, "content_categories": null, "is_self": true, "mod_note": null, "created": 1797528068.0, "link_flair_type": "text", "wls": 6, "removed_by_category": "reddit", "banned_by": null, "author_flair_type": "text", "domain": "self.
+FORM {
+ "action": "https://old.reddit.com/logout",
+ "method": "post",
+ "enctype": "application/x-www-form-urlencoded",
+ "html": "<form method=\"post\" action=\"https://old.reddit.com/logout\" class=\"logout hover\"><input type=\"hidden\" name=\"uh\" value=\"p0enpv3ium609df3dc10fe966a9e51e85652ef3999d028c568\"><input type=\"hidden\" name=\"top\" value=\"off\"><input type=\"hidden\" name=\"dest\" value=\"/r/Baguio/submit?selftext=true\"><a href=\"javascript:void(0)\" onclick=\"$(this).parent().submit()\">logout</a></form>",
+ "els": [
+  {
+   "tag": "INPUT",
+   "name": "uh",
+   "id": "",
+   "type": "hidden",
+   "value": "p0enpv3ium609df3dc10fe966a9e51e85652ef39",
+   "checked": false,
+   "vis": false
+  },
+  {
+   "tag": "INPUT",
+   "name": "top",
+   "id": "",
+   "type": "hidden",
+   "value": "off",
+   "checked": false,
+   "vis": false
+  },
+  {
+   "tag": "INPUT",
+   "name": "dest",
+   "id": "",
+   "type": "hidden",
+   "value": "/r/Baguio/submit?selftext=true",
+   "checked": false,
+   "vis": false
+  }
+ ]
+}
+CAPTCHA-ish ['https://www.gstatic.com/recaptcha/releases/HzvUlBBhftrPtgXS-eyBM8Au/recaptcha__en.js', 'https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0cHM6Ly9vbGQucmVkZGl0LmNvbTo0NDM.&hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&size=normal&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=512dcz7ku3l', 'IFRAME', 'https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&bft=0dAIVhkDFVHAdUt8iGjvrePNE4RxhezrmQ-5Z4p1dd3ziYgrb9cPkxkBiX3t2YhJHcs_zeknTO4-G680GuPkG9KgNNCUeLF44C6A']
