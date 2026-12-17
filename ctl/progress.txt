@@ -73,3 +73,4 @@ FAIL PhilippinesTravel 200 [["SUBREDDIT_NOTALLOWED", "This community only allows
 ==== 28/50 PHJobs img=proof2.jpg
 VISIT ERR PHJobs Error
 VISIT ERR PHJobs Error
+FAIL PHJobs 200 [["SUBREDDIT_NOTALLOWED", "This community only allows trusted members to post here", "sr"]]
