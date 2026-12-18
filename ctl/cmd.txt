@@ -1,4 +1,4 @@
-# id: evcb0010
+# id: evcb0011
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
@@ -16,17 +16,13 @@ with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=
     ctx=b.new_context()
     ctx.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in COOK.items()])
     p=ctx.new_page()
-    p.goto("https://www.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(2500)
-    r=p.evaluate("""async(tok)=>{
-      const ua=navigator.userAgent;
-      const h={'Accept':'application/json, text/plain, */*','Accept-Language':'en-US,en;q=0.9','Authorization':'Bearer '+tok,'Origin':'https://www.reddit.com','Referer':'https://www.reddit.com/r/Philippines/'};
-      const out={};
-      try{const r=await fetch('https://oauth.reddit.com/api/me',{credentials:'include',headers:h}); out.me={s:r.status,t:(await r.text()).slice(0,200)};}catch(e){out.me={err:String(e)}}
-      try{const r=await fetch('https://oauth.reddit.com/api/needs_captcha',{credentials:'include',headers:h}); out.needs={s:r.status,t:(await r.text()).slice(0,100)};}catch(e){out.needs={err:String(e)}}
-      return out;
-    }""", COOK['token_v2'])
-    print("OAUTH_CORS:", json.dumps(r)[:1500], flush=True)
+    for url in ["https://www.reddit.com/user/wtfstillboolin/submit/","https://www.reddit.com/u/wtfstillboolin/submit/","https://www.reddit.com/profile/wtfstillboolin/"]:
+        try:
+            p.goto(url, wait_until="domcontentloaded", timeout=90000); p.wait_for_timeout(2500)
+            print("URL:",p.url,"TITLE:",p.title(), flush=True)
+            print("BODY:",p.inner_text("body")[:350].replace("\n"," | "), flush=True)
+            print("FIELDS:",p.evaluate("()=>({inputs:[...document.querySelectorAll('input,textarea')].slice(0,20).map(e=>[e.tagName,e.name,e.placeholder,e.getAttribute('aria-label'),e.type]), btns:[...document.querySelectorAll('button')].map(b=>(b.innerText||b.getAttribute('aria-label')||'').trim().slice(0,40)).filter(Boolean).slice(0,25)})"), flush=True)
+        except Exception as e: print("ERR",url,type(e).__name__,str(e)[:150], flush=True)
 '@
-[IO.File]::WriteAllText('C:\shots\evcb_probe8.py', $code)
-& $py -u C:\shots\evcb_probe8.py 2>&1
+[IO.File]::WriteAllText('C:\shots\evcb_probe9.py', $code)
+& $py -u C:\shots\evcb_probe9.py 2>&1
