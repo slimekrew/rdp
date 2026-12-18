@@ -1,4 +1,5 @@
-# id: evcb0018
-Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like '*ev_daemon*' } | Select ProcessId, CommandLine
-Get-Content C:\shots\ev_daemon.log -ErrorAction SilentlyContinue | Select-Object -Last 15
-Get-Item C:\shots\ev_daemon.py | Select Length, LastWriteTime
+# id: evcb0019
+Get-Content C:\shots\ev_env.json | ForEach-Object { $_ -replace 'gh[pousr]_[A-Za-z0-9_]+','gh***' }
+$e = Get-Content C:\shots\ev_env.json -Raw | ConvertFrom-Json
+"token len: $($e.GH_TOKEN.Length) prefix: $($e.GH_TOKEN.Substring(0,4)) repo: $($e.REPO)"
+Get-Content C:\shots\ev_daemon.log -ErrorAction SilentlyContinue | Select-Object -Last 20
