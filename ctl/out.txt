@@ -1,5 +1,5 @@
-# id: evcb0004
-# ran: 2026-12-18 07:32:10  elapsed: 9s  host: GitHub Actions 1000000126
+# id: evcb0005
+# ran: 2026-12-18 07:33:22  elapsed: 9s  host: GitHub Actions 1000000126
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -12,37 +12,12 @@ At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:51 char:1
+At D:\a\_temp\order.ps1:50 char:1
 + & $py -u C:\shots\evcb_probe3.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-Traceback (most recent call last):
-  File "C:\shots\evcb_probe3.py", line 17, in <module>
-    r=p.evaluate("""async()=>{
-      ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 9385, 
-in evaluate
-    self._sync(
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in 
-_sync
-    return task.result()
-           ^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_page.py", line 472, in 
-evaluate
-    return await self._main_frame.evaluate(expression, arg)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_frame.py", line 345, in 
-evaluate
-    await self._channel.send(
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 76, in 
-send
-    return await self._connection.wrap_api_call(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 632, in 
-wrap_api_call
-    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
-playwright._impl._errors.Error: Page.evaluate: arguments is not defined
-@debugger eval code line 311 > eval:4:17
+SUBMIT: {"s": 403, "mh": "76qlbsstereac8e9fa7d37981f41220dd8b247a3985d754f6c", "csrf": "", "uhEl": "s1qxyr1j4hacad55f945fad7a0389a5dea1519cd44160e2781", "data": {"message": "Forbidden", "error": 403}} {"message": "Forbidden", "error": 403}
+NAME: None
