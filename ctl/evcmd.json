@@ -1,1 +1,1 @@
-{"id": "s01", "action": "open", "url": "https://old.reddit.com/r/Philippines/submit", "wait": 2500}
+{"id": "p01", "action": "captcha_start", "url": "https://old.reddit.com/r/PinoyTraveller/submit"}
