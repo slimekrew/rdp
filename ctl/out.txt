@@ -1,5 +1,5 @@
-# id: evcb0006
-# ran: 2026-12-18 07:34:40  elapsed: 14s  host: GitHub Actions 1000000126
+# id: evcb0007
+# ran: 2026-12-18 07:35:53  elapsed: 10s  host: GitHub Actions 1000000126
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -12,11 +12,14 @@ At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:42 char:1
-+ & $py -u C:\shots\evcb_probe4.py 2>&1
+At D:\a\_temp\order.ps1:46 char:1
++ & $py -u C:\shots\evcb_probe5.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-RESULT: {"mhMe": "1j56xyq6r9d497e73e9293d9d4352e0918d2a5350ef49fd296", "uhEl": "yex27bew49fffe6bcd7351356559f2b28bc9d78ed2624272f0", "out": [{"n": "cookie+uhEl", "s": 200, "tx": "{\"json\": {\"errors\": [[\"BAD_CAPTCHA\", \"That was a tricky one. Why don't you try that again.\", \"captcha\"]]}}"}, {"n": "cookie+me", "s": 200, "tx": "{\"json\": {\"errors\": [[\"BAD_CAPTCHA\", \"That was a tricky one. Why don't you try that again.\", \"captcha\"]]}}"}, {"n": "auth+uhEl", "s": 403, "tx": "{\"message\": \"Forbidden\", \"error\": 403}"}, {"n": "auth+nohdr", "s": 403, "tx": "{\"message\": \"Forbidden\", \"error\": 403}"}]}
+URL: https://old.reddit.com/r/Philippines/submit TITLE: Philippines: submit
+FORM: {"captchaImg": null, "captchaInput": false, "iden": null, "uh": "sdw0ww78e0d59e6c06a296c74e5483ed0a51a76612c61df862", "formAction": "https://old.reddit.com/logout", "inputs": [["uh", "hidden", "sdw0ww78e0d59e6c06a296c74e5483"], ["top", "hidden", "off"], ["dest", "hidden", "/r/Philippines/submit"], ["q", "text", ""], ["", "submit", ""], ["restrict_sr", "checkbox", "on"], ["include_over_18", "checkbox", "on"], ["flair_enabled", "checkbox", "on"], ["thing_id", "hidden", "t5_2qjov"], ["uh", "hidden", "sdw0ww78e0d59e6c06a296c74e5483"], ["kind", "hidden", "link"], ["url", "url", ""], ["", "file", ""], ["make_gif", "checkbox", "on"], ["kind", "hidden", "self"], ["thing_id", "hidden", ""], ["submit_type", "radio", "profile"], ["submit_type", "radio", "subreddit"], ["sr", "text", "Philippines"], ["selected_sr_names", "hidden", ""], ["flair_id", "hidden", ""], ["flair_text", "hidden", ""], ["sendreplies", "checkbox", "on"], ["resubmit", "hidden", ""], ["validate_on_submit", "hidden", "true"], ["show_error_list", "hidden", "true"]], "captchas": [], "text": "jump to content\nGET NEW REDDIT\nMY SUBREDDITS\nHOMEPOPULARALLUSERS\nPhilippines\nNIGHT MODE\nLINKTEXT\nURL\nIMAGE/VIDEO\nDrop here orCHOOSE FILE\nTITLE\n\nWhether you're posting news articles or memes you stole from Facebook, we remind users of our rules and remove posts if they break said rules. Kindly check our detailed rules, but in summary:\n\nIf you're going to post a news article, we rather have them submitted as a link post and keep the post title the same as the title of the article. Reddit may sugge"}
+CAP: {"newcap_post": {"s": 404, "ct": "text/html; charset=UTF-8", "t": "<!doctype html><html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\"><head><title>reddit.com: page not found</title><meta name=\"keywords\" content=\" reddit, reddit.com, vote, comment, submit \" /><meta name=\"description\" content=\"Reddit gives you the best of the internet in one place. Get a constantly updating feed of breaking news, fun stories, pics, memes, and videos just for you. Passionate about something niche? Reddit has thousand"}, "newcap_get": {"s": 404, "ct": "text/html; charset=UTF-8", "t": "<!doctype html><html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\"><head><title>reddit.com: page not found</title><meta name=\"keywords\" content=\" reddit, reddit.com, vote, comment, submit \" /><meta name=\"description\" content=\"Reddit gives you the best of the internet in one place. Get a constantly updating feed of breaking news, fun stories, pics, memes, and videos just for you. Passionate about something niche? Reddit has thousand"}, "captcha_meta": {"s": 404, "ct": "text/html; charset=UTF-8", "t": "<!doctype html><html xmlns=\"http://www.w3.org/1999/xhtml\" lang=\"en\" xml:lang=\"en\"><head><title>reddit.com: page not found</title><meta name=\"keywords\" content=\" reddit, reddit.com, vote, comment, submit \" /><meta name=\"description\" content=\"Reddit gives you the best of the internet in one place. Get a constantly updating feed of breaking news, fun stories, pics, memes, and videos just for you. Passionate about something niche? Reddit has thousand"}}
+ME: {"name": "wtfstillboolin", "susp": false, "karma": 1, "verified": true, "created": 1782120753, "features": [["suspension_expiration_utc", null], ["is_suspended", false], ["is_blocked", false]]}
