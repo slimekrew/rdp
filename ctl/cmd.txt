@@ -1,4 +1,4 @@
-# id: evcb0012
+# id: evcb0013
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
@@ -30,35 +30,33 @@ def upload(name, path):
     except Exception as e: return "err "+str(e)[:120]
 COOK=load_cookies()
 with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, disable_coop=True, i_know_what_im_doing=True) as b:
-    ctx=b.new_context()
+    ctx=b.new_context(viewport={"width":1280,"height":900})
     ctx.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in COOK.items()])
     p=ctx.new_page()
     p.goto("https://old.reddit.com/r/Philippines/submit", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(6000)
-    print("URL:",p.url,"TITLE:",p.title(), flush=True)
-    print("FRAMES:", [(f.url[:120], f.name) for f in p.frames], flush=True)
-    print("RECAPTCHA:", p.evaluate("()=>({resp: document.querySelector('textarea[name=g-recaptcha-response]')?.value||'', hasG: !!window.grecaptcha, divs:[...document.querySelectorAll('.g-recaptcha')].map(d=>[d.getAttribute('data-sitekey'), d.getBoundingClientRect().toJSON()])})"), flush=True)
-    p.screenshot(path=r"C:\shots\old_submit_1.png")
-    print("SHOT1:", upload("old_submit_1.png", r"C:\shots\old_submit_1.png"), flush=True)
-    # try clicking anchor in recaptcha frame
+    p.wait_for_timeout(5000)
+    p.evaluate("()=>document.querySelector('.g-recaptcha')?.scrollIntoView({block:'center'})")
+    p.wait_for_timeout(1200)
+    p.screenshot(path=r"C:\shots\old_submit_3.png")
+    print("SHOT3:", upload("old_submit_3.png", r"C:\shots\old_submit_3.png"), flush=True)
+    print("RECT:", p.evaluate("()=>document.querySelector('.g-recaptcha')?.getBoundingClientRect().toJSON()"), flush=True)
     clicked=False
     for f in p.frames:
         if "recaptcha" in f.url and "anchor" in f.url:
             try:
-                print("ANCHOR FRAME:", f.url[:120], f.evaluate("()=>({title:document.title, body:document.body.innerText.slice(0,200), hasA:!!document.querySelector('#recaptcha-anchor')})"), flush=True)
+                print("ANCHOR RECT:", f.evaluate("()=>document.querySelector('#recaptcha-anchor')?.getBoundingClientRect().toJSON()"), flush=True)
                 f.locator("#recaptcha-anchor").click(timeout=10000)
                 clicked=True; print("CLICKED ANCHOR", flush=True); break
-            except Exception as e: print("ANCHORERR", type(e).__name__, str(e)[:150], flush=True)
-    print("CLICKED:", clicked, flush=True)
-    p.wait_for_timeout(7000)
-    print("FRAMES2:", [(f.url[:140], f.name) for f in p.frames], flush=True)
+            except Exception as e: print("ANCHORERR", type(e).__name__, str(e)[:180], flush=True)
+    p.wait_for_timeout(8000)
+    print("FRAMES2:", [(f.url[:110], f.name) for f in p.frames], flush=True)
     for f in p.frames:
-        if "recaptcha" in f.url:
-            try: print("FRAME_INFO:", f.url[:100], f.evaluate("()=>({title:document.title, body:document.body.innerText.slice(0,250), html:document.body.innerHTML.slice(0,350)})"), flush=True)
-            except Exception as e: print("FRAMEERR", str(e)[:120], flush=True)
-    print("RECAPTCHA2:", p.evaluate("()=>({resp: document.querySelector('textarea[name=g-recaptcha-response]')?.value||'', hasG: !!window.grecaptcha})"), flush=True)
-    p.screenshot(path=r"C:\shots\old_submit_2.png")
-    print("SHOT2:", upload("old_submit_2.png", r"C:\shots\old_submit_2.png"), flush=True)
+        if "recaptcha" in f.url and "bframe" in f.url:
+            try: print("BFRAME:", f.evaluate("()=>({title:document.title, body:document.body.innerText.slice(0,400), imgs:[...document.images].map(i=>i.src).slice(0,5)})"), flush=True)
+            except Exception as e: print("BERR", str(e)[:120], flush=True)
+    print("TOKEN:", p.evaluate("()=>({resp:(document.querySelector('textarea[name=g-recaptcha-response]')?.value||'').slice(0,80), hasG:!!window.grecaptcha})"), flush=True)
+    p.screenshot(path=r"C:\shots\old_submit_4.png")
+    print("SHOT4:", upload("old_submit_4.png", r"C:\shots\old_submit_4.png"), flush=True)
 '@
-[IO.File]::WriteAllText('C:\shots\evcb_probe10.py', $code)
-& $py -u C:\shots\evcb_probe10.py 2>&1
+[IO.File]::WriteAllText('C:\shots\evcb_probe11.py', $code)
+& $py -u C:\shots\evcb_probe11.py 2>&1
