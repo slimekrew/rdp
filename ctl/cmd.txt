@@ -1,17 +1,18 @@
-# id: warp05
-$ErrorActionPreference = "Continue"
-$cli = "C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe"
-"== status =="
-& $cli status 2>&1
-"== registration =="
-& $cli registration show 2>&1 | Select-Object -First 6
-"== ip =="
-try { (Invoke-RestMethod -Uri "https://api.ipify.org?format=json" -TimeoutSec 15).ip } catch { "ipify err: $($_.Exception.Message)" }
-try { (Invoke-RestMethod -Uri "https://www.cloudflare.com/cdn-cgi/trace" -TimeoutSec 15) -split "`n" | Where-Object { $_ -match '^(ip|warp|loc|colo)=' } } catch { "trace err: $($_.Exception.Message)" }
-"== reddit =="
+# id: who01
+$t = Get-Content C:\reddit.txt -Raw
+$tok = ($t -split "`n" | Select-String -Pattern '^token_v2' -Context 0,1 | Select-Object -First 1)
+$lines = ($t -split "`r?`n") | Where-Object { $_ -match '\S' }
+$kv = @{}
+for ($i=0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^(reddit_session|token_v2)$' -and $i+1 -lt $lines.Count) { $kv[$lines[$i]] = $lines[$i+1].Trim() } }
+"keys: $($kv.Keys -join ',') lens: $(($kv.GetEnumerator() | % { "$($_.Key)=$($_.Value.Length)" }) -join ' ')"
 try {
-  $r = Invoke-WebRequest -Uri "https://old.reddit.com/r/PinoyTraveller/" -UseBasicParsing -TimeoutSec 20 -Headers @{"User-Agent"="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
-  "status=$($r.StatusCode) len=$($r.Content.Length) blocked=$($r.Content -match 'blocked due to a network policy')"
-} catch { "probe err: $($_.Exception.Message)" }
-"== warp log tail =="
-Get-Content "C:\ProgramData\Cloudflare\warp-svc.log" -ErrorAction SilentlyContinue | Select-Object -Last 5
+  $r = Invoke-WebRequest -Uri "https://oauth.reddit.com/api/v1/me" -UseBasicParsing -TimeoutSec 20 -Headers @{ Authorization = "Bearer $($kv['token_v2'])"; "User-Agent" = "web:earnvalley:1.0 (by /u/wtfstillboolin)" }
+  "oauth status=$($r.StatusCode) body=$($r.Content.Substring(0,[Math]::Min(300,$r.Content.Length)))"
+} catch { "oauth err: $($_.Exception.Message)" }
+try {
+  $s = New-Object Microsoft.PowerShell.Commands.WebRequestSession
+  $c = New-Object System.Net.Cookie("reddit_session", $kv['reddit_session'], "/", ".reddit.com")
+  $s.Cookies.Add($c)
+  $r2 = Invoke-WebRequest -Uri "https://old.reddit.com/api/me.json" -UseBasicParsing -TimeoutSec 20 -WebSession $s -Headers @{ "User-Agent" = "Mozilla/5.0" }
+  "cookie status=$($r2.StatusCode) body=$($r2.Content.Substring(0,[Math]::Min(200,$r2.Content.Length)))"
+} catch { "cookie err: $($_.Exception.Message)" }
