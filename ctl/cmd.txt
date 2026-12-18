@@ -1,12 +1,17 @@
-# id: restartd1
+# id: jtest1
 $ErrorActionPreference = "Continue"
-$py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
-Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like '*ev_daemon.py*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
-Start-Sleep -Seconds 2
-Remove-Item C:\shots\ev_daemon.log -ErrorAction SilentlyContinue
-$inner = '"' + $py + '" -u C:\shots\ev_daemon.py > C:\shots\ev_daemon.log 2>&1'
-$cmdline = 'cmd.exe /c "' + $inner + '"'
-$r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = $cmdline }
-"CREATED: $($r.ProcessId) $($r.ReturnValue)"
-Start-Sleep -Seconds 9
-Get-Content C:\shots\ev_daemon.log -ErrorAction SilentlyContinue | Select-Object -Last 8
+$lines = ((Get-Content C:\reddit.txt -Raw) -split "`r?`n") | Where-Object { $_ -match '\S' }
+$kv = @{}
+for ($i=0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^(reddit_session|token_v2)$' -and $i+1 -lt $lines.Count) { $kv[$lines[$i]] = $lines[$i+1].Trim() } }
+$ua = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+$ck = "reddit_session=$($kv['reddit_session']); token_v2=$($kv['token_v2'])"
+foreach ($u in @("https://old.reddit.com/api/me.json","https://old.reddit.com/r/Pampanga/about.json","https://www.reddit.com/r/Pampanga/about.json")) {
+  try {
+    $r = Invoke-WebRequest -Uri $u -UseBasicParsing -TimeoutSec 20 -Headers @{"User-Agent"=$ua; "Cookie"=$ck; "Accept"="application/json"}
+    "$u => $($r.StatusCode) $($r.Headers['content-type']) len=$($r.Content.Length) head=$($r.Content.Substring(0,[Math]::Min(120,$r.Content.Length)))"
+  } catch { "$u => ERR $($_.Exception.Message)" }
+}
+try {
+  $r = Invoke-WebRequest -Uri "https://old.reddit.com/r/Pampanga/" -UseBasicParsing -TimeoutSec 20 -Headers @{"User-Agent"=$ua; "Cookie"=$ck}
+  "page => $($r.StatusCode) loggedin=$($r.Content -match 'wtfstillboolin') len=$($r.Content.Length)"
+} catch { "page => ERR $($_.Exception.Message)" }
