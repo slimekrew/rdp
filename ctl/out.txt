@@ -1,5 +1,5 @@
-# id: evcb0002
-# ran: 2026-12-18 07:29:34  elapsed: 12s  host: GitHub Actions 1000000126
+# id: evcb0003
+# ran: 2026-12-18 07:31:08  elapsed: 11s  host: GitHub Actions 1000000126
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -12,18 +12,16 @@ At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:48 char:1
-+ & $py -u C:\shots\evcb_probe.py 2>&1
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+At D:\a\_temp\order.ps1:28 char:1
++ & $py -u C:\shots\evcb_probe2.py 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-URL: https://www.reddit.com/r/Philippines/
-TITLE: Philippines - all about the Philippines
-BODY: Skip to main content | Philippines - all about the Philippines | Advertise on Reddit |   | Open chat | Create post | Open inbox | Expand user menu | r/Philippines | Create Post | Community highlights | Joint Statement of Filipino Reddit Moderators on the Conviction of Vice President Sara Duterte | [HUB] Weekly Help Thread, Random Discussion, Events This Month, +more | [Mega
-COOKIES: ['token_v2', 'reddit_session', 'loid', 'csrf_token', 'csv', 'edgebucket', '_gcl_au', 'ads_cookie', 'reddit_translation_status', 'reddit_chat_view', 'g_state', 'reddit_supported_media_codecs', 'session_tracker']
-UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0
-ME_INPAGE: {'s': 200, 't': '{"loid": "000000002h0rngzmz9", "loid_created": 1782120688129, "kind": "t2", "data": {"is_employee": false, "has_visited_new_profile": false, "is_friend": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "pref_show_trending": true, "subreddit": {"default_set": true, "banner_img": "", "allowed_media_in_comments": [], "user_is_banned": false, "free_form_reports": true, "community_icon": null, "show_media": true, "description": "", "user_is_muted": null, "disp'}
-GLOBALS: {'modhash': None, 'hasReddit': False, 'ls': ['media-codec-cookie-recalc-version', 'loggedInUserId', '_gcl_ls', 'loggedInState', '_grecaptcha', 'achievements-store', 'chat:access-token']}
-TEST_SUBMIT: {'s': 403, 't': '{"message": "Forbidden", "error": 403}'}
+URL: https://old.reddit.com/r/Philippines/ TITLE: Philippines - all about the Philippines
+BODY: jump to content | GET NEW REDDIT | MY SUBREDDITS | HOMEPOPULARALLUSERS | reddit.com� | Philippines | HOTNEWTOPWIKI | WTFSTILLBOOLIN�(1)messagesnotificationschat messagespreferenceslogout | SUBMIT A NEW LINK | SUBMIT A 
+COOKIES: [('token_v2', 'eyJhbGciOiJSUzI1NiIs'), ('reddit_session', 'eyJhbGciOiJSUzI1NiIs'), ('loid', '000000002h0rngzmz9.2'), ('session_tracker', 'jclnhogoorbkndclal.0'), ('csv', '2'), ('edgebucket', 'oItEaylswbBlJvqpny'), ('pc', 'z3')]
+REDDITCFG: {'modhash': None, 'user': None, 'csrf': '57h1st2ur390ad2a1b8285ef823dccb45f76b136e8779ee350'}
+ME: {'s': 200, 'mh': 'rh244b4yfrdd7397ce20df8ed6bea98f8cdbbb3b83689a1fc7', 't': '{"loid": "000000002h0rngzmz9", "loid_created": 1782120688129, "kind": "t2", "data": {"is_employee": false, "has_visited_new_profile": false, "is_friend": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "pref_s'}
+HTML_UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0
