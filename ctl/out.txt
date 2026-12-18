@@ -1,32 +1,40 @@
-# id: evcb0015
-# ran: 2026-12-18 07:54:55  elapsed: 0s  host: GitHub Actions 1000000127
+# id: evcb0016
+# ran: 2026-12-18 07:56:36  elapsed: 89s  host: GitHub Actions 1000000127
 
-powershell.exe : At D:\a\_temp\order.ps1:4 char:65
+PY: C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+
+Name       Length
+----       ------
+reddit.txt   2107
+proof1.jpg 255994
+proof2.jpg 228327
+== install camoufox ==
+Name: camoufox
+Version: 0.5.11
+Summary: Camoufox is now Camoucat: install camoucat instead
+9.0-beta.48-680adb4f
+  Downloading GeoIP AIO by daijro ------------- 54.3/54.3 MB 511.2 MB/s 0:00:00
+  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
+powershell.exe : Downloading fpgen model model-2/2026: 
 At D:\a\_temp\3e5099eb-0950-41d2-9329-26f92a60a09d.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (At D:\a\_temp\order.ps1:4 char:65:String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (Downloading fpgen model model-2/2026: :String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-+ ... t-Content $f -Raw).Replace("    global page`n    a=cmd.get(\"action\" ...
-+                                                                  ~
-Missing ')' in method call.
-At D:\a\_temp\order.ps1:4 char:65
-+ ... eplace("    global page`n    a=cmd.get(\"action\",\"state\")","    gl ...
-+                                              ~~~~~~~~~~~~~~~~~~~~
-Unexpected token 'action\",\"state\")"' in expression or statement.
-At D:\a\_temp\order.ps1:4 char:85
-+ ... place("    global page`n    a=cmd.get(\"action\",\"state\")","    glo ...
-+                                                                 ~
-Missing argument in parameter list.
-At D:\a\_temp\order.ps1:4 char:154
-+ ... bal browser, ctx, page`n    a=cmd.get(\"action\",\"state\")") | Set-C ...
-+                                                                 ~
-Unexpected token ')' in expression or statement.
-At D:\a\_temp\order.ps1:4 char:156
-+ ... l browser, ctx, page`n    a=cmd.get(\"action\",\"state\")") | Set-Con ...
-+                                                                 ~
-An empty pipe element is not allowed.
-    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
-    + FullyQualifiedErrorId : MissingEndParenthesisInMethodCall
- 
+https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
+{
+    "REPO":  "slimekrew/rdp",
+    "GH_TOKEN":  "gh***.eyJhdWQiOiJhdXRobmQiLCJjdHgiOiJhRm9SMnZCeU9nRlFqZzloWTJJSWhPYzlBb2lvWTc2MlpYbmNNQzh0NkRlT1NqTnpQdmVfcGpJIiwiZXhwIjoxNzk3NTg0MDI3LCJpYXQiOjE3OTc1ODA0MjcsImlzcyI6ImdpdGh1YiIsImp0aSI6ImM0YWZiNzNhLTUwMjItNDg2Yi1iMWE1LTQ4ZDEzOTMwYmNhOSIsInZlciI6M30.mtNmTsLjM-wMM6nZU4NREUo0pAXmXg8gUGtQEaw_k0NKcUDOyVaCSRovxnlb0D1FzOaqVkmxXMP-V2IPOaArdQ"
+}
+CMDLINE: cmd.exe /c ""C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe" -u C:\shots\ev_daemon.py > C:\shots\ev_daemon.log 2>&1"
+CREATED: 2760 0
+                 
+== daemon log ==
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+== daemon err ==
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+
+
