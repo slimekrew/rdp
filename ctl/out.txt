@@ -1,29 +1,32 @@
-# id: evcb0013
-# ran: 2026-12-18 07:45:43  elapsed: 25s  host: GitHub Actions 1000000126
+# id: evcb0015
+# ran: 2026-12-18 07:54:55  elapsed: 0s  host: GitHub Actions 1000000127
 
-powershell.exe : python.exe : 
-C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
-At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
+powershell.exe : At D:\a\_temp\order.ps1:4 char:65
+At D:\a\_temp\3e5099eb-0950-41d2-9329-26f92a60a09d.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : C:...__init__.py:6: :String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (At D:\a\_temp\order.ps1:4 char:65:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
-`import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
-now.
-At D:\a\_temp\order.ps1:61 char:1
-+ & $py -u C:\shots\evcb_probe11.py 2>&1
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
++ ... t-Content $f -Raw).Replace("    global page`n    a=cmd.get(\"action\" ...
++                                                                  ~
+Missing ')' in method call.
+At D:\a\_temp\order.ps1:4 char:65
++ ... eplace("    global page`n    a=cmd.get(\"action\",\"state\")","    gl ...
++                                              ~~~~~~~~~~~~~~~~~~~~
+Unexpected token 'action\",\"state\")"' in expression or statement.
+At D:\a\_temp\order.ps1:4 char:85
++ ... place("    global page`n    a=cmd.get(\"action\",\"state\")","    glo ...
++                                                                 ~
+Missing argument in parameter list.
+At D:\a\_temp\order.ps1:4 char:154
++ ... bal browser, ctx, page`n    a=cmd.get(\"action\",\"state\")") | Set-C ...
++                                                                 ~
+Unexpected token ')' in expression or statement.
+At D:\a\_temp\order.ps1:4 char:156
++ ... l browser, ctx, page`n    a=cmd.get(\"action\",\"state\")") | Set-Con ...
++                                                                 ~
+An empty pipe element is not allowed.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisInMethodCall
  
-  alias(globals(), "camoucore.camoucat")
-SHOT3: ok
-RECT: {'x': 181.5, 'y': 398.5, 'width': 900, 'height': 103, 'top': 398.5, 'right': 1081.5, 'bottom': 501.5, 'left': 181.5}
-ANCHOR RECT: {'x': 13, 'y': 22.75, 'width': 28, 'height': 28, 'top': 22.75, 'right': 41, 'bottom': 50.75, 'left': 13}
-CLICKED ANCHOR
-FRAMES2: [('https://old.reddit.com/r/Philippines/submit', ''), ('https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0cHM6Ly9vbG', 'a-9rmvrmflom8m'), ('about:blank', ''), ('about:blank', ''), ('https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_', 'c-9rmvrmflom8m'), ('about:blank', '')]
-BFRAME: {'title': 'reCAPTCHA', 'body': 'Select all images with a\nbus\nClick verify once there are none left.\n\t\n\t\n\n\n\t\n\t\n\n\n\t\n\t\nVERIFY', 'imgs': ['https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC']}
-TOKEN: {'resp': '', 'hasG': False}
-SHOT4: ok
