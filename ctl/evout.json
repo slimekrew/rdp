@@ -1,13 +1,17 @@
 {
- "id": "w02",
+ "id": "w03",
  "ok": true,
  "result": {
   "eval": {
-   "s": 404,
-   "t": "Not Found",
-   "title": "Welcome to Reddit"
+   "url": "https://old.reddit.com/login/?reason=lor2&dest=https%3A%2F%2Fold.reddit.com%2Fr%2FPinoyTraveller%2F",
+   "cookie": "edgebucket=VnGTS3lsXRTjeKNcEN; loid=000000002ta5jh7bzy.2.1797583137983.Z0FBQUFBQnJKUEVoV2hscUdSSHg3bF9ZZnEtb21xa2hjQnRKRDRRcXFGSDJlOFh2cDNZVlpKUC1TVldOeFRNREFqOXZpQnN6REVFLVdaRU1EQW9rbXVvdndremFGRVpyUnhncm9iQk1VUmR4bmJPWFV0NmpHYzN0ZHZ0aHQ1VF9MLTU3VXgybXdFd2I; session_tracker=oigioajkpiqpjclmml.0.1797583161206.Z0FBQUFBQnJKUEU1cDNEYVRkVFNrVFFLRGppSEZfT25CNDFGaHZBbEdQZWplN0lqaE9rTWpLeUkyX1Npc3M3TDBvM1BpMHo3RFU4VXZkNWVNWURyUDNBdUt6TUI1RkNhSHdIOUMybXI2QWxlaHVIVFdySGdBLV9DdTBQaXpJVWlQaUQyOWNuNHJ1aDA; ",
+   "hasSession": false,
+   "hasToken": false,
+   "ls": [
+    "_grecaptcha"
+   ]
   }
  },
  "error": null,
- "at": "2026-12-18 08:39:04"
+ "at": "2026-12-18 08:39:26"
 }
