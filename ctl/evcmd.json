@@ -1,1 +1,1 @@
-{"id": "w04", "action": "open", "url": "https://www.reddit.com/r/PinoyTraveller/", "wait": 4000}
+{"id": "w05", "action": "eval", "js": "async()=>{const out={url:location.href,title:document.title};try{const r=await fetch(\"https://www.reddit.com/svc/shreddit/me\",{credentials:\"include\"});out.me={s:r.status,t:(await r.text()).slice(0,200)}}catch(e){out.e=String(e)}return out}"}
