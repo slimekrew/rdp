@@ -1,31 +1,49 @@
-# id: evcb0001
+# id: evcb0002
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
-if (-not (Test-Path $py)) { $py = (Get-Command python).Source }
-"PY: $py"
-New-Item -ItemType Directory -Force -Path C:\shots | Out-Null
-[IO.File]::WriteAllBytes("C:\reddit.txt", [Convert]::FromBase64String("dG9rZW5fdjIKZXlKaGJHY2lPaUpTVXpJMU5pSXNJbXRwWkNJNklsTklRVEkxTmpwelMzZHNNbmxzVjBWdE1qVm1jWGh3VFU0MGNXWTRNWEUyT1dGRmRXRnlNbnBMTVVkaFZHeGpkV05aSWl3aWRIbHdJam9pU2xkVUluMC5leUpwYzNNaU9pSm9kSFJ3Y3pvdkwzZDNkeTV5WldSa2FYUXVZMjl0SWl3aWMzVmlJam9pZFhObGNpSXNJbVY0Y0NJNk1UYzVOelkxTVRNME1DNHhOVGMzTXpVc0ltbGhkQ0k2TVRjNU56VTJORGswTUM0eE5UYzNNelVzSW1wMGFTSTZJbkoyYkVkRWMyYzRibnBxVmxwQlkzaDNiRXRQWVd0ZlUzVnFXVzVWUVNJc0ltTnBaQ0k2SWpCU0xWZEJUV2gxYjI4dFRYbFJJaXdpYkdsa0lqb2lkREpmTW1nd2NtNW5lbTE2T1NJc0ltRnBaQ0k2SW5ReVh6Sm9NSEp1WjNwdGVqa2lMQ0poZENJNk1Td2liR05oSWpveE56Z3lNVEl3TmpnNE1USTVMQ0p6WTNBaU9pSmxTbmhyYTFaSVR6TkVRVWxvVDE5RGN6QmZVWEV4VWxZMVpHaHJSbnBWTWtWbFEzTTVkbGxXVjFwUFRqbE1PRTQ0UjFWTmF6a3RVWEV5U1d4bkxWSkxUVVprU1dkRE0xUkNaMnd5U1hVdFdIZHhUMlpTVHpnNFpYTkhSek5TVVZOR1RVWmhObHBVVkZrNU1IbERVMUkwYTJoeVRFZDRTbEY0VnpWclRHcGpObk5QVjJWSWQyZEtSM1JtUTJaaFdFaHdWVEZ2UjJOaWFXUnZNWEpYUkZkMVJ6QTVjVGQwVnpSa2NtSndkM1ppUlMxSFdtNTBVMnRXZEY5WGFsUlFTelpWZG10VlRGOXliazQzVnpOcWRWYzNYMU0xTUZwTlQwZHhkbTFDTTNCc1NrTlBOSE5tY25KdGR6azVWR3N4Um5ORFJtRXhPVE5oVTA5d1dqSXpjVFZxTUZOTE1FOUlaRGd4ZGxCWVdtcEpkWEF5YkRWYWRuUXhNWGs0YUhjeGRXVXhla1J4UVVkaGMwMVpPSGw0Y0VZeGVrczRObWROV1ZaS1VuUk1SVTQ1UjBsR1kzVm1YekpZV1V3NE1sOVViVFJtWlV0SU56QmlZemxaWW1adGIwWTJUR3RIWXkxcFZtdERTRjh0UkhkQlVURmxWRklpTENKeVkybGtJam9pTjJacmVrZElkemxDVG5KVFQyeDNTa3Q1YVhweU1UaENVblIyUzFaMGEwTmhNbWRLV0RKSVprSkZjeUlzSW1ac2J5STZNbjAub0xYRkFVMnNIUnUtUUx6Zy1KdEFBaC0yNHQzWVZwcGxOSnFYY21vcXhiakdMWm1fMm1MWXp1Szd6N2J5SXFiM2ZNODBFeVJMclhUWTJlOExTZkN5ZHdlSWFFUUlqbm41Q3lnMlNVS3pMUGZxdF9KLVIyVE1Fbk1obEpqdzgtdnlIZXJmUGJkd0lCRXlVZUxwQ0l0Slk1WjY4VzNPLXRJZ1pvSWlZS0pMOFBMaXJlelZ2UzROS1pwUkVvaHh6TnMzYzg2QjdwZTNLLVoxRDh2bkZDMi05QWkzSGRKNzJ5SmJkZmtCVXpfUzB0U3pJSWZ0NUJMY3h4RUlKRVh1RGpPYVd0OGZLTVhOVEg3QWZRT1NRbUpxY1RsT3ZmMjRlZXlVNEdJSEZmNk1oNzlsNE5NUFY5T0VWaGJLaHpfLXY3X2x5TTlydzBtU0dFS25OY1JpSW0yU05RCgpyZWRkaXRfc2Vzc2lvbgpleUpoYkdjaU9pSlNVekkxTmlJc0ltdHBaQ0k2SWxOSVFUSTFOanBzVkZkWU5sRlZVRWxvV2t0YVJHMXJSMHBWZDFndmRXTkZLMDFCU2pCWVJFMTJSVTFrTnpWeFRYUTRJaXdpZEhsd0lqb2lTbGRVSW4wLmV5SnpkV0lpT2lKME1sOHlhREJ5Ym1kNmJYbzVJaXdpWlhod0lqb3hPREV6TWpBek16TTVMalV5TkRRME1pd2lhV0YwSWpveE56azNOVFkwT1RNNUxqVXlORFEwTWl3aWFuUnBJam9pZWpsdmVraFVVVFEyWWxkT1pYbE9iRFU0VG14VlZGQTRkWEpSVWxoUklpd2lZWFFpT2pFc0ltTnBaQ0k2SW1OdmIydHBaU0lzSW14allTSTZNVGM0TWpFeU1EWTRPREV5T1N3aWMyTndJam9pWlVwM1FVRm5SRGxmTVhSa1FYZEJRa1pSUXpVaUxDSm1iRzhpT2pJc0ltRnRjaUk2V3lKd2QyUWlYWDAuZ2VnSnhJWXliUnIzVElyM2Y3S0FVRktkTDVlVWpMWGFzM2o2RTdXQnoxZ3VjNUkzTTBTcEh3WmtxSUdmdll5Rm1XNG5zS0laY2xxajVOWWNlUElrSUpXYldMc3FkdUNLNXV2RldHeS00dEtGeUZlZ3lKRWJSWVc4Y3VlV2ZFWWpKVFZ3TGc4SDJTTURNWnpyeU1nVFR4YTVMb2h4WTZ1a04tX05YWHdhLTFVbmZqRTBvbXUzNVpwUUJ1ZVV3SjM2UnNrdHpfRzQwaGNzX0FseVlzUnJmQ1RVU3drdnh3Mjc1OTJqd1FSSmYtSW5VNWZpYUJPeUhhVF9vVVBfUmhqUjYxdDZxLVNoUEdtejJ1d2FOOVQwcTdRSDlldEJZTlkyVXZ5T251ZElHT2hkazBVZFVrZzAyTGlxNWdJRy1UTC1pMGlfTDN4aGJybk9PWXdTV2V0ZENBCg=="))
-Get-Item C:\reddit.txt | Select Name, Length
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/slimekrew/rdp/main/img/proof1.jpg" -OutFile C:\shots\proof1.jpg -UseBasicParsing
-Invoke-WebRequest -Uri "https://raw.githubusercontent.com/slimekrew/rdp/main/img/proof2.jpg" -OutFile C:\shots\proof2.jpg -UseBasicParsing
-Get-Item C:\shots\proof1.jpg, C:\shots\proof2.jpg | Select Name, Length
-"== install camoufox =="
-& $py -m pip install --upgrade --quiet "camoufox[geoip]" 2>&1 | Select-Object -Last 6
-& $py -m pip show camoufox 2>&1 | Select-Object -First 4
-"== fetch browser =="
-& $py -m camoufox fetch 2>&1 | Select-Object -Last 8
-"== smoke =="
 $code = @'
-import json
+import json, time, base64
 from camoufox.sync_api import Camoufox
-with Camoufox(headless=True, os="windows", humanize=True, geoip=True, i_know_what_im_doing=True) as b:
-    p = b.new_page()
-    print("UA:", p.evaluate("navigator.userAgent"), flush=True)
-    p.goto("https://www.reddit.com/", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(2500)
-    print("TITLE:", p.title(), "URL:", p.url, flush=True)
-    print("COOKIES:", [c["name"] for c in p.context.cookies("https://www.reddit.com")], flush=True)
-    print("ME:", p.evaluate("""async()=>{const r=await fetch('/api/me.json',{credentials:'include',headers:{'Accept':'application/json'}});return {s:r.status,t:(await r.text()).slice(0,400)}}"""), flush=True)
+
+def load_cookies():
+    t=open(r"C:\reddit.txt",encoding="utf-8-sig").read()
+    lines=[l.strip() for l in t.splitlines() if l.strip()]
+    c={}; i=0
+    while i<len(lines):
+        if lines[i] in ("reddit_session","token_v2") and i+1<len(lines):
+            c[lines[i]]=lines[i+1]; i+=2
+        else: i+=1
+    return c
+COOK=load_cookies()
+with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, disable_coop=True, i_know_what_im_doing=True) as b:
+    ctx=b.new_context()
+    ctx.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in COOK.items()])
+    p=ctx.new_page()
+    p.goto("https://www.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
+    p.wait_for_timeout(4000)
+    print("URL:",p.url, flush=True)
+    print("TITLE:",p.title(), flush=True)
+    try: print("BODY:", p.inner_text("body")[:350].replace("\n"," | "), flush=True)
+    except Exception as e: print("BODYERR",e,flush=True)
+    print("COOKIES:", [c["name"] for c in ctx.cookies("https://www.reddit.com")], flush=True)
+    ua=p.evaluate("navigator.userAgent")
+    print("UA:",ua, flush=True)
+    js="""async(ua)=>{
+      const h={'Accept':'application/json, text/plain, */*','Accept-Language':'en-US,en;q=0.9','Authorization':'Bearer '+document.cookie.split('; ').find(x=>x.startsWith('token_v2='))?.split('=')[1]};
+      const r=await fetch('/api/me.json',{credentials:'include',headers:{'Accept':'application/json, text/plain, */*'}});
+      const t=await r.text();
+      return {s:r.status,t:t.slice(0,500)};
+    }"""
+    print("ME_INPAGE:", p.evaluate(js, ua), flush=True)
+    print("GLOBALS:", p.evaluate("()=>({modhash: window.reddit?.config?.modhash, hasReddit: !!window.reddit, ls: Object.keys(localStorage).slice(0,20)})"), flush=True)
+    # test a same-origin fetch to reddit asset endpoint with cookies + bearer
+    tok=COOK['token_v2']
+    res=p.evaluate("""async(tok)=>{
+      const h={'Accept':'application/json, text/plain, */*','Accept-Language':'en-US,en;q=0.9','Authorization':'Bearer '+tok,'Content-Type':'application/x-www-form-urlencoded','Origin':'https://www.reddit.com','Referer':'https://www.reddit.com/r/Philippines/','X-Reddit-Loid':'000000002h0rngzmz9'};
+      const r=await fetch('/api/submit',{method:'POST',credentials:'include',headers:h,body:'api_type=json&kind=self&sr=Philippines&title=x&text=x'});
+      return {s:r.status,t:(await r.text()).slice(0,300)};
+    }""", tok)
+    print("TEST_SUBMIT:", res, flush=True)
 '@
-[IO.File]::WriteAllText('C:\shots\camo_smoke.py', $code)
-& $py -u C:\shots\camo_smoke.py 2>&1
+[IO.File]::WriteAllText('C:\shots\evcb_probe.py', $code)
+& $py -u C:\shots\evcb_probe.py 2>&1
