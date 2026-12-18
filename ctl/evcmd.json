@@ -1,1 +1,1 @@
-{"id": "z02", "action": "cookie_info"}
+{"id": "z03", "action": "eval", "js": "()=>({title:document.title,user:document.querySelector(\".user a\")?.textContent,uh:document.querySelector(\"input[name=uh]\")?.value?.length})"}
