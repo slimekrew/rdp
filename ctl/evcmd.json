@@ -1,1 +1,1 @@
-{"id": "c06", "action": "shot", "name": "ev_chal2.png"}
+{"id": "c07", "action": "tiles_and_verify", "ns": [2, 4, 6], "wait": 4000}
