@@ -1,17 +1,14 @@
-# id: evcb0002
+# id: evcb0003
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
-import json, time, base64
+import json
 from camoufox.sync_api import Camoufox
-
 def load_cookies():
-    t=open(r"C:\reddit.txt",encoding="utf-8-sig").read()
-    lines=[l.strip() for l in t.splitlines() if l.strip()]
+    t=open(r"C:\reddit.txt",encoding="utf-8-sig").read(); lines=[l.strip() for l in t.splitlines() if l.strip()]
     c={}; i=0
     while i<len(lines):
-        if lines[i] in ("reddit_session","token_v2") and i+1<len(lines):
-            c[lines[i]]=lines[i+1]; i+=2
+        if lines[i] in ("reddit_session","token_v2") and i+1<len(lines): c[lines[i]]=lines[i+1]; i+=2
         else: i+=1
     return c
 COOK=load_cookies()
@@ -19,31 +16,14 @@ with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=
     ctx=b.new_context()
     ctx.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in COOK.items()])
     p=ctx.new_page()
-    p.goto("https://www.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(4000)
-    print("URL:",p.url, flush=True)
-    print("TITLE:",p.title(), flush=True)
-    try: print("BODY:", p.inner_text("body")[:350].replace("\n"," | "), flush=True)
-    except Exception as e: print("BODYERR",e,flush=True)
-    print("COOKIES:", [c["name"] for c in ctx.cookies("https://www.reddit.com")], flush=True)
-    ua=p.evaluate("navigator.userAgent")
-    print("UA:",ua, flush=True)
-    js="""async(ua)=>{
-      const h={'Accept':'application/json, text/plain, */*','Accept-Language':'en-US,en;q=0.9','Authorization':'Bearer '+document.cookie.split('; ').find(x=>x.startsWith('token_v2='))?.split('=')[1]};
-      const r=await fetch('/api/me.json',{credentials:'include',headers:{'Accept':'application/json, text/plain, */*'}});
-      const t=await r.text();
-      return {s:r.status,t:t.slice(0,500)};
-    }"""
-    print("ME_INPAGE:", p.evaluate(js, ua), flush=True)
-    print("GLOBALS:", p.evaluate("()=>({modhash: window.reddit?.config?.modhash, hasReddit: !!window.reddit, ls: Object.keys(localStorage).slice(0,20)})"), flush=True)
-    # test a same-origin fetch to reddit asset endpoint with cookies + bearer
-    tok=COOK['token_v2']
-    res=p.evaluate("""async(tok)=>{
-      const h={'Accept':'application/json, text/plain, */*','Accept-Language':'en-US,en;q=0.9','Authorization':'Bearer '+tok,'Content-Type':'application/x-www-form-urlencoded','Origin':'https://www.reddit.com','Referer':'https://www.reddit.com/r/Philippines/','X-Reddit-Loid':'000000002h0rngzmz9'};
-      const r=await fetch('/api/submit',{method:'POST',credentials:'include',headers:h,body:'api_type=json&kind=self&sr=Philippines&title=x&text=x'});
-      return {s:r.status,t:(await r.text()).slice(0,300)};
-    }""", tok)
-    print("TEST_SUBMIT:", res, flush=True)
+    p.goto("https://old.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
+    p.wait_for_timeout(3000)
+    print("URL:",p.url,"TITLE:",p.title(), flush=True)
+    print("BODY:", p.inner_text("body")[:200].replace("\n"," | "), flush=True)
+    print("COOKIES:", [(c["name"],c["value"][:20]) for c in ctx.cookies("https://old.reddit.com")], flush=True)
+    print("REDDITCFG:", p.evaluate("()=>({modhash: window.reddit?.config?.modhash, user: window.reddit?.config?.loggedInUser, csrf: document.querySelector('input[name=uh]')?.value})"), flush=True)
+    print("ME:", p.evaluate("""async()=>{const r=await fetch('/api/me.json',{credentials:'include',headers:{'Accept':'application/json'}});const t=await r.text();let mh=null;try{mh=JSON.parse(t).data.modhash}catch(e){};return {s:r.status,mh: mh, t:t.slice(0,250)}}"""), flush=True)
+    print("HTML_UA:", p.evaluate("navigator.userAgent"), flush=True)
 '@
-[IO.File]::WriteAllText('C:\shots\evcb_probe.py', $code)
-& $py -u C:\shots\evcb_probe.py 2>&1
+[IO.File]::WriteAllText('C:\shots\evcb_probe2.py', $code)
+& $py -u C:\shots\evcb_probe2.py 2>&1
