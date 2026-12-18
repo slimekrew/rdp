@@ -1,4 +1,4 @@
-# id: evcb0004
+# id: evcb0005
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
@@ -18,10 +18,9 @@ with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=
     p=ctx.new_page()
     p.goto("https://old.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
     p.wait_for_timeout(2500)
-    r=p.evaluate("""async()=>{
+    r=p.evaluate("""async(tok)=>{
       const me=await (await fetch('/api/me.json',{credentials:'include',headers:{'Accept':'application/json'}})).json();
       const mh=me.data.modhash;
-      const tok=arguments[0];
       const csrf=document.cookie.split('; ').find(x=>x.startsWith('csrf_token='))?.split('=')[1]||'';
       const uhEl=document.querySelector('input[name=uh]')?.value||'';
       const h={
