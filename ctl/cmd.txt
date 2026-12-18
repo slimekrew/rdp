@@ -1,17 +1,17 @@
-# id: warp01
+# id: warp02
 $ErrorActionPreference = "Continue"
-"whoami: $(whoami)"
-"admin: $((New-Object Security.Principal.WindowsPrincipal([Security.Principal.WindowsIdentity]::GetCurrent())).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator))"
-"== ip before =="
-try { (Invoke-RestMethod -Uri "https://api.ipify.org?format=json" -TimeoutSec 15).ip } catch { "ipify err: $_" }
-"== warp present? =="
-Get-Command warp-cli -ErrorAction SilentlyContinue | Select Source
-Get-Service -Name "CloudflareWARP","warp-svc" -ErrorAction SilentlyContinue | Select Name, Status
-Get-ChildItem "C:\Program Files\Cloudflare\Cloudflare WARP" -ErrorAction SilentlyContinue | Select Name
-"== winget =="
-Get-Command winget -ErrorAction SilentlyContinue | Select Source
-"== reddit probe =="
-try {
-  $r = Invoke-WebRequest -Uri "https://old.reddit.com/r/PinoyTraveller/" -UseBasicParsing -TimeoutSec 20 -Headers @{"User-Agent"="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
-  "status: $($r.StatusCode) len: $($r.Content.Length) title-blocked: $($r.Content -match 'blocked due to a network policy')"
-} catch { "probe err: $($_.Exception.Message)" }
+$urls = @(
+  "https://1111-releases.cloudflareclient.com/win/Cloudflare_WARP_Release-x64.msi",
+  "https://downloads.cloudflareclient.com/v1/download/windows/ga",
+  "https://1111-releases.cloudflareclient.com/win/latest.yml"
+)
+foreach ($u in $urls) {
+  try {
+    $out = "C:\shots\warpdl_" + [IO.Path]::GetFileName(($u -split '\?')[0])
+    Invoke-WebRequest -Uri $u -OutFile $out -UseBasicParsing -TimeoutSec 60 -MaximumRedirection 10
+    $f = Get-Item $out
+    "OK $u -> $($f.Name) $($f.Length) bytes"
+    if ($f.Length -gt 1000000) { break }
+  } catch { "ERR $u : $($_.Exception.Message)" }
+}
+Get-ChildItem C:\shots\warpdl_* -ErrorAction SilentlyContinue | Select Name, Length
