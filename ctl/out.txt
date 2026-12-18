@@ -1,11 +1,16 @@
-# id: warp02
-# ran: 2026-12-18 08:34:14  elapsed: 67s  host: GitHub Actions 1000000127
+# id: warp03
+# ran: 2026-12-18 08:34:58  elapsed: 12s  host: GitHub Actions 1000000127
 
-ERR https://1111-releases.cloudflareclient.com/win/Cloudflare_WARP_Release-x64.msi : The remote server returned an error: (400) Bad Request.
-OK https://downloads.cloudflareclient.com/v1/download/windows/ga -> warpdl_ga 68591616 bytes
+magic: D0-CF-11-E0-A1-B1-1A-E1
+Valid
+== install ==
+msiexec exit: 0
 
-Name        Length
-----        ------
-warpdl_ga 68591616
+warp-cli 2026.9.4083.0
+Build date: 2026-12-01 5:56:07.0 +00:00:00
+Name            Status
+----            ------
+CloudflareWARP Running
+True
 
 
