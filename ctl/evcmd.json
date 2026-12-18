@@ -1,1 +1,1 @@
-{"id": "w10", "action": "eval", "js": "()=>{const t=document.body.innerText;return {title:document.title, hasSignUp:/(Sign Up|Log In)/.test(t.slice(0,200)), head:t.slice(0,220), cap:(document.querySelector(\"textarea[name=g-recaptcha-response]\")?.value||\"\").length}}"}
+{"id": "w11", "action": "open", "url": "https://old.reddit.com/r/PinoyTraveller/", "wait": 3000}
