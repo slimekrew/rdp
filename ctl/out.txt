@@ -1,9 +1,18 @@
 # id: restartd2
-# ran: 2026-12-18 08:48:18  elapsed: 11s  host: GitHub Actions 1000000127
+# ran: 2026-12-18 11:16:38  elapsed: 12s  host: GitHub Actions 1000000129
 
-CREATED: 380 0
-  alias(globals(), "camoucore.camoucat")
-boot start
-put_text ctl/evout.json
-boot done
-put_text ctl/evout.json
+powershell.exe : Exception calling "WriteAllBytes" with "2" argument(s): "Could not find a part of the path 
+'C:\shots\ev_daemon.py'."
+At D:\a\_temp\75333b46-57b1-4181-b984-a09f5069d2ad.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Exception calli...ev_daemon.py'.":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\a\_temp\order.ps1:5 char:1
++ [IO.File]::WriteAllBytes("C:\shots\ev_daemon.py", [Convert]::FromBase ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : DirectoryNotFoundException
+ 
+CREATED: 3924 0
