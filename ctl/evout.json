@@ -1,17 +1,27 @@
 {
- "id": "x03",
+ "id": "x04",
  "ok": true,
  "result": {
-  "shot": "x03.png",
-  "url": "https://old.reddit.com/r/PinoyTraveller/",
-  "title": "PinoyTraveller",
+  "url": "https://old.reddit.com/r/PinoyTraveller/submit",
+  "title": "PinoyTraveller: submit",
   "recaptcha": {
    "resp": "",
    "cap": "",
-   "hb": false
+   "hb": true
   },
-  "frames": []
+  "frames": [
+   {
+    "name": "a-rknd5zvbjoil",
+    "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwK"
+   },
+   {
+    "name": "c-rknd5zvbjoil",
+    "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=",
+    "text": "",
+    "tiles": []
+   }
+  ]
  },
  "error": null,
- "at": "2026-12-18 08:42:18"
+ "at": "2026-12-18 08:42:36"
 }
