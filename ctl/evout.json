@@ -1,17 +1,9 @@
 {
- "id": "c14",
+ "id": "u01",
  "ok": true,
  "result": {
-  "shot": "ev_chal3c.png",
-  "url": "about:blank",
-  "title": "",
-  "recaptcha": {
-   "resp": "",
-   "cap": "",
-   "hb": false
-  },
-  "frames": []
+  "img": "https://reddit-uploaded-media.s3-accelerate.amazonaws.com/ff5ezjuj2a8i1"
  },
  "error": null,
- "at": "2026-12-18 08:21:09"
+ "at": "2026-12-18 08:22:01"
 }
