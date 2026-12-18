@@ -1,1 +1,1 @@
-{"id": "z03", "action": "eval", "js": "()=>({title:document.title,user:document.querySelector(\".user a\")?.textContent,uh:document.querySelector(\"input[name=uh]\")?.value?.length})"}
+{"id": "z04", "action": "eval", "js": "async()=>{const r=await fetch(\"/api/me.json\",{credentials:\"include\",headers:{\"Accept\":\"application/json\",\"X-Requested-With\":\"XMLHttpRequest\"}});const t=await r.text();return {s:r.status,ct:r.headers.get(\"content-type\"),head:t.slice(0,100)}}"}
