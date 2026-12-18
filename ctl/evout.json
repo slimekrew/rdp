@@ -1,17 +1,10 @@
 {
- "id": "c14",
+ "id": "boot",
  "ok": true,
  "result": {
-  "shot": "ev_chal3c.png",
-  "url": "about:blank",
-  "title": "",
-  "recaptcha": {
-   "resp": "",
-   "cap": "",
-   "hb": false
-  },
-  "frames": []
+  "msg": "daemon up v2",
+  "repo": "slimekrew/rdp"
  },
  "error": null,
- "at": "2026-12-18 08:14:24"
+ "at": "2026-12-18 08:21:04"
 }
