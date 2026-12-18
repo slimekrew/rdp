@@ -1,4 +1,4 @@
-# id: evcb0007
+# id: evcb0008
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
@@ -16,32 +16,24 @@ with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=
     ctx=b.new_context()
     ctx.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in COOK.items()])
     p=ctx.new_page()
-    p.goto("https://old.reddit.com/r/Philippines/submit", wait_until="domcontentloaded", timeout=90000)
+    p.goto("https://www.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
     p.wait_for_timeout(2500)
-    print("URL:",p.url,"TITLE:",p.title(), flush=True)
-    info=p.evaluate("""()=>({
-      captchaImg: document.querySelector('img.captcha')?.src||null,
-      captchaInput: !!document.querySelector('input[name=captcha]'),
-      iden: document.querySelector('input[name=iden]')?.value||null,
-      uh: document.querySelector('input[name=uh]')?.value||null,
-      formAction: document.querySelector('form.submit-link')?.action||document.querySelector('form')?.action||null,
-      inputs: [...document.querySelectorAll('form input')].slice(0,30).map(i=>[i.name,i.type,i.value?.slice(0,30)]),
-      captchas: [...document.querySelectorAll('img')].map(i=>i.src).filter(s=>s.includes('captcha')),
-      text: document.body.innerText.slice(0,500)
-    })""")
-    print("FORM:", json.dumps(info)[:2000], flush=True)
-    # probe captcha endpoints in-page
     res=p.evaluate("""async()=>{
       const out={};
-      for(const [name,url,opt] of [['newcap_post','/api/new_captcha',{method:'POST'}],['newcap_get','/api/new_captcha',{method:'GET'}],['captcha_meta','/captcha',{}]]){
-        try{const r=await fetch(url,{credentials:'include',...opt}); const tx=await r.text(); out[name]={s:r.status,ct:r.headers.get('content-type'),t:tx.slice(0,450)};}catch(e){out[name]={err:String(e)}}
+      const tests=[['www_newcap_get','https://www.reddit.com/api/new_captcha','GET',null],['www_newcap_post','https://www.reddit.com/api/new_captcha','POST',''],['old_newcap_get','https://old.reddit.com/api/new_captcha','GET',null],['www_captcha','https://www.reddit.com/captcha/','GET',null],['old_captcha','https://old.reddit.com/captcha/','GET',null]];
+      for(const [name,url,method,body] of tests){
+        try{const r=await fetch(url,{method,credentials:'include',body:body===null?undefined:body}); const ct=r.headers.get('content-type')||''; const tx=await r.text(); out[name]={s:r.status,ct,t:tx.slice(0,250),len:tx.length};}catch(e){out[name]={err:String(e)}}
       }
       return out;
     }""")
-    print("CAP:", json.dumps(res)[:2000], flush=True)
-    # me fields
-    me=p.evaluate("""async()=>{const d=await (await fetch('/api/me.json',{credentials:'include'})).json(); const x=d.data; return {name:x.name,susp:x.is_suspended,karma:x.total_karma,verified:x.has_verified_email,created:x.created_utc,features:Object.keys(x).filter(k=>/capt|verify|sus|trust|age|restrict|lock/i.test(k)).map(k=>[k,x[k]])}}""")
-    print("ME:", json.dumps(me)[:1200], flush=True)
+    print("CAPS:", json.dumps(res)[:3000], flush=True)
+    # check new reddit submit page content
+    p.goto("https://www.reddit.com/r/Philippines/submit", wait_until="domcontentloaded", timeout=90000)
+    p.wait_for_timeout(4000)
+    print("NEWSUBMIT URL:", p.url, "TITLE:", p.title(), flush=True)
+    try: print("NEWSUBMIT BODY:", p.inner_text("body")[:800].replace("\n"," | "), flush=True)
+    except Exception as e: print("BODYERR", e, flush=True)
+    print("NEWSUBMIT BTNS:", p.evaluate("()=>[...document.querySelectorAll('button')].map(b=>(b.innerText||b.getAttribute('aria-label')||'').slice(0,60)).filter(Boolean).slice(0,30)"), flush=True)
 '@
-[IO.File]::WriteAllText('C:\shots\evcb_probe5.py', $code)
-& $py -u C:\shots\evcb_probe5.py 2>&1
+[IO.File]::WriteAllText('C:\shots\evcb_probe6.py', $code)
+& $py -u C:\shots\evcb_probe6.py 2>&1
