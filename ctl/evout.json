@@ -1,10 +1,25 @@
 {
- "id": "boot",
+ "id": "y08",
  "ok": true,
  "result": {
-  "msg": "daemon up v2",
-  "repo": "slimekrew/rdp"
+  "eval": {
+   "/api/me.json": {
+    "e": "TypeError: Window.fetch: /api/me.json is not a valid URL."
+   },
+   "/api/v1/me": {
+    "e": "TypeError: Window.fetch: /api/v1/me is not a valid URL."
+   },
+   "/api/me": {
+    "e": "TypeError: Window.fetch: /api/me is not a valid URL."
+   },
+   "/r/Pampanga/about.json": {
+    "e": "TypeError: Window.fetch: /r/Pampanga/about.json is not a valid URL."
+   },
+   "/api/me.json?raw_json=1": {
+    "e": "TypeError: Window.fetch: /api/me.json?raw_json=1 is not a valid URL."
+   }
+  }
  },
  "error": null,
- "at": "2026-12-18 08:48:10"
+ "at": "2026-12-18 08:48:14"
 }
