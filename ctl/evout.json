@@ -1,7 +1,17 @@
 {
- "id": "q01",
- "ok": false,
- "result": null,
- "error": "RuntimeError: no anchor frame\nTraceback (most recent call last):\n  File \"C:\\shots\\ev_daemon.py\", line 279, in <module>\n    try: write_out(cid,True,do_action(cmd),None)\n                            ^^^^^^^^^^^^^^\n  File \"C:\\shots\\ev_daemon.py\", line 195, in do_action\n    if not f: raise RuntimeError(\"no anchor frame\")\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: no anchor frame\n",
- "at": "2026-12-18 08:29:11"
+ "id": "q02",
+ "ok": true,
+ "result": {
+  "shot": "q02.png",
+  "url": "https://old.reddit.com/r/PinoyTraveller/submit",
+  "title": "Blocked",
+  "recaptcha": {
+   "resp": "",
+   "cap": "",
+   "hb": false
+  },
+  "frames": []
+ },
+ "error": null,
+ "at": "2026-12-18 08:29:16"
 }
