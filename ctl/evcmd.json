@@ -1,1 +1,1 @@
-{"id": "y04", "action": "eval", "js": "async()=>{const out={url:location.href,title:document.title};const r=await fetch(\"/api/me.json\",{credentials:\"include\",headers:{\"Accept\":\"application/json\",\"X-Requested-With\":\"XMLHttpRequest\"}});const t=await r.text();out.s=r.status;out.ct=r.headers.get(\"content-type\");out.head=t.slice(0,300);return out}"}
+{"id": "y05", "action": "shot", "name": "y05.png"}
