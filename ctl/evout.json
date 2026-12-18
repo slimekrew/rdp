@@ -1,8 +1,7 @@
 {
- "id": "c04",
+ "id": "c05",
  "ok": true,
  "result": {
-  "shot": "ev_chal1b.png",
   "url": "https://old.reddit.com/r/Philippines/submit",
   "title": "Philippines: submit",
   "recaptcha": {
@@ -12,13 +11,13 @@
   },
   "frames": [
    {
-    "name": "a-t4fbi55e0erm",
+    "name": "a-o87rh05cfnwq",
     "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwK"
    },
    {
-    "name": "c-t4fbi55e0erm",
+    "name": "c-o87rh05cfnwq",
     "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=",
-    "text": "Select all images with a\nbus\nClick verify once there are none left.\n\t\n\t\n\n\n\t\n\t\n\n\n\t\n\t\nVERIFY",
+    "text": "Select all images with\ncrosswalks\nClick verify once there are none left.\n\t\n\t\n\n\n\t\n\t\n\n\n\t\n\t\nVERIFY",
     "tiles": [
      {
       "i": 0,
@@ -151,5 +150,5 @@
   ]
  },
  "error": null,
- "at": "2026-12-18 08:02:42"
+ "at": "2026-12-18 08:03:49"
 }
