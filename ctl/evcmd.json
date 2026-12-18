@@ -1,1 +1,1 @@
-{"id": "w01", "action": "open", "url": "https://old.reddit.com/r/PinoyTraveller/", "wait": 3000}
+{"id": "w02", "action": "eval", "js": "async()=>{try{const r=await fetch(\"/api/me.json\",{credentials:\"include\",headers:{\"Accept\":\"application/json\",\"X-Requested-With\":\"XMLHttpRequest\"}});const t=await r.text();return {s:r.status,t:t.slice(0,300),title:document.title};}catch(e){return {err:String(e)}}}"}
