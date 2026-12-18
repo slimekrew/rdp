@@ -1,1 +1,1 @@
-{"id": "w06", "action": "eval", "js": "()=>{const t=document.body.innerText;return {snippet:t.slice(0,1200), hasLogin:/log in|sign up/i.test(t), userLinks:[...document.querySelectorAll(\"a[href*=\\\"/user/\\\"]\")].slice(0,5).map(a=>a.getAttribute(\"href\")), faceplate:!!document.querySelector(\"faceplate-tracker[noun=current_user]\"), textLen:t.length, cap:(document.querySelector(\"textarea[name=g-recaptcha-response]\")?.value||\"\").length}}"}
+{"id": "w07", "action": "shot", "name": "w07.png"}
