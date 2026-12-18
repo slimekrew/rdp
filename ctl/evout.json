@@ -1,16 +1,20 @@
 {
- "id": "x01",
+ "id": "x02",
  "ok": true,
  "result": {
-  "url": "https://old.reddit.com/r/PinoyTraveller/",
-  "title": "PinoyTraveller",
-  "recaptcha": {
-   "resp": "",
-   "cap": "",
-   "hb": false
-  },
-  "frames": []
+  "eval": {
+   "title": "PinoyTraveller",
+   "url": "https://old.reddit.com/r/PinoyTraveller/",
+   "me": {
+    "s": 200,
+    "user": "wtfstillboolin",
+    "modhash": 50,
+    "err": null
+   },
+   "hasLogin": false,
+   "head": "jump to content\nGET NEW REDDIT\nMY SUBREDDITS\nHOME-POPULAR-ALL-USERS | PHILIPPINES-ADVICEPH-TANONGLANG | ASKREDDIT-PICS-FUNNY-MOVIES-GAMING-WORLDNEWS-NEWS-TODAYILEARNED-NOTTHEONION-EXPLAINLIKEIMFIVE-MI"
+  }
  },
  "error": null,
- "at": "2026-12-18 08:42:02"
+ "at": "2026-12-18 08:42:12"
 }
