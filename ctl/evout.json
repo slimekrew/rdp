@@ -1,8 +1,7 @@
 {
- "id": "c10",
+ "id": "c11",
  "ok": true,
  "result": {
-  "shot": "ev_chal3.png",
   "url": "https://old.reddit.com/r/Philippines/submit",
   "title": "Philippines: submit",
   "recaptcha": {
@@ -18,7 +17,7 @@
    {
     "name": "c-ed26aw42yai9",
     "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=",
-    "text": "Select all images with a\nbus\nClick verify once there are none left.\n\t\n\t\n\n\n\t\n\t\n\n\n\t\n\t\nVERIFY",
+    "text": "Select all images with a\nbus\nClick verify once there are none left.\n\t\n\t\n\n\n\t\n\t\n\n\n\t\n\t\nPlease also check the new images.\nVERIFY",
     "tiles": [
      {
       "i": 0,
@@ -151,5 +150,5 @@
   ]
  },
  "error": null,
- "at": "2026-12-18 08:07:59"
+ "at": "2026-12-18 08:08:48"
 }
