@@ -1,13 +1,23 @@
 {
- "id": "z04",
+ "id": "z06",
  "ok": true,
  "result": {
   "eval": {
    "s": 200,
+   "url": "https://old.reddit.com/api/submit",
    "ct": "application/json; charset=UTF-8",
-   "head": "{\"loid\": \"000000002h0rngzmz9\", \"loid_created\": 1782120688129, \"kind\": \"t2\", \"data\": {\"is_employee\": "
+   "mhLen": 50,
+   "j": {
+    "errors": [
+     [
+      "BAD_CAPTCHA",
+      "That was a tricky one. Why don't you try that again.",
+      "captcha"
+     ]
+    ]
+   }
   }
  },
  "error": null,
- "at": "2026-12-18 08:49:12"
+ "at": "2026-12-18 08:49:29"
 }
