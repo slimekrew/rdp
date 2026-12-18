@@ -1,23 +1,17 @@
-# id: warp04
+# id: warp05
 $ErrorActionPreference = "Continue"
 $cli = "C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe"
-"== status before =="
+"== status =="
 & $cli status 2>&1
-"== register =="
-& $cli registration new 2>&1
-Start-Sleep -Seconds 3
-& $cli registration show 2>&1
-"== set mode =="
-& $cli mode warp 2>&1
-"== connect =="
-& $cli connect 2>&1
-Start-Sleep -Seconds 12
-& $cli status 2>&1
-"== ip after =="
-try { (Invoke-RestMethod -Uri "https://api.ipify.org?format=json" -TimeoutSec 20).ip } catch { "ipify err: $_" }
-try { (Invoke-RestMethod -Uri "https://www.cloudflare.com/cdn-cgi/trace" -TimeoutSec 20) -split "`n" | Where-Object { $_ -match '^(ip|warp|loc|colo)=' } } catch { "trace err: $_" }
-"== reddit probe =="
+"== registration =="
+& $cli registration show 2>&1 | Select-Object -First 6
+"== ip =="
+try { (Invoke-RestMethod -Uri "https://api.ipify.org?format=json" -TimeoutSec 15).ip } catch { "ipify err: $($_.Exception.Message)" }
+try { (Invoke-RestMethod -Uri "https://www.cloudflare.com/cdn-cgi/trace" -TimeoutSec 15) -split "`n" | Where-Object { $_ -match '^(ip|warp|loc|colo)=' } } catch { "trace err: $($_.Exception.Message)" }
+"== reddit =="
 try {
-  $r = Invoke-WebRequest -Uri "https://old.reddit.com/r/PinoyTraveller/" -UseBasicParsing -TimeoutSec 25 -Headers @{"User-Agent"="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
-  "status: $($r.StatusCode) len: $($r.Content.Length) blocked: $($r.Content -match 'blocked due to a network policy')"
+  $r = Invoke-WebRequest -Uri "https://old.reddit.com/r/PinoyTraveller/" -UseBasicParsing -TimeoutSec 20 -Headers @{"User-Agent"="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+  "status=$($r.StatusCode) len=$($r.Content.Length) blocked=$($r.Content -match 'blocked due to a network policy')"
 } catch { "probe err: $($_.Exception.Message)" }
+"== warp log tail =="
+Get-Content "C:\ProgramData\Cloudflare\warp-svc.log" -ErrorAction SilentlyContinue | Select-Object -Last 5
