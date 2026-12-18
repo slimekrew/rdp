@@ -1,11 +1,11 @@
-# id: warp01
-# ran: 2026-12-18 08:32:45  elapsed: 1s  host: GitHub Actions 1000000127
+# id: warp02
+# ran: 2026-12-18 08:34:14  elapsed: 67s  host: GitHub Actions 1000000127
 
-whoami: runnervm4wwbs\runneradmin
-admin: True
-== ip before ==
-20.236.52.81
-== warp present? ==
-== winget ==
-== reddit probe ==
-probe err: The remote server returned an error: (403) Forbidden.
+ERR https://1111-releases.cloudflareclient.com/win/Cloudflare_WARP_Release-x64.msi : The remote server returned an error: (400) Bad Request.
+OK https://downloads.cloudflareclient.com/v1/download/windows/ga -> warpdl_ga 68591616 bytes
+
+Name        Length
+----        ------
+warpdl_ga 68591616
+
+
