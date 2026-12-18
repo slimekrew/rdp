@@ -1,5 +1,5 @@
-# id: evcb0012
-# ran: 2026-12-18 07:44:13  elapsed: 34s  host: GitHub Actions 1000000126
+# id: evcb0013
+# ran: 2026-12-18 07:45:43  elapsed: 25s  host: GitHub Actions 1000000126
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -12,22 +12,18 @@ At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:63 char:1
-+ & $py -u C:\shots\evcb_probe10.py 2>&1
+At D:\a\_temp\order.ps1:61 char:1
++ & $py -u C:\shots\evcb_probe11.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-URL: https://old.reddit.com/r/Philippines/submit TITLE: Philippines: submit
-FRAMES: [('https://old.reddit.com/r/Philippines/submit', ''), ('https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0cHM6Ly9vbGQucmVkZGl0', 'a-px0nk9g41teb'), ('about:blank', ''), ('about:blank', ''), ('https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'c-px0nk9g41teb')]
-RECAPTCHA: {'resp': '', 'hasG': False, 'divs': [['6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', {'x': 181.5, 'y': 1473.3333740234375, 'width': 900, 'height': 103, 'top': 1473.3333740234375, 'right': 1081.5, 'bottom': 1576.3333740234375, 'left': 181.5}]]}
-SHOT1: ok
-ANCHOR FRAME: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0cHM6Ly9vbGQucmVkZGl0 {'title': 'reCAPTCHA', 'body': "I'm not a robot\nreCAPTCHA", 'hasA': True}
-ANCHORERR TimeoutError Timeout 10000ms exceeded: click element is outside of the viewport or covered
-CLICKED: False
-FRAMES2: [('https://old.reddit.com/r/Philippines/submit', ''), ('https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0cHM6Ly9vbGQucmVkZGl0LmNvbTo0NDM.&hl=en&v', 'a-px0nk9g41teb'), ('about:blank', ''), ('about:blank', ''), ('https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&bft=0dAIVhkDH_gnP9A', 'c-px0nk9g41teb')]
-FRAME_INFO: https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0 {'title': 'reCAPTCHA', 'body': "I'm not a robot\nreCAPTCHA", 'html': '<div id="rc-anchor-alert" class="rc-anchor-alert"></div>\n<input type="hidden" id="recaptcha-token" value="03AIVhkDHRaxaXiOReIxPo8oXk8AGymb8woMyOuWnp84DAibxfDD7Vm9_EDadiJ4zOQipCCJYC24a3y-VbfzqJMWticA770wUwxtPtV7grS2Q_yYdRCHk1w0vMmoH3lZxvYLzXjTlAgFr_vlykkV8xy0Ty7wpyqTtJzo5hQzSidJrB5Nlcs33AzQvOVQTkhZgm214wagcMeYDXUbr1WyZMbbbeOZ0tvQ3PY71aHeAs_UbFCyvFbQ'}
-FRAME_INFO: https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LeTnxkTAAAAAN9QEuDZ {'title': 'reCAPTCHA', 'body': '', 'html': '<input type="hidden" id="recaptcha-token">\n<script type="text/javascript" nonce="">\n      \n        recaptcha.frame.Main.init("[\\x22finput\\x22,null,[\\x22conf\\x22,null,\\x226LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC\\x22,0,null,null,0.75,null,[21,125,63,73,95,87,41,43,42,83,102,105,109,121]]]");\n      \n    </script><div></div>'}
-RECAPTCHA2: {'resp': '', 'hasG': False}
-SHOT2: ok
+SHOT3: ok
+RECT: {'x': 181.5, 'y': 398.5, 'width': 900, 'height': 103, 'top': 398.5, 'right': 1081.5, 'bottom': 501.5, 'left': 181.5}
+ANCHOR RECT: {'x': 13, 'y': 22.75, 'width': 28, 'height': 28, 'top': 22.75, 'right': 41, 'bottom': 50.75, 'left': 13}
+CLICKED ANCHOR
+FRAMES2: [('https://old.reddit.com/r/Philippines/submit', ''), ('https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC&co=aHR0cHM6Ly9vbG', 'a-9rmvrmflom8m'), ('about:blank', ''), ('about:blank', ''), ('https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_', 'c-9rmvrmflom8m'), ('about:blank', '')]
+BFRAME: {'title': 'reCAPTCHA', 'body': 'Select all images with a\nbus\nClick verify once there are none left.\n\t\n\t\n\n\n\t\n\t\n\n\n\t\n\t\nVERIFY', 'imgs': ['https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC', 'https://www.google.com/recaptcha/api2/payload?p=06AIVhkDFTcUNGdt-hqFC0r50q_QNV-uhRh7C77O-aqifVgRJw4OOx5s6Djk0SUKJjRI6fPYjca2m1iR7BS3u6bzdSe0b670AMVnviYNiSNC788j4qOhaeJEE47p4IQyWRLHNaptLrChnwKA9McTunNy2s9IqZ4BctY8SUrFvia_b08h46-6zUu7TSF6nf9PmkXJSSMbVWp0Yc&k=6LeTnxkTAAAAAN9QEuDZRpn90WwKk_R1TRW_g-JC']}
+TOKEN: {'resp': '', 'hasG': False}
+SHOT4: ok
