@@ -1,1 +1,1 @@
-{"id": "y01", "action": "open", "url": "https://old.reddit.com/r/Pampanga/", "wait": 3500}
+{"id": "y02", "action": "eval", "js": "async()=>{const out={url:location.href,title:document.title};try{const me=await (await fetch(\"/api/me.json\",{credentials:\"include\",headers:{\"Accept\":\"application/json\",\"X-Requested-With\":\"XMLHttpRequest\"}})).json();out.user=me.data&&me.data.name;out.mh=String(me.data&&me.data.modhash||\"\").length;}catch(e){out.err=String(e)}out.hasCaptcha=!!document.querySelector(\".g-recaptcha\");return out}"}
