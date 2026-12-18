@@ -1,1 +1,1 @@
-{"id": "w03", "action": "eval", "js": "()=>{const c=document.cookie;return {url:location.href,cookie:c.slice(0,500),hasSession:c.includes(\"reddit_session\"),hasToken:c.includes(\"token_v2\"),ls:Object.keys(localStorage).slice(0,10)}}"}
+{"id": "w04", "action": "open", "url": "https://www.reddit.com/r/PinoyTraveller/", "wait": 4000}
