@@ -1,7 +1,9 @@
-# id: jtest1
-# ran: 2026-12-18 08:47:05  elapsed: 2s  host: GitHub Actions 1000000127
+# id: restartd2
+# ran: 2026-12-18 08:48:18  elapsed: 11s  host: GitHub Actions 1000000127
 
-https://old.reddit.com/api/me.json => ERR The remote server returned an error: (404) Not Found.
-https://old.reddit.com/r/Pampanga/about.json => ERR The remote server returned an error: (404) Not Found.
-https://www.reddit.com/r/Pampanga/about.json => ERR The remote server returned an error: (403) Forbidden.
-page => 200 loggedin=False len=341832
+CREATED: 380 0
+  alias(globals(), "camoucore.camoucat")
+boot start
+put_text ctl/evout.json
+boot done
+put_text ctl/evout.json
