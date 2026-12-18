@@ -1,80 +1,13 @@
 {
- "id": "z02",
+ "id": "z03",
  "ok": true,
  "result": {
-  "cookies": [
-   {
-    "name": "token_v2",
-    "domain": ".reddit.com",
-    "path": "/",
-    "expires": -1,
-    "httpOnly": true,
-    "secure": true,
-    "sameSite": "Lax",
-    "len": 1350
-   },
-   {
-    "name": "reddit_session",
-    "domain": ".reddit.com",
-    "path": "/",
-    "expires": -1,
-    "httpOnly": true,
-    "secure": true,
-    "sameSite": "Lax",
-    "len": 730
-   },
-   {
-    "name": "loid",
-    "domain": ".reddit.com",
-    "path": "/",
-    "expires": 1832143725.152,
-    "httpOnly": false,
-    "secure": true,
-    "sameSite": "None",
-    "len": 222
-   },
-   {
-    "name": "session_tracker",
-    "domain": ".reddit.com",
-    "path": "/",
-    "expires": 1797590924.152,
-    "httpOnly": false,
-    "secure": true,
-    "sameSite": "None",
-    "len": 222
-   },
-   {
-    "name": "csv",
-    "domain": ".reddit.com",
-    "path": "/",
-    "expires": 1832143725.152,
-    "httpOnly": false,
-    "secure": true,
-    "sameSite": "None",
-    "len": 1
-   },
-   {
-    "name": "edgebucket",
-    "domain": ".reddit.com",
-    "path": "/",
-    "expires": 1832143725.152,
-    "httpOnly": false,
-    "secure": true,
-    "sameSite": "None",
-    "len": 18
-   },
-   {
-    "name": "pc",
-    "domain": ".reddit.com",
-    "path": "/",
-    "expires": 1829119725,
-    "httpOnly": false,
-    "secure": true,
-    "sameSite": "None",
-    "len": 2
-   }
-  ]
+  "eval": {
+   "title": "Pampanga",
+   "user": "wtfstillboolin",
+   "uh": 50
+  }
  },
  "error": null,
- "at": "2026-12-18 08:48:51"
+ "at": "2026-12-18 08:48:55"
 }
