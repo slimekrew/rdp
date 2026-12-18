@@ -1,28 +1,16 @@
 {
- "id": "x06",
+ "id": "y01",
  "ok": true,
  "result": {
-  "shot": "x06.png",
-  "url": "https://old.reddit.com/r/PinoyTraveller/submit",
-  "title": "PinoyTraveller: submit",
+  "url": "https://old.reddit.com/r/Pampanga/",
+  "title": "Pampanga",
   "recaptcha": {
    "resp": "",
    "cap": "",
-   "hb": true
+   "hb": false
   },
-  "frames": [
-   {
-    "name": "a-rknd5zvbjoil",
-    "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeTnxkTAAAAAN9QEuDZRpn90WwK"
-   },
-   {
-    "name": "c-rknd5zvbjoil",
-    "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=HzvUlBBhftrPtgXS-eyBM8Au&k=",
-    "text": "",
-    "tiles": []
-   }
-  ]
+  "frames": []
  },
  "error": null,
- "at": "2026-12-18 08:42:47"
+ "at": "2026-12-18 08:44:29"
 }
