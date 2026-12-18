@@ -1,1 +1,1 @@
-{"id": "w02", "action": "eval", "js": "async()=>{try{const r=await fetch(\"/api/me.json\",{credentials:\"include\",headers:{\"Accept\":\"application/json\",\"X-Requested-With\":\"XMLHttpRequest\"}});const t=await r.text();return {s:r.status,t:t.slice(0,300),title:document.title};}catch(e){return {err:String(e)}}}"}
+{"id": "w03", "action": "eval", "js": "()=>{const c=document.cookie;return {url:location.href,cookie:c.slice(0,500),hasSession:c.includes(\"reddit_session\"),hasToken:c.includes(\"token_v2\"),ls:Object.keys(localStorage).slice(0,10)}}"}
