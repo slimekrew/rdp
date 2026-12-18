@@ -1,5 +1,5 @@
-# id: evcb0003
-# ran: 2026-12-18 07:31:08  elapsed: 11s  host: GitHub Actions 1000000126
+# id: evcb0004
+# ran: 2026-12-18 07:32:10  elapsed: 9s  host: GitHub Actions 1000000126
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -12,16 +12,37 @@ At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:28 char:1
-+ & $py -u C:\shots\evcb_probe2.py 2>&1
+At D:\a\_temp\order.ps1:51 char:1
++ & $py -u C:\shots\evcb_probe3.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-URL: https://old.reddit.com/r/Philippines/ TITLE: Philippines - all about the Philippines
-BODY: jump to content | GET NEW REDDIT | MY SUBREDDITS | HOMEPOPULARALLUSERS | reddit.com� | Philippines | HOTNEWTOPWIKI | WTFSTILLBOOLIN�(1)messagesnotificationschat messagespreferenceslogout | SUBMIT A NEW LINK | SUBMIT A 
-COOKIES: [('token_v2', 'eyJhbGciOiJSUzI1NiIs'), ('reddit_session', 'eyJhbGciOiJSUzI1NiIs'), ('loid', '000000002h0rngzmz9.2'), ('session_tracker', 'jclnhogoorbkndclal.0'), ('csv', '2'), ('edgebucket', 'oItEaylswbBlJvqpny'), ('pc', 'z3')]
-REDDITCFG: {'modhash': None, 'user': None, 'csrf': '57h1st2ur390ad2a1b8285ef823dccb45f76b136e8779ee350'}
-ME: {'s': 200, 'mh': 'rh244b4yfrdd7397ce20df8ed6bea98f8cdbbb3b83689a1fc7', 't': '{"loid": "000000002h0rngzmz9", "loid_created": 1782120688129, "kind": "t2", "data": {"is_employee": false, "has_visited_new_profile": false, "is_friend": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "pref_s'}
-HTML_UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0
+Traceback (most recent call last):
+  File "C:\shots\evcb_probe3.py", line 17, in <module>
+    r=p.evaluate("""async()=>{
+      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\sync_api\_generated.py", line 9385, 
+in evaluate
+    self._sync(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_sync_base.py", line 115, in 
+_sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_page.py", line 472, in 
+evaluate
+    return await self._main_frame.evaluate(expression, arg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_frame.py", line 345, in 
+evaluate
+    await self._channel.send(
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 76, in 
+send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\playwright\_impl\_connection.py", line 632, in 
+wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.evaluate: arguments is not defined
+@debugger eval code line 311 > eval:4:17
