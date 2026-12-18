@@ -1,49 +1,29 @@
-# id: evcb0001
-# ran: 2026-12-18 07:27:48  elapsed: 80s  host: GitHub Actions 1000000126
+# id: evcb0002
+# ran: 2026-12-18 07:29:34  elapsed: 12s  host: GitHub Actions 1000000126
 
-PY: C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
-
-Name       Length
-----       ------
-reddit.txt   2107
-proof1.jpg 255994
-proof2.jpg 228327
-== install camoufox ==
-Name: camoufox
-Version: 0.5.11
-Summary: Camoufox is now Camoucat: install camoucat instead
-Home-page: https://camoufox.com/python
-== fetch browser ==
-
-Camoucat v159.0-beta.48 installed.
-Path: 
-C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
-9.0-beta.48-680adb4f
-  Downloading GeoIP AIO by daijro ------------- 54.3/54.3 MB 174.0 MB/s 0:00:00
-  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
-powershell.exe : Downloading fpgen model model-2/2026: 
+powershell.exe : python.exe : 
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
 At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Downloading fpgen model model-2/2026: :String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (python.exe : C:...__init__.py:6: :String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
-== smoke ==
-python.exe : C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:30 char:1
-+ & $py -u C:\shots\camo_smoke.py 2>&1
+At D:\a\_temp\order.ps1:48 char:1
++ & $py -u C:\shots\evcb_probe.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
+URL: https://www.reddit.com/r/Philippines/
+TITLE: Philippines - all about the Philippines
+BODY: Skip to main content | Philippines - all about the Philippines | Advertise on Reddit |   | Open chat | Create post | Open inbox | Expand user menu | r/Philippines | Create Post | Community highlights | Joint Statement of Filipino Reddit Moderators on the Conviction of Vice President Sara Duterte | [HUB] Weekly Help Thread, Random Discussion, Events This Month, +more | [Mega
+COOKIES: ['token_v2', 'reddit_session', 'loid', 'csrf_token', 'csv', 'edgebucket', '_gcl_au', 'ads_cookie', 'reddit_translation_status', 'reddit_chat_view', 'g_state', 'reddit_supported_media_codecs', 'session_tracker']
 UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0
-TITLE:  URL: https://www.reddit.com/
-COOKIES: ['edgebucket']
-ME: {'s': 403, 't': '<body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6rem;--rem90:5.625rem;--rem88:5.5rem;--rem64:4rem;--rem56:3.5rem;--rem48:3rem;--rem40:2.5rem;--rem36:2.25rem;--rem32:2rem;--rem28:1.75rem;--rem26:1.625rem;--rem24:1.5rem;--rem22:1.375rem;--rem20:1.25rem;--rem18:1.125rem;--rem16:1rem;--rem15:0.9375rem;--rem14:0.87'}
-
-
+ME_INPAGE: {'s': 200, 't': '{"loid": "000000002h0rngzmz9", "loid_created": 1782120688129, "kind": "t2", "data": {"is_employee": false, "has_visited_new_profile": false, "is_friend": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "pref_show_trending": true, "subreddit": {"default_set": true, "banner_img": "", "allowed_media_in_comments": [], "user_is_banned": false, "free_form_reports": true, "community_icon": null, "show_media": true, "description": "", "user_is_muted": null, "disp'}
+GLOBALS: {'modhash': None, 'hasReddit': False, 'ls': ['media-codec-cookie-recalc-version', 'loggedInUserId', '_gcl_ls', 'loggedInState', '_grecaptcha', 'achievements-store', 'chat:access-token']}
+TEST_SUBMIT: {'s': 403, 't': '{"message": "Forbidden", "error": 403}'}
