@@ -1,16 +1,15 @@
 {
- "id": "y01",
+ "id": "y02",
  "ok": true,
  "result": {
-  "url": "https://old.reddit.com/r/Pampanga/",
-  "title": "Pampanga",
-  "recaptcha": {
-   "resp": "",
-   "cap": "",
-   "hb": false
-  },
-  "frames": []
+  "eval": {
+   "url": "https://old.reddit.com/r/Pampanga/",
+   "title": "Pampanga",
+   "user": "wtfstillboolin",
+   "mh": 50,
+   "hasCaptcha": false
+  }
  },
  "error": null,
- "at": "2026-12-18 08:44:29"
+ "at": "2026-12-18 08:44:36"
 }
