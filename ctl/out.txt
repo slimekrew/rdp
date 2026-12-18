@@ -1,5 +1,5 @@
-# id: evcb0010
-# ran: 2026-12-18 07:40:18  elapsed: 8s  host: GitHub Actions 1000000126
+# id: evcb0011
+# ran: 2026-12-18 07:42:16  elapsed: 13s  host: GitHub Actions 1000000126
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -12,11 +12,19 @@ At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:31 char:1
-+ & $py -u C:\shots\evcb_probe8.py 2>&1
+At D:\a\_temp\order.ps1:27 char:1
++ & $py -u C:\shots\evcb_probe9.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-OAUTH_CORS: {"me": {"err": "TypeError: NetworkError when attempting to fetch resource."}, "needs": {"err": "TypeError: NetworkError when attempting to fetch resource."}}
+URL: https://www.reddit.com/user/wtfstillboolin/submit/ TITLE: Submit to u/wtfstillboolin
+BODY: Skip to main content | Submit to u/wtfstillboolin | Advertise on Reddit |   | Open chat | Create | Create post | Open inbox | Expand user menu |   | Body text (optional) |  |  |  |  | Skip to community selector | Reddit Rules | Privacy Policy | User Agreement | Your Privacy Choices | Accessibility | � | Reddit, Inc. � 2026. All rights reserved. | Expand Navigation
+FIELDS: {'inputs': [['INPUT', 'q', 'Search in \u2068u/wtfstillboolin\u2069', None, 'text'], ['INPUT', 'subredditId', '', None, 'hidden'], ['INPUT', 'subredditName', '', None, 'hidden'], ['INPUT', 'prefixedName', '', None, 'hidden'], ['INPUT', 'recaptchaToken', '', None, 'hidden'], ['INPUT', 'type', '', None, 'hidden']], 'btns': ['Open menu', 'Open chat', 'Expand user menu', 'Dismiss link form', 'Switch to Markdown', 'Expand Navigation', 'Collapse Navigation']}
+URL: https://www.reddit.com/user/wtfstillboolin/submit/ TITLE: Submit to u/wtfstillboolin
+BODY: Skip to main content | Submit to u/wtfstillboolin | Advertise on Reddit |   | Open chat | Create | Create post | Open inbox | Expand user menu |   | Body text (optional) |  |  |  |  | Skip to community selector | Reddit Rules | Privacy Policy | User Agreement | Your Privacy Choices | Accessibility | � | Reddit, Inc. � 2026. All rights reserved. | Expand Navigation
+FIELDS: {'inputs': [['INPUT', 'q', 'Search in \u2068u/wtfstillboolin\u2069', None, 'text'], ['INPUT', 'subredditId', '', None, 'hidden'], ['INPUT', 'subredditName', '', None, 'hidden'], ['INPUT', 'prefixedName', '', None, 'hidden'], ['INPUT', 'recaptchaToken', '', None, 'hidden'], ['INPUT', 'type', '', None, 'hidden'], ['TEXTAREA', 'g-recaptcha-response', '', None, 'textarea']], 'btns': ['Open menu', 'Open chat', 'Expand user menu', 'Dismiss link form', 'Switch to Markdown', 'Expand Navigation', 'Collapse Navigation']}
+URL: https://www.reddit.com/profile/wtfstillboolin/ TITLE: Reddit - The heart of the internet
+BODY: Skip to main content | Page not found |  | Explore Reddit Communities
+FIELDS: {'inputs': [['TEXTAREA', 'g-recaptcha-response', '', None, 'textarea']], 'btns': []}
