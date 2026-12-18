@@ -1,17 +1,16 @@
 {
- "id": "y05",
+ "id": "y06",
  "ok": true,
  "result": {
-  "shot": "y05.png",
-  "url": "https://old.reddit.com/r/Pampanga/",
-  "title": "Pampanga",
-  "recaptcha": {
-   "resp": "",
-   "cap": "",
-   "hb": false
-  },
-  "frames": []
+  "eval": {
+   "s": 200,
+   "j": {
+    "raw": "\n    <!DOCTYPE html>\n    <html lang=\"en-US\" class=\"theme-beta\" dir=\"ltr\" device=\"desktop\" data-prefer-navigation-polyfill>\n      <head prefix=\"og: https://ogp.me/ns#\">\n        <title>Welcome to Reddit</title>\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black\">\n    <meta name=\"msapplication-navbutton-color\" content=\"#0000"
+   },
+   "mhLen": 50,
+   "ct": "text/html; charset=utf-8"
+  }
  },
  "error": null,
- "at": "2026-12-18 08:45:06"
+ "at": "2026-12-18 08:45:38"
 }
