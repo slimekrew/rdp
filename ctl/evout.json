@@ -1,13 +1,13 @@
 {
- "id": "z03",
+ "id": "z04",
  "ok": true,
  "result": {
   "eval": {
-   "title": "Pampanga",
-   "user": "wtfstillboolin",
-   "uh": 50
+   "s": 200,
+   "ct": "application/json; charset=UTF-8",
+   "head": "{\"loid\": \"000000002h0rngzmz9\", \"loid_created\": 1782120688129, \"kind\": \"t2\", \"data\": {\"is_employee\": "
   }
  },
  "error": null,
- "at": "2026-12-18 08:48:55"
+ "at": "2026-12-18 08:49:12"
 }
