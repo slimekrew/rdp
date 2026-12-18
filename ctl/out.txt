@@ -1,40 +1,6 @@
-# id: evcb0016
-# ran: 2026-12-18 07:56:36  elapsed: 89s  host: GitHub Actions 1000000127
+# id: evcb0017
+# ran: 2026-12-18 08:14:26  elapsed: 10s  host: GitHub Actions 1000000127
 
-PY: C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
-
-Name       Length
-----       ------
-reddit.txt   2107
-proof1.jpg 255994
-proof2.jpg 228327
-== install camoufox ==
-Name: camoufox
-Version: 0.5.11
-Summary: Camoufox is now Camoucat: install camoucat instead
-9.0-beta.48-680adb4f
-  Downloading GeoIP AIO by daijro ------------- 54.3/54.3 MB 511.2 MB/s 0:00:00
-  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
-powershell.exe : Downloading fpgen model model-2/2026: 
-At D:\a\_temp\3e5099eb-0950-41d2-9329-26f92a60a09d.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Downloading fpgen model model-2/2026: :String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
-{
-    "REPO":  "slimekrew/rdp",
-    "GH_TOKEN":  "gh***.eyJhdWQiOiJhdXRobmQiLCJjdHgiOiJhRm9SMnZCeU9nRlFqZzloWTJJSWhPYzlBb2lvWTc2MlpYbmNNQzh0NkRlT1NqTnpQdmVfcGpJIiwiZXhwIjoxNzk3NTg0MDI3LCJpYXQiOjE3OTc1ODA0MjcsImlzcyI6ImdpdGh1YiIsImp0aSI6ImM0YWZiNzNhLTUwMjItNDg2Yi1iMWE1LTQ4ZDEzOTMwYmNhOSIsInZlciI6M30.mtNmTsLjM-wMM6nZU4NREUo0pAXmXg8gUGtQEaw_k0NKcUDOyVaCSRovxnlb0D1FzOaqVkmxXMP-V2IPOaArdQ"
-}
-CMDLINE: cmd.exe /c ""C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe" -u C:\shots\ev_daemon.py > C:\shots\ev_daemon.log 2>&1"
-CREATED: 2760 0
-                 
-== daemon log ==
+CREATED: 3896 0
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
-== daemon err ==
-C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
-  alias(globals(), "camoucore.camoucat")
-
-
