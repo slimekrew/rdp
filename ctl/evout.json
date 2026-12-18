@@ -1,7 +1,8 @@
 {
- "id": "p01",
+ "id": "p02",
  "ok": true,
  "result": {
+  "shot": "p02.png",
   "url": "https://old.reddit.com/r/PinoyTraveller/submit",
   "title": "PinoyTraveller: submit",
   "recaptcha": {
@@ -150,5 +151,5 @@
   ]
  },
  "error": null,
- "at": "2026-12-18 08:24:18"
+ "at": "2026-12-18 08:24:25"
 }
