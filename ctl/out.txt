@@ -1,5 +1,5 @@
-# id: evcb0005
-# ran: 2026-12-18 07:33:22  elapsed: 9s  host: GitHub Actions 1000000126
+# id: evcb0006
+# ran: 2026-12-18 07:34:40  elapsed: 14s  host: GitHub Actions 1000000126
 
 powershell.exe : python.exe : 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
@@ -12,12 +12,11 @@ At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
 `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
 now.
-At D:\a\_temp\order.ps1:50 char:1
-+ & $py -u C:\shots\evcb_probe3.py 2>&1
+At D:\a\_temp\order.ps1:42 char:1
++ & $py -u C:\shots\evcb_probe4.py 2>&1
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
   alias(globals(), "camoucore.camoucat")
-SUBMIT: {"s": 403, "mh": "76qlbsstereac8e9fa7d37981f41220dd8b247a3985d754f6c", "csrf": "", "uhEl": "s1qxyr1j4hacad55f945fad7a0389a5dea1519cd44160e2781", "data": {"message": "Forbidden", "error": 403}} {"message": "Forbidden", "error": 403}
-NAME: None
+RESULT: {"mhMe": "1j56xyq6r9d497e73e9293d9d4352e0918d2a5350ef49fd296", "uhEl": "yex27bew49fffe6bcd7351356559f2b28bc9d78ed2624272f0", "out": [{"n": "cookie+uhEl", "s": 200, "tx": "{\"json\": {\"errors\": [[\"BAD_CAPTCHA\", \"That was a tricky one. Why don't you try that again.\", \"captcha\"]]}}"}, {"n": "cookie+me", "s": 200, "tx": "{\"json\": {\"errors\": [[\"BAD_CAPTCHA\", \"That was a tricky one. Why don't you try that again.\", \"captcha\"]]}}"}, {"n": "auth+uhEl", "s": 403, "tx": "{\"message\": \"Forbidden\", \"error\": 403}"}, {"n": "auth+nohdr", "s": 403, "tx": "{\"message\": \"Forbidden\", \"error\": 403}"}]}
