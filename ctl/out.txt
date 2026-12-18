@@ -1,16 +1,22 @@
-# id: warp03
-# ran: 2026-12-18 08:34:58  elapsed: 12s  host: GitHub Actions 1000000127
+# id: warp05
+# ran: 2026-12-18 08:38:24  elapsed: 1s  host: GitHub Actions 1000000127
 
-magic: D0-CF-11-E0-A1-B1-1A-E1
-Valid
-== install ==
-msiexec exit: 0
-
-warp-cli 2026.9.4083.0
-Build date: 2026-12-01 5:56:07.0 +00:00:00
-Name            Status
-----            ------
-CloudflareWARP Running
-True
-
-
+== status ==
+Status update: Connected
+Network: healthy
+== registration ==
+Account type: Free
+ID: aff90e5b-2ee4-4c71-97f9-0556fdaa1ff4
+Device ID: aff90e5b-2ee4-4c71-97f9-0556fdaa1ff4
+Public key: 3059301306072a8648ce3d020106082a8648ce3d030107034200048e8676f27d104f4f6b00442e8c43f8218c1a7ddf1efeab27a0f94965e3eb5401a662f99f86fdd7172575f05eeff9afaedfe91ab7b597dc8f0704d6e19c1156d0
+Account ID: dea071ada8c94c3b8f642b60b4a96029
+License: P1Jpc859-6N9i2k8r-6hR590Io
+== ip ==
+104.28.233.161
+ip=104.28.233.161
+colo=SEA
+loc=US
+warp=on
+== reddit ==
+status=200 len=341890 blocked=False
+== warp log tail ==
