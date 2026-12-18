@@ -1,6 +1,12 @@
-# id: evcb0017
-# ran: 2026-12-18 08:14:26  elapsed: 10s  host: GitHub Actions 1000000127
+# id: evcb0018
+# ran: 2026-12-18 08:16:20  elapsed: 0s  host: GitHub Actions 1000000127
 
-CREATED: 3896 0
+
+ProcessId CommandLine                                                                          
+--------- -----------                                                                          
+     7024 "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"  -u C:\shots\ev_daemon.py 
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
+                                                                                               
+
+
