@@ -1,4 +1,4 @@
-# id: evcb0003
+# id: evcb0004
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
@@ -17,13 +17,36 @@ with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=
     ctx.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in COOK.items()])
     p=ctx.new_page()
     p.goto("https://old.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(3000)
-    print("URL:",p.url,"TITLE:",p.title(), flush=True)
-    print("BODY:", p.inner_text("body")[:200].replace("\n"," | "), flush=True)
-    print("COOKIES:", [(c["name"],c["value"][:20]) for c in ctx.cookies("https://old.reddit.com")], flush=True)
-    print("REDDITCFG:", p.evaluate("()=>({modhash: window.reddit?.config?.modhash, user: window.reddit?.config?.loggedInUser, csrf: document.querySelector('input[name=uh]')?.value})"), flush=True)
-    print("ME:", p.evaluate("""async()=>{const r=await fetch('/api/me.json',{credentials:'include',headers:{'Accept':'application/json'}});const t=await r.text();let mh=null;try{mh=JSON.parse(t).data.modhash}catch(e){};return {s:r.status,mh: mh, t:t.slice(0,250)}}"""), flush=True)
-    print("HTML_UA:", p.evaluate("navigator.userAgent"), flush=True)
+    p.wait_for_timeout(2500)
+    r=p.evaluate("""async()=>{
+      const me=await (await fetch('/api/me.json',{credentials:'include',headers:{'Accept':'application/json'}})).json();
+      const mh=me.data.modhash;
+      const tok=arguments[0];
+      const csrf=document.cookie.split('; ').find(x=>x.startsWith('csrf_token='))?.split('=')[1]||'';
+      const uhEl=document.querySelector('input[name=uh]')?.value||'';
+      const h={
+        'Accept':'application/json, text/javascript, */*; q=0.01',
+        'Accept-Language':'en-US,en;q=0.9',
+        'Authorization':'Bearer '+tok,
+        'Content-Type':'application/x-www-form-urlencoded; charset=UTF-8',
+        'Origin':'https://old.reddit.com',
+        'Referer':'https://old.reddit.com/r/Philippines/',
+        'X-Requested-With':'XMLHttpRequest',
+        'X-Modhash':mh,
+        'X-CSRFToken':csrf,
+      };
+      const body=new URLSearchParams({api_type:'json',kind:'self',sr:'u_wtfstillboolin',title:'camoufox probe delete me',text:'probe'}).toString();
+      const r=await fetch('https://old.reddit.com/api/submit',{method:'POST',credentials:'include',headers:h,body});
+      const t=await r.text();
+      let d=null; try{d=JSON.parse(t)}catch(e){}
+      return {s:r.status,t:t.slice(0,800),mh,csrf,uhEl,data:d};
+    }""", COOK['token_v2'])
+    print("SUBMIT:", json.dumps({k:v for k,v in r.items() if k!='t'}), r.get('t'), flush=True)
+    name=(((r.get('data') or {}).get('json') or {}).get('data') or {}).get('name')
+    print("NAME:", name, flush=True)
+    if name:
+        d=p.evaluate("""async(args)=>{const [name,tok]=args;const me=await (await fetch('/api/me.json',{credentials:'include'})).json();const mh=me.data.modhash;const h={'Accept':'application/json','Authorization':'Bearer '+tok,'Content-Type':'application/x-www-form-urlencoded','Origin':'https://old.reddit.com','Referer':'https://old.reddit.com/r/Philippines/','X-Modhash':mh,'X-Requested-With':'XMLHttpRequest'};const r=await fetch('/api/del',{method:'POST',credentials:'include',headers:h,body:'id='+name+'&uh='+mh});return {s:r.status,t:(await r.text()).slice(0,200)}}""",[name,COOK['token_v2']])
+        print("DEL:", d, flush=True)
 '@
-[IO.File]::WriteAllText('C:\shots\evcb_probe2.py', $code)
-& $py -u C:\shots\evcb_probe2.py 2>&1
+[IO.File]::WriteAllText('C:\shots\evcb_probe3.py', $code)
+& $py -u C:\shots\evcb_probe3.py 2>&1
