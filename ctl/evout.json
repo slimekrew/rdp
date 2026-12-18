@@ -1,9 +1,7 @@
 {
- "id": "w08",
- "ok": true,
- "result": {
-  "closed": true
- },
- "error": null,
- "at": "2026-12-18 08:40:55"
+ "id": "w09",
+ "ok": false,
+ "result": null,
+ "error": "Error: It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.\n fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, disable_coop=True, i_know_what_im_doing=True).__enter__()\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\sync_api.py\", line 24, in __enter__\n    super().__enter__()\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\sync_api\\_context_manager.py\", line 47, in __enter__\n    raise Error(\nplaywright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.\n",
+ "at": "2026-12-18 08:41:01"
 }
