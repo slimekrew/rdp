@@ -1,15 +1,17 @@
 {
- "id": "y04",
+ "id": "y05",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://old.reddit.com/r/Pampanga/",
-   "title": "Pampanga",
-   "s": 404,
-   "ct": "text/plain; charset=utf-8",
-   "head": "Not Found"
-  }
+  "shot": "y05.png",
+  "url": "https://old.reddit.com/r/Pampanga/",
+  "title": "Pampanga",
+  "recaptcha": {
+   "resp": "",
+   "cap": "",
+   "hb": false
+  },
+  "frames": []
  },
  "error": null,
- "at": "2026-12-18 08:45:01"
+ "at": "2026-12-18 08:45:06"
 }
