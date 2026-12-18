@@ -1,17 +1,15 @@
-# id: warp02
+# id: warp03
 $ErrorActionPreference = "Continue"
-$urls = @(
-  "https://1111-releases.cloudflareclient.com/win/Cloudflare_WARP_Release-x64.msi",
-  "https://downloads.cloudflareclient.com/v1/download/windows/ga",
-  "https://1111-releases.cloudflareclient.com/win/latest.yml"
-)
-foreach ($u in $urls) {
-  try {
-    $out = "C:\shots\warpdl_" + [IO.Path]::GetFileName(($u -split '\?')[0])
-    Invoke-WebRequest -Uri $u -OutFile $out -UseBasicParsing -TimeoutSec 60 -MaximumRedirection 10
-    $f = Get-Item $out
-    "OK $u -> $($f.Name) $($f.Length) bytes"
-    if ($f.Length -gt 1000000) { break }
-  } catch { "ERR $u : $($_.Exception.Message)" }
-}
-Get-ChildItem C:\shots\warpdl_* -ErrorAction SilentlyContinue | Select Name, Length
+$f = "C:\shots\warpdl_ga"
+$b = [IO.File]::ReadAllBytes($f)[0..7]
+"magic: $([BitConverter]::ToString($b))"
+(Get-AuthenticodeSignature $f).Status
+Copy-Item $f "C:\shots\Cloudflare_WARP_Release-x64.msi" -Force
+"== install =="
+$p = Start-Process msiexec.exe -ArgumentList '/i C:\shots\Cloudflare_WARP_Release-x64.msi /qn /norestart ACCEPT_EULA=1' -Wait -PassThru
+"msiexec exit: $($p.ExitCode)"
+Start-Sleep -Seconds 5
+Get-Service -Name "CloudflareWARP","warp-svc" -ErrorAction SilentlyContinue | Select Name, Status
+$cli = "C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe"
+Test-Path $cli
+if (Test-Path $cli) { & $cli --version 2>&1 }
