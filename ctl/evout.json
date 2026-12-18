@@ -1,0 +1,10 @@
+{
+ "id": "boot",
+ "ok": true,
+ "result": {
+  "msg": "daemon up",
+  "repo": "slimekrew/rdp"
+ },
+ "error": null,
+ "at": "2026-12-18 07:49:11"
+}
