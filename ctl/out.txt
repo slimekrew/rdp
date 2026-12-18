@@ -1,6 +1,9 @@
-# id: who01
-# ran: 2026-12-18 08:39:37  elapsed: 1s  host: GitHub Actions 1000000127
+# id: restartd1
+# ran: 2026-12-18 08:41:43  elapsed: 11s  host: GitHub Actions 1000000127
 
-keys: reddit_session,token_v2 lens: reddit_session=730 token_v2=1350
-oauth status=200 body={"is_employee": false, "seen_layout_switch": false, "has_visited_new_profile": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "seen_redesign_modal": false, "pref_show_trending": true, "subreddit": {"default_set": true, "user_is_contributor": false, "banner_i
-cookie err: The remote server returned an error: (403) Forbidden.
+CREATED: 8040 0
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+boot start
+put_text ctl/evout.json
+boot done
