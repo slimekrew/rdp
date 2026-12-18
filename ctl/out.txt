@@ -1,22 +1,6 @@
-# id: warp05
-# ran: 2026-12-18 08:38:24  elapsed: 1s  host: GitHub Actions 1000000127
+# id: who01
+# ran: 2026-12-18 08:39:37  elapsed: 1s  host: GitHub Actions 1000000127
 
-== status ==
-Status update: Connected
-Network: healthy
-== registration ==
-Account type: Free
-ID: aff90e5b-2ee4-4c71-97f9-0556fdaa1ff4
-Device ID: aff90e5b-2ee4-4c71-97f9-0556fdaa1ff4
-Public key: 3059301306072a8648ce3d020106082a8648ce3d030107034200048e8676f27d104f4f6b00442e8c43f8218c1a7ddf1efeab27a0f94965e3eb5401a662f99f86fdd7172575f05eeff9afaedfe91ab7b597dc8f0704d6e19c1156d0
-Account ID: dea071ada8c94c3b8f642b60b4a96029
-License: P1Jpc859-6N9i2k8r-6hR590Io
-== ip ==
-104.28.233.161
-ip=104.28.233.161
-colo=SEA
-loc=US
-warp=on
-== reddit ==
-status=200 len=341890 blocked=False
-== warp log tail ==
+keys: reddit_session,token_v2 lens: reddit_session=730 token_v2=1350
+oauth status=200 body={"is_employee": false, "seen_layout_switch": false, "has_visited_new_profile": false, "pref_no_profanity": false, "has_external_account": false, "pref_geopopular": "", "seen_redesign_modal": false, "pref_show_trending": true, "subreddit": {"default_set": true, "user_is_contributor": false, "banner_i
+cookie err: The remote server returned an error: (403) Forbidden.
