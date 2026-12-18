@@ -1,16 +1,23 @@
 {
- "id": "y06",
+ "id": "y07",
  "ok": true,
  "result": {
   "eval": {
-   "s": 200,
-   "j": {
-    "raw": "\n    <!DOCTYPE html>\n    <html lang=\"en-US\" class=\"theme-beta\" dir=\"ltr\" device=\"desktop\" data-prefer-navigation-polyfill>\n      <head prefix=\"og: https://ogp.me/ns#\">\n        <title>Welcome to Reddit</title>\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n    <meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n    <meta name=\"apple-mobile-web-app-status-bar-style\" content=\"black\">\n    <meta name=\"msapplication-navbutton-color\" content=\"#0000"
-   },
-   "mhLen": 50,
-   "ct": "text/html; charset=utf-8"
+   "url": "https://old.reddit.com/r/Pampanga/",
+   "title": "Pampanga",
+   "userLink": "wtfstillboolin",
+   "meS": 404,
+   "meCt": "text/plain; charset=utf-8",
+   "meHead": "Not Found",
+   "submit": {
+    "s": 0,
+    "type": "opaqueredirect",
+    "url": "https://old.reddit.com/api/submit",
+    "loc": null,
+    "ct": null
+   }
   }
  },
  "error": null,
- "at": "2026-12-18 08:45:38"
+ "at": "2026-12-18 08:46:13"
 }
