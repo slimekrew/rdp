@@ -1,4 +1,4 @@
-# id: evcb0009
+# id: evcb0010
 $ErrorActionPreference = "Continue"
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
@@ -16,32 +16,17 @@ with Camoufox(headless=True, os="windows", locale="en-US", humanize=True, geoip=
     ctx=b.new_context()
     ctx.add_cookies([{"name":k,"value":v,"domain":".reddit.com","path":"/","secure":True,"httpOnly":True,"sameSite":"Lax"} for k,v in COOK.items()])
     p=ctx.new_page()
-    p.goto("https://old.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(2000)
-    res=p.evaluate("""async()=>{
+    p.goto("https://www.reddit.com/r/Philippines/", wait_until="domcontentloaded", timeout=90000)
+    p.wait_for_timeout(2500)
+    r=p.evaluate("""async(tok)=>{
+      const ua=navigator.userAgent;
+      const h={'Accept':'application/json, text/plain, */*','Accept-Language':'en-US,en;q=0.9','Authorization':'Bearer '+tok,'Origin':'https://www.reddit.com','Referer':'https://www.reddit.com/r/Philippines/'};
       const out={};
-      const tests=[
-        ['needs','GET','https://old.reddit.com/api/needs_captcha.json',null,null],
-        ['needs_post','POST','https://old.reddit.com/api/needs_captcha.json','', 'application/x-www-form-urlencoded'],
-        ['newjson','GET','https://old.reddit.com/api/new_captcha.json',null,null],
-        ['newpost','POST','https://old.reddit.com/api/new_captcha','api_type=json','application/x-www-form-urlencoded'],
-        ['newpostjson','POST','https://old.reddit.com/api/new_captcha.json','api_type=json','application/x-www-form-urlencoded'],
-        ['captcha_html','GET','https://old.reddit.com/captcha/','',null],
-      ];
-      for(const [name,method,url,body,ct] of tests){
-        try{const h={};if(ct)h['Content-Type']=ct;const r=await fetch(url,{method,credentials:'include',headers:h,body:body===null?undefined:body});const text=await r.text();const c=r.headers.get('content-type')||'';out[name]={s:r.status,ct:c,len:text.length,t:text.slice(0,400)};}catch(e){out[name]={err:String(e)}}
-      }
+      try{const r=await fetch('https://oauth.reddit.com/api/me',{credentials:'include',headers:h}); out.me={s:r.status,t:(await r.text()).slice(0,200)};}catch(e){out.me={err:String(e)}}
+      try{const r=await fetch('https://oauth.reddit.com/api/needs_captcha',{credentials:'include',headers:h}); out.needs={s:r.status,t:(await r.text()).slice(0,100)};}catch(e){out.needs={err:String(e)}}
       return out;
-    }""")
-    print("CAPS:", json.dumps(res)[:4000], flush=True)
-    # grep submit page html for captcha
-    p.goto("https://old.reddit.com/r/Philippines/submit", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(1500)
-    src=p.content()
-    idx=src.find('captcha')
-    print("HAS_CAPTCHA_HTML:", idx, src[max(0,idx-200):idx+500] if idx>=0 else '', flush=True)
-    scripts=p.evaluate("()=>[...document.scripts].map(s=>s.src).filter(Boolean).slice(0,15)")
-    print("SCRIPTS:", scripts, flush=True)
+    }""", COOK['token_v2'])
+    print("OAUTH_CORS:", json.dumps(r)[:1500], flush=True)
 '@
-[IO.File]::WriteAllText('C:\shots\evcb_probe7.py', $code)
-& $py -u C:\shots\evcb_probe7.py 2>&1
+[IO.File]::WriteAllText('C:\shots\evcb_probe8.py', $code)
+& $py -u C:\shots\evcb_probe8.py 2>&1
