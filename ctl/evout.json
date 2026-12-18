@@ -1,7 +1,8 @@
 {
- "id": "r01",
+ "id": "r02",
  "ok": true,
  "result": {
+  "shot": "r02.png",
   "url": "https://old.reddit.com/r/PinoyTraveller/",
   "title": "Blocked",
   "recaptcha": {
@@ -12,5 +13,5 @@
   "frames": []
  },
  "error": null,
- "at": "2026-12-18 08:31:00"
+ "at": "2026-12-18 08:31:05"
 }
