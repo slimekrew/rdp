@@ -1,10 +1,7 @@
 {
- "id": "boot",
- "ok": true,
- "result": {
-  "msg": "daemon up",
-  "repo": "slimekrew/rdp"
- },
- "error": null,
- "at": "2026-12-18 07:49:11"
+ "id": "c01",
+ "ok": false,
+ "result": null,
+ "error": "UnboundLocalError: cannot access local variable 'browser' where it is not associated with a value\nTraceback (most recent call last):\n  File \"C:\\shots\\ev_daemon.py\", line 211, in <module>\n    res=do_action(cmd)\n        ^^^^^^^^^^^^^^\n  File \"C:\\shots\\ev_daemon.py\", line 107, in do_action\n    if browser is None:\n       ^^^^^^^\nUnboundLocalError: cannot access local variable 'browser' where it is not associated with a value\n",
+ "at": "2026-12-18 07:51:11"
 }
