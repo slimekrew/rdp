@@ -1,12 +1,10 @@
-# id: evcb0018
-# ran: 2026-12-18 08:16:20  elapsed: 0s  host: GitHub Actions 1000000127
+# id: evcb0019
+# ran: 2026-12-18 08:17:54  elapsed: 0s  host: GitHub Actions 1000000127
 
-
-ProcessId CommandLine                                                                          
---------- -----------                                                                          
-     7024 "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"  -u C:\shots\ev_daemon.py 
+{
+    "REPO":  "slimekrew/rdp",
+    "GH_TOKEN":  "gh***.eyJhdWQiOiJhdXRobmQiLCJjdHgiOiJhRm9SMnZCeU9nRlFqZzloWTJJSWhPYzlBb2lvWTc2MlpYbmNNQzh0NkRlT1NqTnpQdmVfcGpJIiwiZXhwIjoxNzk3NTg0MDI3LCJpYXQiOjE3OTc1ODA0MjcsImlzcyI6ImdpdGh1YiIsImp0aSI6ImM0YWZiNzNhLTUwMjItNDg2Yi1iMWE1LTQ4ZDEzOTMwYmNhOSIsInZlciI6M30.mtNmTsLjM-wMM6nZU4NREUo0pAXmXg8gUGtQEaw_k0NKcUDOyVaCSRovxnlb0D1FzOaqVkmxXMP-V2IPOaArdQ"
+}
+token len: 377 prefix: ghs_ repo: slimekrew/rdp
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
-                                                                                               
-
-
