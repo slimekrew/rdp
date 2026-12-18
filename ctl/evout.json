@@ -1,10 +1,16 @@
 {
- "id": "boot",
+ "id": "w11",
  "ok": true,
  "result": {
-  "msg": "daemon up v2",
-  "repo": "slimekrew/rdp"
+  "url": "https://old.reddit.com/r/PinoyTraveller/",
+  "title": "PinoyTraveller",
+  "recaptcha": {
+   "resp": "",
+   "cap": "",
+   "hb": false
+  },
+  "frames": []
  },
  "error": null,
- "at": "2026-12-18 08:41:34"
+ "at": "2026-12-18 08:41:45"
 }
