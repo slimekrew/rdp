@@ -1,8 +1,7 @@
 {
- "id": "c06",
+ "id": "c07",
  "ok": true,
  "result": {
-  "shot": "ev_chal2.png",
   "url": "https://old.reddit.com/r/Philippines/submit",
   "title": "Philippines: submit",
   "recaptcha": {
@@ -151,5 +150,5 @@
   ]
  },
  "error": null,
- "at": "2026-12-18 08:03:56"
+ "at": "2026-12-18 08:06:16"
 }
