@@ -1,9 +1,9 @@
 # id: rdt0039
-# ran: 2026-12-17 23:37:35  elapsed: 7s  host: GitHub Actions 1000000124
+# ran: 2026-12-18 05:12:43  elapsed: 7s  host: GitHub Actions 1000000126
 
 powershell.exe : & : The term 'C:\\Program Files\\Cloudflare\\Cloudflare WARP\\warp-cli.exe' is not recognized as the 
 name of a cmdlet, 
-At D:\a\_temp\18b81e0d-f2a8-40cf-960d-f8d438b28d09.ps1:61 char:17
+At D:\a\_temp\5315f1b2-017f-4340-9981-009ca068be5a.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (& : The term 'C...e of a cmdlet, :String) [], RemoteException
@@ -27,7 +27,7 @@ At D:\a\_temp\order.ps1:6 char:3
     + FullyQualifiedErrorId : CommandNotFoundException
  
 
-ip=172.208.45.209
+ip=20.112.239.32
 loc=US
 warp=off
 
