@@ -1,23 +1,35 @@
 {
- "id": "y07",
+ "id": "y08",
  "ok": true,
  "result": {
   "eval": {
-   "url": "https://old.reddit.com/r/Pampanga/",
-   "title": "Pampanga",
-   "userLink": "wtfstillboolin",
-   "meS": 404,
-   "meCt": "text/plain; charset=utf-8",
-   "meHead": "Not Found",
-   "submit": {
-    "s": 0,
-    "type": "opaqueredirect",
-    "url": "https://old.reddit.com/api/submit",
-    "loc": null,
-    "ct": null
+   "/api/me.json": {
+    "s": 404,
+    "ct": "text/plain; charset=utf-8",
+    "head": "Not Found"
+   },
+   "/api/v1/me": {
+    "s": 404,
+    "ct": "text/plain; charset=utf-8",
+    "head": "Not Found"
+   },
+   "/api/me": {
+    "s": 404,
+    "ct": "text/plain; charset=utf-8",
+    "head": "Not Found"
+   },
+   "/r/Pampanga/about.json": {
+    "s": 404,
+    "ct": "text/plain; charset=utf-8",
+    "head": "Not Found"
+   },
+   "/api/me.json?raw_json=1": {
+    "s": 404,
+    "ct": "text/plain; charset=utf-8",
+    "head": "Not Found"
    }
   }
  },
  "error": null,
- "at": "2026-12-18 08:46:13"
+ "at": "2026-12-18 08:46:43"
 }
