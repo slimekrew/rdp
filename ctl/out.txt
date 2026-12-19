@@ -1,9 +1,9 @@
 # id: restartd2
-# ran: 2026-12-19 19:06:53  elapsed: 12s  host: GitHub Actions 1000000139
+# ran: 2026-12-19 23:00:23  elapsed: 12s  host: GitHub Actions 1000000141
 
 powershell.exe : Exception calling "WriteAllBytes" with "2" argument(s): "Could not find a part of the path 
 'C:\shots\ev_daemon.py'."
-At D:\a\_temp\e0546843-392a-4956-96fa-71b6e6c8f82b.ps1:61 char:17
+At D:\a\_temp\d55b2490-83db-4cf4-bd44-5b32ed6e7f00.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Exception calli...ev_daemon.py'.":String) [], RemoteException
@@ -15,4 +15,4 @@ At D:\a\_temp\order.ps1:5 char:1
     + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
     + FullyQualifiedErrorId : DirectoryNotFoundException
  
-CREATED: 6380 0
+CREATED: 7208 0
