@@ -1,8 +1,7 @@
 {
- "id": "p0c6a19",
+ "id": "p6da3b7",
  "ok": true,
  "result": {
-  "shot": "padala-register-1440.png",
   "url": "https://padala.kenstaana503.workers.dev/register",
   "title": "Create an account — Padala",
   "viewport": {
@@ -17,5 +16,5 @@
   }
  },
  "error": null,
- "at": "2026-12-21 16:54:34"
+ "at": "2026-12-21 16:54:46"
 }
