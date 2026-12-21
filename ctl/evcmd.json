@@ -1,6 +1,7 @@
 {
- "action": "fill",
- "selector": "form[action=\"?/broadcast\"] input[name=amount]",
- "text": "10000",
- "id": "pa1e558"
+ "action": "click",
+ "selector": "form[action=\"?/broadcast\"] button[type=submit]",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p5e8b90"
 }
