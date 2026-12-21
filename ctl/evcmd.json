@@ -1,6 +1,7 @@
 {
- "action": "fill",
- "selector": "#register-password",
- "text": "TestRider!2026",
- "id": "p3f1060"
+ "action": "click",
+ "selector": "button[type=submit]",
+ "wait": 3500,
+ "timeout": 15000,
+ "id": "p6c7f7b"
 }
