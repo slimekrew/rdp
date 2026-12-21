@@ -1,13 +1,9 @@
 {
- "id": "p9e8caa",
+ "id": "p5a0a63",
  "ok": true,
  "result": {
-  "eval": {
-   "bal": "AVAILABLE\n₱300",
-   "pend": "CASH-OUTS\n\n₱0\n\npaid out · 1 pending request\n\nRequest a cash-out\n\nBalan",
-   "hist": "PAYOUT HISTORY\n\nCash-out requests\n1 total\n\n₱200 · Maya\n\n0917 ••• 6543 · Rider Two\n\nDEC 21, 1:09 PM\n\nPENDING\n\nMONEY TRAIL\n\nLedger\nLAST 4 ENTRIES\nENTRY\tWHEN\tAMOUNT\n\n\nMaya cash-out · •••••••6543\n\nC"
-  }
+  "eval": true
  },
  "error": null,
- "at": "2026-12-21 18:09:29"
+ "at": "2026-12-21 18:09:33"
 }
