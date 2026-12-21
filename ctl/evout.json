@@ -1,21 +1,10 @@
 {
- "id": "p7a4f6b",
+ "id": "boot",
  "ok": true,
  "result": {
-  "shot": "padala-landing-1440.png",
-  "url": "about:blank",
-  "title": "",
-  "viewport": {
-   "width": 1280,
-   "height": 960
-  },
-  "scroll": {
-   "w": 1280,
-   "h": 8,
-   "iw": 1280,
-   "ih": 960
-  }
+  "msg": "daemon up v4 async",
+  "repo": "slimekrew/rdp"
  },
  "error": null,
- "at": "2026-12-21 16:44:59"
+ "at": "2026-12-21 16:45:46"
 }
