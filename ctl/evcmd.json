@@ -1,6 +1,5 @@
 {
- "action": "shot",
- "name": "padala-after-register.png",
- "timeout_s": 120,
- "id": "p3b88c2"
+ "action": "eval",
+ "js": "(() => {\n const main=document.querySelector('main')||document.body;\n return {url:location.href, mainText:main.innerText.slice(0,2200), links:[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')+'|'+a.innerText.trim().slice(0,30)).filter(x=>x.includes('|')).slice(0,40)};\n})()",
+ "id": "p16bc2c"
 }
