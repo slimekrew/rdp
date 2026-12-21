@@ -1,14 +1,21 @@
 {
- "id": "p2a35da",
+ "id": "p3b88c2",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/dashboard",
-   "title": "Overview — Padala",
-   "text": "MAIN PRIZE WINS\nJM Alvarez\nwon\n₱10,000\non Silver Drop\nKristine P.\nwon\n1 Car\non Silver Drop\nAte Rhea\nwon\n₱25,000\non Gold Drop\nMark B.\nwon\n2 Cars\non Gold Drop\nCarlo M.\nwon\n₱100,000\non Diamond Drop\nJessa T.\nwon\nFull Fleet\non Diamond Drop\nBryan O.\nwon\n₱10,000\non Silver Drop\nNica D.\nwon\n₱25,000\non Gold Drop\nPaolo V.\nwon\n1 Bike\non Gold Drop\nLiza G.\nwon\n₱100,000\non Diamond Drop\nJM Alvarez\nwon\n₱10,000\non Silver Drop\nKristine P.\nwon\n1 Car\non Silver Drop\nAte Rhea\nwon\n₱25,000\non Gold Drop\nMark B.\nwon\n2 Cars\non Gold Drop\nCarlo M.\nwon\n₱100,000\non Diamond Drop\nJessa T.\nwon\nFull Fleet\non Diamond Drop\nBryan O",
-   "cookies": ""
+  "shot": "padala-after-register.png",
+  "url": "https://padala.kenstaana503.workers.dev/dashboard",
+  "title": "Overview — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1689,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 16:55:10"
+ "at": "2026-12-21 16:55:15"
 }
