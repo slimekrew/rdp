@@ -1,7 +1,6 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/login",
- "wait": 8500,
- "until": "load",
- "id": "pde7a3e"
+ "action": "fill",
+ "selector": "#login-email",
+ "text": "rider.two@example.com",
+ "id": "p5b5221"
 }
