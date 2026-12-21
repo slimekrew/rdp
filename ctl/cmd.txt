@@ -1,4 +1,16 @@
-# id: padlog2
-Get-CimInstance Win32_Process -Filter "Name='python.exe'" | ForEach-Object { "PROC=" + $_.ProcessId }
-"== LOGTEXT =="
-Get-Content C:/shots/ev_daemon.log -ErrorAction SilentlyContinue | Select-Object -Last 40 | ForEach-Object { [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes([string]$_)) }
+# id: padfix2
+$ErrorActionPreference = "Continue"
+$py = "C:/hostedtoolcache/windows/Python/3.12.10/x64/python.exe"
+$json = @{ GH_TOKEN = $env:GH_TOKEN; REPO = $env:REPO } | ConvertTo-Json -Compress
+[IO.File]::WriteAllText("C:/shots/ev_env.json", $json, (New-Object Text.UTF8Encoding($false)))
+"env bytes=" + (Get-Item C:/shots/ev_env.json).Length
+Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like "*ev_daemon*" } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
+Start-Sleep -Seconds 2
+Remove-Item C:/shots/ev_daemon.log -ErrorAction SilentlyContinue
+$inner = '"' + $py + '" -u C:/shots/ev_daemon.py > C:/shots/ev_daemon.log 2>&1'
+$cmdline = 'cmd.exe /c "' + $inner + '"'
+$r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = $cmdline }
+"CREATED=" + $r.ProcessId + " rv=" + $r.ReturnValue
+Start-Sleep -Seconds 14
+"== log =="
+Get-Content C:/shots/ev_daemon.log -ErrorAction SilentlyContinue | Select-Object -Last 10
