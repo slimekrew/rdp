@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "async () => {\n  const btn = [...document.querySelectorAll('button')].find(b=>b.innerText.includes('Spin Gold Drop'));\n  if (!btn) return {err:'no gold button', buttons:[...document.querySelectorAll('button')].map(b=>b.innerText)};\n  const svgs = [...document.querySelectorAll('svg[role=img]')];\n  const g = svgs[1].querySelector('g[transform^=\"rotate\"]');\n  const read = () => { const m = g.getAttribute('transform').match(/rotate\\(([-0-9.]+)/); return m ? parseFloat(m[1]) : null; };\n  btn.click();\n  const samples = [];\n  const t0 = performance.now();\n  for (let i=0;i<42;i++) { samples.push([Math.round(performance.now()-t0), Math.round(read())]); await new Promise(r=>setTimeout(r,150)); }\n  return { samples: samples.filter((_,i)=>i%2===0 || i>34), final: Math.round(read()), goldCard: svgs[1].closest('.label-card, div')?.parentElement?.innerText.slice(-260) };\n}",
- "id": "pe6247e"
+ "action": "shot",
+ "name": "padala-spin-gold-result.png",
+ "full": true,
+ "timeout_s": 120,
+ "id": "p415f26"
 }
