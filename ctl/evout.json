@@ -1,20 +1,20 @@
 {
- "id": "p96c3b2",
+ "id": "p452b61",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/login",
-  "title": "Log in — Padala",
+  "url": "https://padala.kenstaana503.workers.dev/dashboard",
+  "title": "Overview — Padala",
   "viewport": {
    "width": 1440,
    "height": 1000
   },
   "scroll": {
-   "w": 1440,
-   "h": 1000,
+   "w": 1423,
+   "h": 1689,
    "iw": 1440,
    "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 18:05:48"
+ "at": "2026-12-21 18:05:55"
 }
