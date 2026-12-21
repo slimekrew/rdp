@@ -1,6 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/",
- "wait": 3000,
- "id": "p5f1811"
+ "action": "shot",
+ "name": "padala-landing-1440.png",
+ "id": "p7a4f6b"
 }
