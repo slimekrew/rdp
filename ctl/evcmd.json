@@ -1,5 +1,6 @@
 {
- "action": "shot",
- "name": "padala-register-1440.png",
- "id": "p0c6a19"
+ "action": "fill",
+ "selector": "#register-email",
+ "text": "rider1@example.com",
+ "id": "p6da3b7"
 }
