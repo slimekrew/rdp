@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-dashboard-1440.png",
- "full": true,
- "timeout_s": 120,
- "id": "p8b04eb"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/register",
+ "wait": 9000,
+ "until": "load",
+ "id": "pfe6b07"
 }
