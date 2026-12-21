@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/",
- "wait": 4500,
- "until": "load",
- "id": "p32fda2"
+ "action": "eval",
+ "js": "(() => { const t=document.body.innerText; return {marquee:(t.match(/MAIN PRIZE WINS[\\s\\S]{0,180}/)||[''])[0], live:(t.match(/Live depot feed[\\s\\S]{0,320}/)||[''])[0]}; })()",
+ "id": "p6e7672"
 }
