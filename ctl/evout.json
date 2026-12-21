@@ -1,12 +1,20 @@
 {
- "id": "p164bfe",
+ "id": "p639557",
  "ok": true,
  "result": {
-  "eval": [
-   "Mark paid id=id=wdr_95303289dc082af8f2fb,decision=paid",
-   "Reject id=id=wdr_95303289dc082af8f2fb,decision=rejected"
-  ]
+  "url": "https://padala.kenstaana503.workers.dev/admin",
+  "title": "Dispatch desk — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 2279,
+   "iw": 1440,
+   "ih": 1000
+  }
  },
  "error": null,
- "at": "2026-12-21 18:10:43"
+ "at": "2026-12-21 18:10:50"
 }
