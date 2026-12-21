@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => { const rb=document.querySelector('input[name=\"method\"][value=\"maya\"]'); rb.click(); return rb.checked; })()",
- "id": "p48ae6e"
+ "action": "fill",
+ "selector": "form[action=\"?/cashout\"] input[name=account]",
+ "text": "09179876543",
+ "id": "pa7b69c"
 }
