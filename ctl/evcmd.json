@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => { const fs=[...document.querySelectorAll('form[action=\"?/withdrawal\"]')]; return fs.map(f=>f.innerText.trim().replace(/\\n/g,'/')+' id='+[...f.querySelectorAll('input')].map(i=>i.name+'='+i.value).join(',')); })()",
- "id": "p164bfe"
+ "action": "click",
+ "selector": "form[action=\"?/withdrawal\"]:has(button:has-text(\"Reject\")) button",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p639557"
 }
