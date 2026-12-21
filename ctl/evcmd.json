@@ -1,6 +1,7 @@
 {
- "action": "fill",
- "selector": "form[action=\"?/cashout\"] input[name=amount]",
- "text": "200",
- "id": "p75d3ff"
+ "action": "click",
+ "selector": "form[action=\"?/cashout\"] button[type=submit]",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p8778fc"
 }
