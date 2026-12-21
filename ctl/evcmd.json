@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "button[type=submit]",
- "wait": 3500,
- "timeout": 15000,
- "id": "p9b31f6"
+ "action": "eval",
+ "js": "(() => ({url:location.href, title:document.title, nav:[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')+'|'+a.innerText.trim().replace(/\\s+/g,' ').slice(0,30)).filter(x=>x.includes('|')).slice(0,25), greeting:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0]||null, code:document.body.innerText.match(/PAD[A-Z0-9]{5}/)?.[0]||null}))()",
+ "id": "pb653f6"
 }
