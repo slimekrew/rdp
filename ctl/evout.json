@@ -1,10 +1,20 @@
 {
- "id": "boot",
+ "id": "p5fdb7e",
  "ok": true,
  "result": {
-  "msg": "daemon up v3",
-  "repo": "slimekrew/rdp"
+  "url": "about:blank",
+  "title": "",
+  "viewport": {
+   "width": 1280,
+   "height": 960
+  },
+  "scroll": {
+   "w": 1280,
+   "h": 8,
+   "iw": 1280,
+   "ih": 960
+  }
  },
  "error": null,
- "at": "2026-12-21 16:41:24"
+ "at": "2026-12-21 16:41:27"
 }
