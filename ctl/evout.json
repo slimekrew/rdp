@@ -1,7 +1,8 @@
 {
- "id": "pf52402",
+ "id": "p2ed605",
  "ok": true,
  "result": {
+  "shot": "padala-landing-1280.png",
   "url": "https://padala.kenstaana503.workers.dev/",
   "title": "Padala — fund a delivery vehicle, collect every day",
   "viewport": {
@@ -16,5 +17,5 @@
   }
  },
  "error": null,
- "at": "2026-12-21 16:49:20"
+ "at": "2026-12-21 16:49:27"
 }
