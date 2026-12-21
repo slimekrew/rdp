@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/withdrawal\"]:has(button:has-text(\"Mark paid\")) button",
- "wait": 3000,
- "timeout": 15000,
- "id": "p012be6"
+ "action": "wait",
+ "ms": 1000,
+ "id": "p9926c8"
 }
