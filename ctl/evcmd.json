@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-fleet-1440.png",
- "full": true,
- "timeout_s": 120,
- "id": "pbc15a6"
+ "action": "click",
+ "selector": "button:has-text(\"Fund Bicycle\")",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p74d2d0"
 }
