@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 1200,
- "id": "p27eb14"
+ "action": "eval",
+ "js": "(() => ({bal:document.body.innerText.match(/BALANCE\\n₱[\\d,]+/)?.[0], msg:document.querySelector('main')?.innerText.match(/joined your fleet[^\\n.]*/)?.[0]}))()",
+ "id": "pf47594"
 }
