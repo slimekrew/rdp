@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/withdrawal\"]:has(button:has-text(\"Reject\")) button",
- "wait": 3000,
- "timeout": 15000,
- "id": "p639557"
+ "action": "wait",
+ "ms": 1000,
+ "id": "p1c649b"
 }
