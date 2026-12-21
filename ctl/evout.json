@@ -1,13 +1,20 @@
 {
- "id": "p825593",
+ "id": "p63f51a",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/dashboard",
-   "title": "Overview — Padala",
-   "err": null
+  "url": "https://padala.kenstaana503.workers.dev/wheel",
+  "title": "Lucky Drop — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1340,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:23:50"
+ "at": "2026-12-21 17:23:59"
 }
