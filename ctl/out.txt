@@ -1,8 +1,6 @@
-# id: paddaemon5
-# ran: 2026-12-21 16:45:51  elapsed: 8s  host: GitHub Actions 1000000152
+# id: paddaemon6
+# ran: 2026-12-21 17:16:42  elapsed: 7s  host: GitHub Actions 1000000152
 
-CREATED=2904 rv=0
-  alias(globals(), "camoucore.camoucat")
-boot start v4
+CREATED=6696
 boot done
-run p7a4f6b shot
+run p415f26 shot
