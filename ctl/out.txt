@@ -1,18 +1,40 @@
-# id: restartd2
-# ran: 2026-12-21 16:18:53  elapsed: 12s  host: GitHub Actions 1000000152
+# id: padsetup1
+# ran: 2026-12-21 16:22:31  elapsed: 2s  host: GitHub Actions 1000000152
 
-powershell.exe : Exception calling "WriteAllBytes" with "2" argument(s): "Could not find a part of the path 
-'C:\shots\ev_daemon.py'."
+PY=C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+Python 3.12.10
+reddit.txt=True
+GH_TOKEN len=377 REPO=slimekrew/rdp
+powershell.exe : python.exe : Traceback (most recent call last):
 At D:\a\_temp\968fe4a0-9291-4049-8d09-ed6a19d5b3c6.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Exception calli...ev_daemon.py'.":String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (python.exe : Tr...ent call last)::String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-At D:\a\_temp\order.ps1:5 char:1
-+ [IO.File]::WriteAllBytes("C:\shots\ev_daemon.py", [Convert]::FromBase ...
+At D:\a\_temp\order.ps1:11 char:1
++ & $py -c "import camoufox; print('camoufox import ok', camoufox.__fil ...
 + ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
-    + FullyQualifiedErrorId : DirectoryNotFoundException
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
  
-CREATED: 2816 0
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'camoufox'
+python.exe : Traceback (most recent call last):
+At D:\a\_temp\order.ps1:12 char:1
++ & $py -c "from camoufox.sync_api import Camoufox; print('sync api ok' ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'camoufox'
+daemon bytes=15668
+
+Name         Length
+----         ------
+ev_daemon.py  15668
+ev_env.json     438
+
+
+
