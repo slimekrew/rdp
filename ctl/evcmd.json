@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/credit\"] button[type=submit]",
- "wait": 3000,
- "timeout": 15000,
- "id": "p7353e3"
+ "action": "wait",
+ "ms": 800,
+ "id": "p4a9652"
 }
