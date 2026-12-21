@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/register",
- "wait": 11000,
- "until": "load",
- "id": "pe6a1bd"
+ "action": "eval",
+ "js": "(() => {\n const inputs=[...document.querySelectorAll('input,select,textarea,button')].map(e=>({tag:e.tagName,type:e.type,name:e.name,id:e.id,text:(e.innerText||'').slice(0,40),placeholder:e.placeholder||'',href:e.getAttribute('href')||''}));\n const ts=document.querySelector('input[name=\"cf-turnstile-response\"]');\n const iframe=document.querySelector('iframe[src*=\"challenges.cloudflare.com\"]');\n return {tokenLen: ts?ts.value.length:-1, iframe: iframe?iframe.src.slice(0,140):null, inputs, body:document.body.innerText.slice(0,500)};\n})()",
+ "id": "p2efe14"
 }
