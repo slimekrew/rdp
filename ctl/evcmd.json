@@ -1,7 +1,7 @@
 {
- "action": "click",
- "selector": "form[action=\"?/broadcast\"] button[type=submit]",
- "wait": 3500,
- "timeout": 15000,
- "id": "pdc4db0"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2500,
+ "until": "load",
+ "id": "paf39c1"
 }
