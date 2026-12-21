@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "#login-email",
- "text": "rider.one@example.com",
- "id": "pf1e420"
+ "selector": "#login-password",
+ "text": "TestRider!2026",
+ "id": "p89f5b2"
 }
