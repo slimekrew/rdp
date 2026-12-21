@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/register",
- "wait": 9000,
- "until": "load",
- "id": "pfe6b07"
+ "action": "eval",
+ "js": "(() => { const ts=[...document.querySelectorAll('input[name=\"cf-turnstile-response\"]')].map(e=>e.value.length); return {url:location.href, tokenLens:ts}; })()",
+ "id": "pc960c8"
 }
