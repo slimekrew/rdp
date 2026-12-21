@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/cashout\"] input[name=accountName]",
- "text": "Rider One",
- "id": "p0cc802"
+ "selector": "form[action=\"?/cashout\"] input[name=amount]",
+ "text": "500",
+ "id": "p581c04"
 }
