@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,1500)}))()",
- "id": "pdf6b48"
+ "action": "shot",
+ "name": "padala-wallet-pending.png",
+ "full": true,
+ "timeout_s": 120,
+ "id": "p6fde4d"
 }
