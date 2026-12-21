@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({alerts:[...document.querySelectorAll('[role=alert]')].map(e=>e.innerText), ok:document.body.innerText.includes('Broadcast sent')}))()",
- "id": "p102b01"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/dashboard",
+ "wait": 2000,
+ "until": "load",
+ "id": "p7a5dd6"
 }
