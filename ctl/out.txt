@@ -1,12 +1,11 @@
-# id: padfix2
-# ran: 2026-12-21 16:37:44  elapsed: 16s  host: GitHub Actions 1000000152
+# id: paddaemon3
+# ran: 2026-12-21 16:41:33  elapsed: 12s  host: GitHub Actions 1000000152
 
-env bytes=415
-CREATED=4976 rv=0
-== log ==
+daemon3 bytes=7385
+CREATED=1916 rv=0
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
-boot start
-put_text ctl/evout.json
+boot start v3
 boot done
-put_text ctl/evout.json
+run p5fdb7e launch
+done p5fdb7e
