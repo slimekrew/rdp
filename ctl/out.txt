@@ -1,6 +1,18 @@
 # id: paddaemon6
-# ran: 2026-12-21 17:16:42  elapsed: 7s  host: GitHub Actions 1000000152
+# ran: 2026-12-21 19:50:00  elapsed: 8s  host: GitHub Actions 1000000154
 
-CREATED=6696
-boot done
-run p415f26 shot
+powershell.exe : Exception calling "WriteAllBytes" with "2" argument(s): "Could not find a part of the path 
+'C:\shots\ev_daemon4.py'."
+At D:\a\_temp\9ba1e0bd-276a-46a5-9563-c618ee1f59cd.ps1:61 char:17
++ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Exception calli...v_daemon4.py'.":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At D:\a\_temp\order.ps1:5 char:1
++ [IO.File]::WriteAllBytes("C:/shots/ev_daemon4.py", [Convert]::FromBas ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : DirectoryNotFoundException
+ 
+CREATED=904
