@@ -1,11 +1,8 @@
-# id: paddaemon4
-# ran: 2026-12-21 16:45:01  elapsed: 10s  host: GitHub Actions 1000000152
+# id: paddaemon5
+# ran: 2026-12-21 16:45:51  elapsed: 8s  host: GitHub Actions 1000000152
 
-daemon4 bytes=7974
-CREATED=7476 rv=0
+CREATED=2904 rv=0
+  alias(globals(), "camoucore.camoucat")
+boot start v4
 boot done
 run p7a4f6b shot
-C:\shots\ev_daemon4.py:125: RuntimeWarning: coroutine 'state_info' was never awaited
-  await launch()
-RuntimeWarning: Enable tracemalloc to get the object allocation traceback
-done p7a4f6b
