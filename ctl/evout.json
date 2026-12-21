@@ -1,9 +1,20 @@
 {
- "id": "p7da078",
+ "id": "p5661c3",
  "ok": true,
  "result": {
-  "eval": true
+  "url": "https://padala.kenstaana503.workers.dev/wallet",
+  "title": "Wallet — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1744,
+   "iw": 1440,
+   "ih": 1000
+  }
  },
  "error": null,
- "at": "2026-12-21 17:29:06"
+ "at": "2026-12-21 17:29:18"
 }
