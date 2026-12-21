@@ -1,7 +1,15 @@
-# id: padsetup3
-# ran: 2026-12-21 16:26:50  elapsed: 14s  host: GitHub Actions 1000000152
+# id: padlog1
+# ran: 2026-12-21 16:30:05  elapsed: 0s  host: GitHub Actions 1000000152
 
-CREATED: 3596 0
+
+
+ProcessId   : 7316
+CommandLine : "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"  -u C:\shots\ev_daemon.py 
+
+
+
+
+== log ==
 C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
 env load err Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
