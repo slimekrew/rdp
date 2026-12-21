@@ -1,25 +1,21 @@
 {
- "id": "ped4c64",
+ "id": "p0c6a19",
  "ok": true,
  "result": {
-  "console": [
-   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"WebGPU is disabled by blocklist.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"WebGL warning: getVertexAttrib: `index` (16) >= MAX_VERTEX_ATTRIBS\"]",
-   "error: [JavaScript Error: \"downloadable font: rejected by sanitizer (font-family: \"Gadugi\" style:normal weight:400 width:100 src index:0) source: (invalid URI)\"]",
-   "error: [JavaScript Error: \"downloadable font: font load failed (font-family: \"Gadugi\" style:normal weight:400 width:100 src index:0) source: (invalid URI)\"]",
-   "warning: [JavaScript Warning: \"WebGL context was lost.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"WebGL context was lost.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
-   "warning: [JavaScript Warning: \"The resource at “https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a6d866bc5b46d69d/1797871994985/Ck_skbtyw0XRiROV2PCzKPCmvr0ZbAH8MOo2HiMRptEckIfUcNRUH33FvntN4Iz-5nuWyuZlZZVcfASsE_z_8FKg8Gyayyc7lwS16OqSmgJOWITXVftQCp0XKjkr8DJ87JEGoV34-_LyRe7bh2lRF61sC"
-  ]
+  "shot": "padala-register-1440.png",
+  "url": "https://padala.kenstaana503.workers.dev/register",
+  "title": "Create an account — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1440,
+   "h": 1000,
+   "iw": 1440,
+   "ih": 1000
+  }
  },
  "error": null,
- "at": "2026-12-21 16:53:28"
+ "at": "2026-12-21 16:54:34"
 }
