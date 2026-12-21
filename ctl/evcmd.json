@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, title:document.title, err:document.querySelector('[role=alert]')?.innerText||null}))()",
- "id": "p825593"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/wheel",
+ "wait": 2500,
+ "until": "load",
+ "id": "p63f51a"
 }
