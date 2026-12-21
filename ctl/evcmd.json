@@ -1,5 +1,9 @@
 {
- "action": "shot",
- "name": "padala-landing-1440.png",
- "id": "p7a4f6b"
+ "action": "launch",
+ "viewport": {
+  "width": 1440,
+  "height": 1000
+ },
+ "timeout_s": 120,
+ "id": "p0409d7"
 }
