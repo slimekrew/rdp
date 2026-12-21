@@ -1,15 +1,12 @@
-# id: padlog2
-# ran: 2026-12-21 16:36:14  elapsed: 0s  host: GitHub Actions 1000000152
+# id: padfix2
+# ran: 2026-12-21 16:37:44  elapsed: 16s  host: GitHub Actions 1000000152
 
-PROC=7024
-== LOGTEXT ==
-QzpcaG9zdGVkdG9vbGNhY2hlXHdpbmRvd3NcUHl0aG9uXDMuMTIuMTBceDY0XExpYlxzaXRlLXBhY2thZ2VzXGNhbW91Y29yZVxjYW1vdWZveFxfX2luaXRfXy5weTo2OiBGdXR1cmVXYXJuaW5nOiBDYW1vdWZveCBpcyBub3cgQ2Ftb3VjYXQuIEluc3RhbGwgdGhlIGBjYW1vdWNhdGAgcGFja2FnZSBhbmQgdXNlIGBjYW1vdWNhdGAgd2hlcmUgeW91IHVzZWQgYGNhbW91Zm94YDogYGltcG9ydCBjYW1vdWNhdGAsIHRoZSBgY2Ftb3VjYXRgIGNvbW1hbmQgYW5kIENBTU9VQ0FUXyogZW52aXJvbm1lbnQgdmFyaWFibGVzLiBUaGUgYGNhbW91Zm94YCBuYW1lIHN0aWxsIHdvcmtzIGZvciBub3cu
-ICBhbGlhcyhnbG9iYWxzKCksICJjYW1vdWNvcmUuY2Ftb3VjYXQiKQ==
-ZW52IGxvYWQgZXJyIFVuZXhwZWN0ZWQgVVRGLTggQk9NIChkZWNvZGUgdXNpbmcgdXRmLTgtc2lnKTogbGluZSAxIGNvbHVtbiAxIChjaGFyIDAp
-Ym9vdCBzdGFydA==
-cHV0X3RleHQgY3RsL2V2b3V0Lmpzb24=
-cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
-cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
-cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
-cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
-Ym9vdCBkb25l
+env bytes=415
+CREATED=4976 rv=0
+== log ==
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+boot start
+put_text ctl/evout.json
+boot done
+put_text ctl/evout.json
