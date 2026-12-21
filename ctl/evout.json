@@ -1,13 +1,14 @@
 {
- "id": "paf84c7",
+ "id": "pa3e51a",
  "ok": true,
  "result": {
   "eval": {
    "alerts": [
-    null
-   ]
+    "The live feed worker did not accept the broadcast. Check the FEED_SECRET and try again."
+   ],
+   "ok": false
   }
  },
  "error": null,
- "at": "2026-12-21 17:53:10"
+ "at": "2026-12-21 17:53:13"
 }
