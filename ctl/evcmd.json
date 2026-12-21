@@ -1,9 +1,7 @@
 {
- "action": "launch",
- "viewport": {
-  "width": 1440,
-  "height": 1000
- },
- "timeout_s": 120,
- "id": "pb6a222"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/login",
+ "wait": 8000,
+ "until": "load",
+ "id": "pbbde57"
 }
