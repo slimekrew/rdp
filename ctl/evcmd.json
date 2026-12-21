@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/wheel",
- "wait": 2200,
- "until": "load",
- "id": "p83457a"
+ "action": "eval",
+ "js": "(() => ({url:location.href, overflow: document.documentElement.scrollWidth - window.innerWidth, sw: document.documentElement.scrollWidth, iw: window.innerWidth, h: document.documentElement.scrollHeight, bad:[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect(); return r.width>0 && (r.right>window.innerWidth+2 || r.left<-2);}).slice(0,5).map(e=>e.tagName+'.'+(e.className||'').toString().slice(0,40))}))()",
+ "id": "p19747b"
 }
