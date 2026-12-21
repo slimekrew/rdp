@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/broadcast\"] button[type=submit]",
- "wait": 3000,
- "timeout": 15000,
- "id": "p5e8b90"
+ "action": "wait",
+ "ms": 1500,
+ "id": "p0dc35c"
 }
