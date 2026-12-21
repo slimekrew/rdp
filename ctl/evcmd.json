@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => { const f=document.querySelector('form[action=\"?/spawn\"]'); const rb=f.querySelector('input[name=\"kind\"][value=\"silver\"]'); rb.click(); return {checked:rb.checked}; })()",
- "id": "p508e19"
+ "action": "fill",
+ "selector": "form[action=\"?/spawn\"] input[name=slots]",
+ "text": "100",
+ "id": "p1b8d5a"
 }
