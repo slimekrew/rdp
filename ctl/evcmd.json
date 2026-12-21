@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/admin",
- "wait": 2200,
- "until": "load",
- "id": "pc3236d"
+ "action": "eval",
+ "js": "(() => { const f=document.querySelector('form[action=\"?/spawn\"]'); const rb=f.querySelector('input[name=\"kind\"][value=\"diamond\"]'); rb.click(); return rb.checked; })()",
+ "id": "p3207d7"
 }
