@@ -1,12 +1,9 @@
 {
- "id": "pf47594",
+ "id": "pbc700a",
  "ok": true,
  "result": {
-  "eval": {
-   "bal": "BALANCE\n₱0",
-   "msg": "joined your fleet — ₱60/day starts ticking"
-  }
+  "eval": true
  },
  "error": null,
- "at": "2026-12-21 18:04:51"
+ "at": "2026-12-21 18:04:57"
 }
