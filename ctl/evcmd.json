@@ -1,5 +1,5 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,900)}))()",
- "id": "p7254bd"
+ "action": "wait",
+ "ms": 1500,
+ "id": "pc8857d"
 }
