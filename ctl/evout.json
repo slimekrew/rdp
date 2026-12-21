@@ -1,13 +1,20 @@
 {
- "id": "pfe87f3",
+ "id": "pb1e19a",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/dashboard",
-   "greeting": "Good day, Rider One.",
-   "admin": true
+  "url": "https://padala.kenstaana503.workers.dev/invite",
+  "title": "Invite — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1440,
+   "h": 1000,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 18:06:08"
+ "at": "2026-12-21 18:06:16"
 }
