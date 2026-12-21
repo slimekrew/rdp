@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, open:document.body.innerText.match(/OPEN DROPS[\\s\\S]{0,80}/)?.[0], drops:document.body.innerText.match(/WHEEL BATCHES[\\s\\S]{0,300}/)?.[0], main:document.querySelector('main')?.innerText.slice(-900)}))()",
- "id": "pe7abb1"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2200,
+ "until": "load",
+ "id": "p9f1286"
 }
