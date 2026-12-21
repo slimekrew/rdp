@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-admin-390.png",
- "full": true,
- "timeout_s": 120,
- "id": "pc83499"
+ "action": "viewport",
+ "width": 768,
+ "height": 1024,
+ "wait": 500,
+ "id": "p09935a"
 }
