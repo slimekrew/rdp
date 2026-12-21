@@ -1,69 +1,25 @@
 {
- "id": "p2efe14",
+ "id": "ped4c64",
  "ok": true,
  "result": {
-  "eval": {
-   "tokenLen": 688,
-   "iframe": null,
-   "inputs": [
-    {
-     "tag": "INPUT",
-     "type": "email",
-     "name": "email",
-     "id": "register-email",
-     "text": "",
-     "placeholder": "you@email.com",
-     "href": ""
-    },
-    {
-     "tag": "INPUT",
-     "type": "password",
-     "name": "password",
-     "id": "register-password",
-     "text": "",
-     "placeholder": "At least 8 characters",
-     "href": ""
-    },
-    {
-     "tag": "INPUT",
-     "type": "text",
-     "name": "ref",
-     "id": "register-ref",
-     "text": "",
-     "placeholder": "PADXXXXX",
-     "href": ""
-    },
-    {
-     "tag": "INPUT",
-     "type": "hidden",
-     "name": "cf-turnstile-response",
-     "id": "cf-chl-widget-bhzpj_response",
-     "text": "",
-     "placeholder": "",
-     "href": ""
-    },
-    {
-     "tag": "INPUT",
-     "type": "hidden",
-     "name": "cf-turnstile-response",
-     "id": "",
-     "text": "",
-     "placeholder": "",
-     "href": ""
-    },
-    {
-     "tag": "BUTTON",
-     "type": "submit",
-     "name": "",
-     "id": "",
-     "text": "Create account & claim ₱200",
-     "placeholder": "",
-     "href": ""
-    }
-   ],
-   "body": "Padala\nWELCOME CAPITAL\n₱200 to start.\nA fleet to\nbuild.\n\nEvery new rider lands with ₱200 — enough to put a Bicycle on the road right away. Fund more rides as your balance grows.\n\n24-hour payouts\nHuman-checked signup\n\nNEW RIDER\n\nOpen your depot.\n\nEmail and password is all it takes. Your first ₱200 is already on the house.\n\nEmail address\nPassword\n\nUse 8+ characters. Never reuse a password.\n\nInvite code\n(optional)\nCreate account & claim ₱200\n\nAlready riding with us? Log in"
-  }
+  "console": [
+   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"WebGPU is disabled by blocklist.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"Blocked https://challenges.cloudflare.com^userContextId=6 third party from extracting canvas data.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"WebGL warning: getVertexAttrib: `index` (16) >= MAX_VERTEX_ATTRIBS\"]",
+   "error: [JavaScript Error: \"downloadable font: rejected by sanitizer (font-family: \"Gadugi\" style:normal weight:400 width:100 src index:0) source: (invalid URI)\"]",
+   "error: [JavaScript Error: \"downloadable font: font load failed (font-family: \"Gadugi\" style:normal weight:400 width:100 src index:0) source: (invalid URI)\"]",
+   "warning: [JavaScript Warning: \"WebGL context was lost.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"WebGL context was lost.\" {file: \"https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/bhzpj/0x4AAAAAAG6jk9_xKe9KEYUY/light/fbE/new/normal?lang=auto\" line: 1}]",
+   "warning: [JavaScript Warning: \"The resource at “https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/di/a6d866bc5b46d69d/1797871994985/Ck_skbtyw0XRiROV2PCzKPCmvr0ZbAH8MOo2HiMRptEckIfUcNRUH33FvntN4Iz-5nuWyuZlZZVcfASsE_z_8FKg8Gyayyc7lwS16OqSmgJOWITXVftQCp0XKjkr8DJ87JEGoV34-_LyRe7bh2lRF61sC"
+  ]
  },
  "error": null,
- "at": "2026-12-21 16:53:23"
+ "at": "2026-12-21 16:53:28"
 }
