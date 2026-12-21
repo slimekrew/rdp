@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => ({token:[...document.querySelectorAll('input[name=\"cf-turnstile-response\"]')].map(e=>e.value.length)}))()",
- "id": "p294141"
+ "action": "fill",
+ "selector": "#login-email",
+ "text": "rider.one@example.com",
+ "id": "p1360c4"
 }
