@@ -1,9 +1,20 @@
 {
- "id": "p20e69e",
+ "id": "p9f318e",
  "ok": true,
  "result": {
-  "eval": "Silver Drop"
+  "url": "https://padala.kenstaana503.workers.dev/admin",
+  "title": "Dispatch desk — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 2162,
+   "iw": 1440,
+   "ih": 1000
+  }
  },
  "error": null,
- "at": "2026-12-21 17:38:49"
+ "at": "2026-12-21 17:38:59"
 }
