@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "()=>({url:location.href,greet:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0]})",
- "id": "pda88ec"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/wallet",
+ "wait": 2200,
+ "until": "load",
+ "id": "p95943e"
 }
