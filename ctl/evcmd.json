@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, bal:document.body.innerText.match(/BALANCE\\n₱[\\d,]+/)?.[0], slots:[...document.body.innerText.matchAll(/SLOTS USED\\n(\\d+ \\/ \\d+)/g)].map(m=>m[1]), recent:document.body.innerText.match(/YOUR SPINS[\\s\\S]{0,300}/)?.[0]}))()",
- "id": "pa7139f"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/wallet",
+ "wait": 2500,
+ "until": "load",
+ "id": "pfc8205"
 }
