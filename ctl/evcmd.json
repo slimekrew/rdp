@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 1200,
- "id": "p709e0e"
+ "action": "eval",
+ "js": "(() => ({url:location.href, greeting:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0], admin:document.body.innerText.includes('Dispatch desk')}))()",
+ "id": "pfe87f3"
 }
