@@ -1,20 +1,9 @@
 {
- "id": "pd1e705",
+ "id": "pb29c24",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/admin",
-  "title": "Dispatch desk — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1423,
-   "h": 2209,
-   "iw": 1440,
-   "ih": 1000
-  }
+  "eval": "PAYOUT QUEUE\n\nCash-out requests\n0 pending\n\n₱200 · Maya 0917 ••• 6543\n\nrider.two@example.com · Rider Two · Dec 21, 1:09 PM\n\nREJECTED\n\n₱500 · GCash 0917 ••• 4567\n\nrider.one@example.com · Rider One · Dec 21, 12:29 PM\n\nPAID\nAdd a main-prize win\n\nPins a winner to the top marquee and pushes the same win to the live feed.\n\nWinner name\nPr"
  },
  "error": null,
- "at": "2026-12-21 18:11:01"
+ "at": "2026-12-21 18:11:07"
 }
