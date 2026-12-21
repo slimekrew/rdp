@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, inputs:[...document.querySelectorAll('input')].map(i=>({name:i.name,id:i.id,type:i.type})), token:[...document.querySelectorAll('input[name=\"cf-turnstile-response\"]')].map(e=>e.value.length)}))()",
- "id": "p4586ca"
+ "action": "fill",
+ "selector": "#login-email",
+ "text": "rider.one@example.com",
+ "id": "pf1e420"
 }
