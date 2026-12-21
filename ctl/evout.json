@@ -1,64 +1,21 @@
 {
- "id": "pafa39b",
+ "id": "pbc15a6",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/fleet",
-   "main": "FLEET BOARD\n\nFund a ride.\n\nEach unit pays a fixed whole-peso amount every 24 hours. Buy as many as your balance allows — every vehicle starts its own clock the moment it's funded.\n\nBALANCE\n₱200\n\nYOUR FLEET RIGHT NOW\n\n0 units · ₱0 per day\n\nInvite bonus pays your inviter 10% of every purchase.\nBARANGAY CLASS\n#bicycle\nBicycle\n₱200\n\nShort hops, narrow streets, zero fuel. The cheapest seat on the fleet.\n\nDAILY PAYOUT\n\n₱60\n/ day\n\nBACK IN\n\n4 days\n\nFund Bicycle · ₱200\n\nStarts paying at the next 24-hour tick. Inviter earns 10%.\n\nCITY CLASS\n#car\nCar\n₱800\n\nSame-day runs with a boot full of parcels and air-con for the rider.\n\nDAILY PAYOUT\n\n₱220\n/ day\n\nBACK IN\n\n4 days\n\nNeed ₱600 more\n\nStarts paying at the next 24-hour tick. Inviter earns 10%.\n\nHEAVY CLASS\n#cargo\nCargo Truck\n₱3,000\n\nA rolling warehouse for pallets, sacks and bulky depot transfers.\n\nDAILY PAYOUT\n\n₱1,000\n/ day\n\nBACK IN\n\n3 days\n\nNeed ₱2,800 more\n\nStarts paying at the next 24-hour tick. Inviter earns 10%.\n\nSEA CLASS\n#ship\nCargo Ship\n₱5,000\n\nInter-island freight that keeps moving while the city sleeps.\n\nDAILY PAYOUT\n\n₱3,000\n/ day\n\nBACK IN\n\n2 days\n\nNeed ₱4,800 more\n\nStarts paying at the next 24-hour tick. Inviter earns 10%.\n\nAIR CLASS\n#plane\nCargo Plane\n₱10,000\n\nExpress air freight for the long haul — the top earner on the board.\n\nDAILY PAYOUT\n\n₱5,000\n/ day\n\nBACK IN\n\n2 days\n\nNeed ₱9,800 more\n\nStarts paying at the next 24-hour tick. Inviter earns 10%.\n\nFLEET MATH\n\nEvery peso is on the clock.\n\nPayouts accrue per whole day and settle automatically whenever you open the depot or make a move. No claim button, no missed ticks.\n\nLowest entry\nBicycle · ₱200\nHighest daily\nPlane · ₱5,000/day\nInvite commission\n10%",
-   "buttons": [
-    "0:",
-    "1:",
-    "2:Fund Bicycle · ₱200",
-    "3:Need ₱600 more",
-    "4:Need ₱2,800 more",
-    "5:Need ₱4,800 more",
-    "6:Need ₱9,800 more"
-   ],
-   "forms": [
-    {
-     "action": "/logout",
-     "fields": [
-      "BUTTON"
-     ]
-    },
-    {
-     "action": "?/buy",
-     "fields": [
-      "kind",
-      "BUTTON"
-     ]
-    },
-    {
-     "action": "?/buy",
-     "fields": [
-      "kind",
-      "BUTTON"
-     ]
-    },
-    {
-     "action": "?/buy",
-     "fields": [
-      "kind",
-      "BUTTON"
-     ]
-    },
-    {
-     "action": "?/buy",
-     "fields": [
-      "kind",
-      "BUTTON"
-     ]
-    },
-    {
-     "action": "?/buy",
-     "fields": [
-      "kind",
-      "BUTTON"
-     ]
-    }
-   ]
+  "shot": "padala-fleet-1440.png",
+  "url": "https://padala.kenstaana503.workers.dev/fleet",
+  "title": "Fleet — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1446,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:04:19"
+ "at": "2026-12-21 17:04:26"
 }
