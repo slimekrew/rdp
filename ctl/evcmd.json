@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => ({alerts:[...document.querySelectorAll('[role=alert]')].map(e=>e.innerText), ok:document.body.innerText.includes('Broadcast sent')}))()",
- "id": "pa3e51a"
+ "action": "fill",
+ "selector": "form[action=\"?/broadcast\"] input[name=name]",
+ "text": "Test Broadcaster",
+ "id": "pb72690"
 }
