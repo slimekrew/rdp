@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/highlight\"] button[type=submit]",
- "wait": 3000,
- "timeout": 15000,
- "id": "p9f318e"
+ "action": "wait",
+ "ms": 1200,
+ "id": "p242015"
 }
