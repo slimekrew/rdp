@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/highlight\"] input[name=name]",
- "text": "Mama Lorna",
- "id": "p89e433"
+ "selector": "form[action=\"?/highlight\"] input[name=prize]",
+ "text": "₱10,000",
+ "id": "pbf57e3"
 }
