@@ -1,20 +1,7 @@
 {
- "id": "p5fdb7e",
- "ok": true,
- "result": {
-  "url": "about:blank",
-  "title": "",
-  "viewport": {
-   "width": 1280,
-   "height": 960
-  },
-  "scroll": {
-   "w": 1280,
-   "h": 8,
-   "iw": 1280,
-   "ih": 960
-  }
- },
- "error": null,
- "at": "2026-12-21 16:41:27"
+ "id": "p1c2223",
+ "ok": false,
+ "result": null,
+ "error": "Error: It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.\namoufox(headless=True, os=\"windows\", locale=\"en-US\", humanize=True, geoip=True, block_webrtc=True, fingerprint_preset=True, canvas_noise=True, pin_cpu_cores=True, disable_coop=True, i_know_what_im_doing=True).__enter__()\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\sync_api.py\", line 24, in __enter__\n    super().__enter__()\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\sync_api\\_context_manager.py\", line 47, in __enter__\n    raise Error(\nplaywright._impl._errors.Error: It looks like you are using Playwright Sync API inside the asyncio loop.\nPlease use the Async API instead.\n",
+ "at": "2026-12-21 16:42:27"
 }
