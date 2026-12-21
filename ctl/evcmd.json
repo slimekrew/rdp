@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, greeting:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0], admin:document.body.innerText.includes('Dispatch desk')}))()",
- "id": "pfe87f3"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/invite",
+ "wait": 2200,
+ "until": "load",
+ "id": "pb1e19a"
 }
