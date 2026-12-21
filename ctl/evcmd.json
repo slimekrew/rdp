@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "button[type=submit]",
- "wait": 3000,
- "timeout": 15000,
- "id": "p452b61"
+ "action": "wait",
+ "ms": 1200,
+ "id": "p709e0e"
 }
