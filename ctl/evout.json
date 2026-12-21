@@ -1,20 +1,12 @@
 {
- "id": "p7bd1e5",
+ "id": "p37b380",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/login",
-  "title": "Log in — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1440,
-   "h": 1000,
-   "iw": 1440,
-   "ih": 1000
+  "eval": {
+   "url": "https://padala.kenstaana503.workers.dev/login",
+   "body": "Padala\nDEPOT ACCESS\nYour fleet kept\nmoving while\nyou were away.\n\nLog in to collect daily payouts, fund new rides, spin o"
   }
  },
  "error": null,
- "at": "2026-12-21 18:03:01"
+ "at": "2026-12-21 18:03:06"
 }
