@@ -1,11 +1,41 @@
 {
- "id": "p833a9e",
+ "id": "p9cfeff",
  "ok": true,
  "result": {
   "eval": {
-   "html": "<fieldset class=\"flex flex-col gap-2\"><legend class=\"text-sm font-medium text-ink\">Wheel tier</legend> <div class=\"grid gap-2 sm:grid-cols-3\"><!--[--><label class=\"relative flex cursor-pointer flex-col gap-1 rounded-xl border-2 border-border bg-background/60 p-3 transition-colors hover:border-primary/40 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring has-[:checked]:border-primary has-[:checked]:bg-primary/5\"><input type=\"radio\" name=\"kind\" class=\"sr-only\" value=\"silver\"> <span class=\"flex items-center gap-2\"><span class=\"size-2.5 rounded-full\" style=\"background: #95a1a8\" aria-hidden=\"true\"></span> <span class=\"press-stamp text-muted-foreground\">silver</span></span> <span class=\"font-heading text-sm font-extrabold text-ink\">Silver Drop</span> <span class=\"font-mono text-[11px] text-muted-foreground\">₱300 / spin</span></label><label class=\"relative flex cursor-pointer flex-col gap-1 rounded-xl border-2 border-border bg-background/60 p-3 transition-colors hover:border-primary/40 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-ring has-[:checked]:border-primary has-[:checked]:bg-primary/5\"><input type=\"radio\" name=\"kind\" class=\"sr-only\" value=\"gold\"> <span class=\"flex "
+   "inputs": [
+    {
+     "type": "radio",
+     "name": "kind",
+     "value": "silver",
+     "checked": true,
+     "placeholder": ""
+    },
+    {
+     "type": "radio",
+     "name": "kind",
+     "value": "gold",
+     "checked": false,
+     "placeholder": ""
+    },
+    {
+     "type": "radio",
+     "name": "kind",
+     "value": "diamond",
+     "checked": false,
+     "placeholder": ""
+    },
+    {
+     "type": "number",
+     "name": "slots",
+     "value": "100",
+     "checked": false,
+     "placeholder": ""
+    }
+   ],
+   "btn": "Spawn Silver Drop"
   }
  },
  "error": null,
- "at": "2026-12-21 17:06:37"
+ "at": "2026-12-21 17:07:00"
 }
