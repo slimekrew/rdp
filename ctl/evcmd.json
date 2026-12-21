@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-invite-768.png",
- "full": true,
- "timeout_s": 120,
- "id": "pf65d18"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2200,
+ "until": "load",
+ "id": "pb350f2"
 }
