@@ -1,20 +1,14 @@
 {
- "id": "p582812",
+ "id": "pe7abb1",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/admin",
-  "title": "Dispatch desk — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1423,
-   "h": 1990,
-   "iw": 1440,
-   "ih": 1000
+  "eval": {
+   "url": "https://padala.kenstaana503.workers.dev/admin",
+   "open": "OPEN DROPS\n\n1\n\nwheels accepting spins\n\nSpawn a lucky drop\n\nSpawning a tier closes its curr",
+   "drops": "WHEEL BATCHES\n\nDrops control\n1 recent\nDROP\tTIER\tSLOTS USED\tSTATUS\tSPAWNED\tACTION\n#605fc872b\tSilver Drop\t0 / 100\tOPEN\tDec 21, 12:07 PM\t\nClose\n\nPAYOUT QUEUE\n\nCash-out requests\n0 pending\n\nNo cash-out requests yet.\n\nAdd a main-prize win\n\nPins a winner to the top marquee and pushes the same win to the live feed.\n\nWin",
+   "main": "ke. Every adjustment is recorded in the rider's ledger.\n\nRider email\nAmount (₱)\nNote\nApply to balance\n\nWHEEL BATCHES\n\nDrops control\n1 recent\nDROP\tTIER\tSLOTS USED\tSTATUS\tSPAWNED\tACTION\n#605fc872b\tSilver Drop\t0 / 100\tOPEN\tDec 21, 12:07 PM\t\nClose\n\nPAYOUT QUEUE\n\nCash-out requests\n0 pending\n\nNo cash-out requests yet.\n\nAdd a main-prize win\n\nPins a winner to the top marquee and pushes the same win to the live feed.\n\nWinner name\nPrize\nWheel\nStamp to marquee + feed\n\nCURRENT MARQUEE\n\nJM Alvarez · ₱10,000\nKristine P. · 1 Car\nAte Rhea · ₱25,000\nMark B. · 2 Cars\nCarlo M. · ₱100,000\nJessa T. · Full Fleet\nBroadcast a feed event\n\nSends one event to every connected rider through the live feed worker.\n\nEvent type\nRider name\nMessage\nAmount (optional)\nBroadcast to live feed\n\nRIDER ROSTER\n\nAccounts\n1 shown\nRIDER\tEMAIL\tUNITS\tBALANCE\tTOTAL EARNED\tJOINED\nrider.one ADMIN\trider.one@example.com\t1\t₱25,000\t₱0\tDec 21"
   }
  },
  "error": null,
- "at": "2026-12-21 17:08:40"
+ "at": "2026-12-21 17:08:46"
 }
