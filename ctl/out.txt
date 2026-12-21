@@ -1,32 +1,15 @@
-# id: padfix1
-# ran: 2026-12-21 16:32:37  elapsed: 17s  host: GitHub Actions 1000000152
+# id: padlog2
+# ran: 2026-12-21 16:36:14  elapsed: 0s  host: GitHub Actions 1000000152
 
-PYB64=QzpcaG9zdGVkdG9vbGNhY2hlXHdpbmRvd3NcUHl0aG9uXDMuMTIuMTBceDY0XHB5dGhvbi5leGU=
-EXISTS=True
-SHOTS=ev_daemon.log:726,ev_daemon.py:15668,ev_env.json:438
-PROC=7316 IkM6XGhvc3RlZHRvb2xjYWNoZVx3aW5kb3dzXFB5dGhvblwzLjEyLjEwXHg2NFxweXRob24uZXhlIiAgLXUgQzpcc2hvdHNcZXZfZGFlbW9uLnB5IA==
-powershell.exe : Exception calling "ReadAllBytes" with "1" argument(s): "The process cannot access the file 
-'C:\shots\ev_daemon.log' 
-At D:\a\_temp\968fe4a0-9291-4049-8d09-ed6a19d5b3c6.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Exception calli...ev_daemon.log' :String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-because it is being used by another process."
-At D:\a\_temp\order.ps1:8 char:41
-+ ... emon.log) { "LOG=" + [Convert]::ToBase64String([IO.File]::ReadAllByte ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
-    + FullyQualifiedErrorId : IOException
- 
-CMDB64=Y21kLmV4ZSAvYyAiIkM6L2hvc3RlZHRvb2xjYWNoZS93aW5kb3dzL1B5dGhvbi8zLjEyLjEwL3g2NC9weXRob24uZXhlIiAtdSBDOi9zaG90cy9ldl9kYWVtb24ucHkgPiBDOi9zaG90cy9ldl9kYWVtb24ubG9nIDI+JjEi
-CREATED=904 rv=0
-Exception calling "ReadAllBytes" with "1" argument(s): "The process cannot access the file 'C:\shots\ev_daemon.log' 
-because it is being used by another process."
-At D:\a\_temp\order.ps1:19 char:1
-+ "LOG2=" + [Convert]::ToBase64String([IO.File]::ReadAllBytes("C:/shots ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
-    + FullyQualifiedErrorId : IOException
- 
+PROC=7024
+== LOGTEXT ==
+QzpcaG9zdGVkdG9vbGNhY2hlXHdpbmRvd3NcUHl0aG9uXDMuMTIuMTBceDY0XExpYlxzaXRlLXBhY2thZ2VzXGNhbW91Y29yZVxjYW1vdWZveFxfX2luaXRfXy5weTo2OiBGdXR1cmVXYXJuaW5nOiBDYW1vdWZveCBpcyBub3cgQ2Ftb3VjYXQuIEluc3RhbGwgdGhlIGBjYW1vdWNhdGAgcGFja2FnZSBhbmQgdXNlIGBjYW1vdWNhdGAgd2hlcmUgeW91IHVzZWQgYGNhbW91Zm94YDogYGltcG9ydCBjYW1vdWNhdGAsIHRoZSBgY2Ftb3VjYXRgIGNvbW1hbmQgYW5kIENBTU9VQ0FUXyogZW52aXJvbm1lbnQgdmFyaWFibGVzLiBUaGUgYGNhbW91Zm94YCBuYW1lIHN0aWxsIHdvcmtzIGZvciBub3cu
+ICBhbGlhcyhnbG9iYWxzKCksICJjYW1vdWNvcmUuY2Ftb3VjYXQiKQ==
+ZW52IGxvYWQgZXJyIFVuZXhwZWN0ZWQgVVRGLTggQk9NIChkZWNvZGUgdXNpbmcgdXRmLTgtc2lnKTogbGluZSAxIGNvbHVtbiAxIChjaGFyIDAp
+Ym9vdCBzdGFydA==
+cHV0X3RleHQgY3RsL2V2b3V0Lmpzb24=
+cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
+cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
+cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
+cHV0X3RleHQgZXJyIEhUVFBFcnJvciBIVFRQIEVycm9yIDQwMTogVW5hdXRob3JpemVk
+Ym9vdCBkb25l
