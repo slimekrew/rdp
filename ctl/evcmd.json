@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 1000,
- "id": "pe65bae"
+ "action": "eval",
+ "js": "()=>({url:location.href,greet:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0]})",
+ "id": "pda88ec"
 }
