@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-wheel-1440.png",
- "full": true,
- "timeout_s": 120,
- "id": "p8c071d"
+ "action": "click",
+ "selector": "button:has-text(\"Spin Silver Drop\")",
+ "wait": 120,
+ "timeout": 15000,
+ "id": "p429c9d"
 }
