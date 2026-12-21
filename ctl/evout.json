@@ -1,28 +1,20 @@
 {
- "id": "pbc9202",
+ "id": "p098b0c",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/dashboard",
-   "greeting": "Good day, Rider Two.",
-   "nav": [
-    "/dashboard",
-    "/dashboard",
-    "/fleet",
-    "/wheel",
-    "/wallet",
-    "/invite",
-    "/wallet",
-    "/fleet",
-    "/wallet",
-    "/fleet",
-    "/wheel",
-    "/fleet",
-    "/fleet",
-    "/wallet"
-   ]
+  "url": "https://padala.kenstaana503.workers.dev/fleet",
+  "title": "Fleet — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1446,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 18:04:00"
+ "at": "2026-12-21 18:04:31"
 }
