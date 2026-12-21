@@ -1,5 +1,5 @@
 {
  "action": "eval",
- "js": "(() => ({methods:[...document.querySelectorAll('input[name=\"method\"]')].map(i=>({v:i.value,c:i.checked}))}))()",
- "id": "p31c6cc"
+ "js": "(() => { const rb=document.querySelector('input[name=\"method\"][value=\"gcash\"]'); if (rb) rb.click(); return !!rb; })()",
+ "id": "p7da078"
 }
