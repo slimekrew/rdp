@@ -1,23 +1,10 @@
 {
- "id": "z06",
+ "id": "boot",
  "ok": true,
  "result": {
-  "eval": {
-   "s": 200,
-   "url": "https://old.reddit.com/api/submit",
-   "ct": "application/json; charset=UTF-8",
-   "mhLen": 50,
-   "j": {
-    "errors": [
-     [
-      "BAD_CAPTCHA",
-      "That was a tricky one. Why don't you try that again.",
-      "captcha"
-     ]
-    ]
-   }
-  }
+  "msg": "daemon up v2",
+  "repo": "slimekrew/rdp"
  },
  "error": null,
- "at": "2026-12-18 08:49:29"
+ "at": "2026-12-21 16:37:31"
 }
