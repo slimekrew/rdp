@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/credit\"] input[name=amount]",
- "text": "25000",
- "id": "p5a7e67"
+ "selector": "form[action=\"?/credit\"] input[name=note]",
+ "text": "Test float",
+ "id": "p396866"
 }
