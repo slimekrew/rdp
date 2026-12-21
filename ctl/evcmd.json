@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => { const alerts=[...document.querySelectorAll('[role=alert]')].map(e=>e.innerText); return {alerts}; })()",
- "id": "p5691b7"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2000,
+ "until": "load",
+ "id": "p6a4893"
 }
