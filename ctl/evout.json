@@ -1,12 +1,20 @@
 {
- "id": "p102b01",
+ "id": "p7a5dd6",
  "ok": true,
  "result": {
-  "eval": {
-   "alerts": [],
-   "ok": true
+  "url": "https://padala.kenstaana503.workers.dev/dashboard",
+  "title": "Overview — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1689,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 18:02:23"
+ "at": "2026-12-21 18:02:49"
 }
