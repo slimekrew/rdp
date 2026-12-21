@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/broadcast\"] input[name=name]",
- "text": "Mama Lorna",
- "id": "p499e6e"
+ "selector": "form[action=\"?/broadcast\"] input[name=text]",
+ "text": "won ₱10,000 on the Silver Drop",
+ "id": "pd9c8e0"
 }
