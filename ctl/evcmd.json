@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,3000), forms:[...document.querySelectorAll('form')].map(f=>({action:f.getAttribute('action'),fields:[...f.elements].map(e=>e.name||e.tagName).slice(0,8)})), selects:[...document.querySelectorAll('select')].map(s=>({name:s.name,opts:[...s.options].map(o=>o.value+':'+o.text)}))}))()",
- "id": "p632ee9"
+ "action": "fill",
+ "selector": "form[action=\"?/credit\"] input[name=email]",
+ "text": "rider.one@example.com",
+ "id": "p1b832e"
 }
