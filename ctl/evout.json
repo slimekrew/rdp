@@ -1,11 +1,20 @@
 {
- "id": "p508e19",
+ "id": "p1b8d5a",
  "ok": true,
  "result": {
-  "eval": {
-   "checked": true
+  "url": "https://padala.kenstaana503.workers.dev/admin",
+  "title": "Dispatch desk — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 2055,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:07:05"
+ "at": "2026-12-21 17:07:11"
 }
