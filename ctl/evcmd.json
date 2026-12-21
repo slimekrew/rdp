@@ -1,6 +1,7 @@
 {
- "action": "fill",
- "selector": "form[action=\"?/credit\"] input[name=note]",
- "text": "Reject test float",
- "id": "p2f14d0"
+ "action": "click",
+ "selector": "form[action=\"?/credit\"] button[type=submit]",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p7353e3"
 }
