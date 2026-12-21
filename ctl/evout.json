@@ -1,20 +1,12 @@
 {
- "id": "p74d2d0",
+ "id": "pf698b4",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/fleet",
-  "title": "Fleet — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1423,
-   "h": 1522,
-   "iw": 1440,
-   "ih": 1000
+  "eval": {
+   "url": "https://padala.kenstaana503.workers.dev/fleet",
+   "main": "FLEET BOARD\n\nFund a ride.\n\nEach unit pays a fixed whole-peso amount every 24 hours. Buy as many as your balance allows — every vehicle starts its own clock the moment it's funded.\n\nBALANCE\n₱0\nBicycle joined your fleet — ₱60/day starts ticking.\n\nYOUR FLEET RIGHT NOW\n\n1 unit · ₱60 per day\n\nInvite bonus pays your inviter 10% of every purchase.\nBARANGAY CLASS\n×1 funded\nBicycle\n₱200\n\nShort hops, narrow streets, zero fuel. The cheapest seat on the fleet.\n\nDAILY PAYOUT\n\n₱60\n/ day\n\nBACK IN\n\n4 days\n\nNeed ₱200 more\n\nStarts paying at the next 24-hour tick. Inviter earns 10%.\n\nCITY CLASS\n#car\nCar\n₱800\n\nSame-day runs with a boot full of parcels and air-con for the rider.\n\nDAILY PAYOUT\n\n₱220\n/ day\n\nBACK I"
   }
  },
  "error": null,
- "at": "2026-12-21 17:05:04"
+ "at": "2026-12-21 17:05:07"
 }
