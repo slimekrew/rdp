@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/broadcast\"] input[name=text]",
- "text": "checked in with a parcel",
- "id": "p1f667a"
+ "selector": "form[action=\"?/broadcast\"] input[name=amount]",
+ "text": "123",
+ "id": "p23dfe8"
 }
