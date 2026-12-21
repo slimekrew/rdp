@@ -1,21 +1,20 @@
 {
- "id": "pf65d18",
+ "id": "pb350f2",
  "ok": true,
  "result": {
-  "shot": "padala-invite-768.png",
-  "url": "https://padala.kenstaana503.workers.dev/invite",
-  "title": "Invite — Padala",
+  "url": "https://padala.kenstaana503.workers.dev/admin",
+  "title": "Dispatch desk — Padala",
   "viewport": {
    "width": 768,
    "height": 1024
   },
   "scroll": {
    "w": 751,
-   "h": 1130,
+   "h": 3125,
    "iw": 768,
    "ih": 1024
   }
  },
  "error": null,
- "at": "2026-12-21 18:14:19"
+ "at": "2026-12-21 18:14:25"
 }
