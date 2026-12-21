@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 1200,
- "id": "p29bd2b"
+ "action": "eval",
+ "js": "(() => ({alerts:[...document.querySelectorAll('[role=alert]')].map(e=>e.innerText.instance)}))()",
+ "id": "paf84c7"
 }
