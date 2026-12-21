@@ -1,5 +1,5 @@
 {
  "action": "eval",
- "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,2200), forms:[...document.querySelectorAll('form')].map(f=>({action:f.getAttribute('action'),fields:[...f.elements].map(e=>e.name+':'+e.tagName+(e.type?'('+e.type+')':'')).slice(0,12)})), opts:[...document.querySelectorAll('select option')].map(o=>o.value+':'+o.text)}))()",
- "id": "pd71e1f"
+ "js": "(() => ({methods:[...document.querySelectorAll('input[name=\"method\"]')].map(i=>({v:i.value,c:i.checked}))}))()",
+ "id": "p31c6cc"
 }
