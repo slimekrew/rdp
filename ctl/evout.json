@@ -1,20 +1,24 @@
 {
- "id": "p3c5df4",
+ "id": "p2523f6",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/",
-  "title": "Padala — fund a delivery vehicle, collect every day",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1423,
-   "h": 3751,
-   "iw": 1440,
-   "ih": 1000
+  "eval": {
+   "title": "Padala — fund a delivery vehicle, collect every day",
+   "h1": "Your fleet clocks in.\nEvery single day.",
+   "overflowX": -17,
+   "fonts": [
+    "Alfa Slab One",
+    "Archivo Variable",
+    "DM Sans Variable",
+    "IBM Plex Mono",
+    "Instrument Serif"
+   ],
+   "liveText": "Live depot feed\n\nWins, cash-outs and fleet payouts as they land.\n\nLIVE\n\nKim A. cashed out ₱850 via GCash\n\nJUST NOW\n\nMiguel S. collected ₱1,000 from a Cargo Truck route\n\nJUST NOW\n\nSir Ram cashed out ₱12,000 via GCash",
+   "hasGcash": true,
+   "hasMaya": true,
+   "hasGotyme": true
   }
  },
  "error": null,
- "at": "2026-12-21 16:48:58"
+ "at": "2026-12-21 16:49:04"
 }
