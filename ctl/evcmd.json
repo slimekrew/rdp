@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => document.body.innerText.match(/PAYOUT QUEUE[\\s\\S]{0,320}/)?.[0])()",
- "id": "pb29c24"
+ "action": "viewport",
+ "width": 390,
+ "height": 844,
+ "wait": 500,
+ "id": "p2f7fb2"
 }
