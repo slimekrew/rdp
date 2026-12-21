@@ -1,12 +1,21 @@
 {
- "id": "pdf6b48",
+ "id": "p6fde4d",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/wallet",
-   "main": "WALLET & PAYOUTS\n\nSend it to your bank.\n\nCash out your balance to GCash, Maya or GoTyme Bank from ₱100. Requests land at the dispatch desk and show their status right here.\n\nAVAILABLE\n₱14,550\n\nAVAILABLE BALANCE\n\n₱14,550\n\nready to cash out or reinvest\n\nTOTAL EARNED\n\n₱1,350\n\nfleet, wheel and invite income\n\nCASH-OUTS\n\n₱0\n\npaid out · 1 pending request\n\nRequest a cash-out\n\nBalance ₱14,550 · minimum ₱100 per request.\n\nPayout rail\nGCASH\nMAYA\nGOTYME BANK\nGCash mobile number\n\n11-digit mobile number starting with 09.\n\nGCash account name\nAmount (₱)\n\nWhole pesos only. Available: ₱14,550.\n\nRequest cash-out to GCash\n\nThe amount is held from your balance the moment you request it. If the request is rejected, it returns to your wallet automatically.\n\nPAYOUT HISTORY\n\nCash-out requests\n1 total\n\n₱500 · GCash\n\n0917 ••• 4567 · Rider One\n\nDEC 21, 12:29 PM\n\nPENDING\n\nMONEY TRAIL\n\nLedger\nLAST 10 ENTRIES\nENTRY\tWHEN\tAMOUNT\n\n\nGCash cash-out · •••••••4567\n\nCASHOUT\n\n\tDec 21, 12:29 PM\t-₱500\n\n\nDiamond Drop landed on ₱1,000\n\nWHEEL_PRIZE\n\n\tDec 21, 12:24 PM\t+₱1,000\n\n\nDiamond Drop spin\n\nWHEEL_FEE\n\n\tDec 21, 12:24 PM\t-₱10,000\n\n\nGold Drop landed on ₱300\n\nWHEEL_PRIZE\n\n\tDec 21, 12:15 PM\t+₱300\n\n\nGold Drop spin\n\nWHEEL_FEE\n\n\tDec 21, 12:15 PM\t-₱1,000\n\n\nSilver Drop landed on ₱50\n\nWHEEL_PRIZE\n\n\tDec 21, 12:13 PM\t+₱50\n\n\nSilver Drop spin\n\nWHEEL_FEE\n\n\tDec 21, 12:13 PM\t-₱300\n\n\nTest float\n\nADMIN\n\n\tDec 21, 12:06 PM\t+₱25,000\n\n\nBicycle added to your fleet\n\nPURCHASE\n\n\tDec 21, 12:05 PM\t-₱200\n\n\nWelcome bonus\n\nWELCOME\n\n\tDec 21, 12:02 "
+  "shot": "padala-wallet-pending.png",
+  "url": "https://padala.kenstaana503.workers.dev/wallet",
+  "title": "Wallet — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1800,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:30:36"
+ "at": "2026-12-21 17:30:43"
 }
