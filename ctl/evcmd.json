@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/cashout\"] button[type=submit]",
- "wait": 3000,
- "timeout": 15000,
- "id": "p8778fc"
+ "action": "wait",
+ "ms": 1500,
+ "id": "p750bc0"
 }
