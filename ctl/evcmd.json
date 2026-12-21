@@ -1,7 +1,5 @@
 {
- "action": "shot",
- "name": "padala-wheel-diamond-result.png",
- "full": true,
- "timeout_s": 120,
- "id": "p662248"
+ "action": "eval",
+ "js": "(() => ({url:location.href, bal:document.body.innerText.match(/BALANCE\\n₱[\\d,]+/)?.[0], slots:[...document.body.innerText.matchAll(/SLOTS USED\\n(\\d+ \\/ \\d+)/g)].map(m=>m[1]), recent:document.body.innerText.match(/YOUR SPINS[\\s\\S]{0,300}/)?.[0]}))()",
+ "id": "pa7139f"
 }
