@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,1800), buttons:[...document.querySelectorAll('button')].map((b,i)=>i+':'+b.innerText.trim().slice(0,40)).slice(0,30), forms:[...document.querySelectorAll('form')].map(f=>({action:f.getAttribute('action'),fields:[...f.elements].map(e=>e.name||e.tagName).slice(0,10)}))}))()",
- "id": "pafa39b"
+ "action": "shot",
+ "name": "padala-fleet-1440.png",
+ "full": true,
+ "timeout_s": 120,
+ "id": "pbc15a6"
 }
