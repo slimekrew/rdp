@@ -1,41 +1,11 @@
 {
- "id": "p9cfeff",
+ "id": "p508e19",
  "ok": true,
  "result": {
   "eval": {
-   "inputs": [
-    {
-     "type": "radio",
-     "name": "kind",
-     "value": "silver",
-     "checked": true,
-     "placeholder": ""
-    },
-    {
-     "type": "radio",
-     "name": "kind",
-     "value": "gold",
-     "checked": false,
-     "placeholder": ""
-    },
-    {
-     "type": "radio",
-     "name": "kind",
-     "value": "diamond",
-     "checked": false,
-     "placeholder": ""
-    },
-    {
-     "type": "number",
-     "name": "slots",
-     "value": "100",
-     "checked": false,
-     "placeholder": ""
-    }
-   ],
-   "btn": "Spawn Silver Drop"
+   "checked": true
   }
  },
  "error": null,
- "at": "2026-12-21 17:07:00"
+ "at": "2026-12-21 17:07:05"
 }
