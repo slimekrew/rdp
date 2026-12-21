@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/invite",
- "wait": 2200,
- "until": "load",
- "id": "pb1e19a"
+ "action": "eval",
+ "js": "(() => ({text:document.querySelector('main')?.innerText.slice(0,900)}))()",
+ "id": "p301c2b"
 }
