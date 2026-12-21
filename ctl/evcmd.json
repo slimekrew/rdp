@@ -1,5 +1,5 @@
 {
  "action": "eval",
- "js": "(() => { const f=document.querySelector('form[action=\"?/spawn\"]'); return {html:f.innerHTML.slice(0,1200)}; })()",
- "id": "p833a9e"
+ "js": "(() => { const f=document.querySelector('form[action=\"?/spawn\"]'); return {inputs:[...f.querySelectorAll('input')].map(i=>({type:i.type,name:i.name,value:i.value,checked:i.checked,placeholder:i.placeholder})), btn:f.querySelector('button')?.innerText}; })()",
+ "id": "p9cfeff"
 }
