@@ -1,5 +1,7 @@
 {
- "action": "wait",
- "ms": 1200,
- "id": "p242015"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2000,
+ "until": "load",
+ "id": "pa6d4cc"
 }
