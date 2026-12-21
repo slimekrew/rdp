@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/spawn\"] button[type=submit]",
- "wait": 4000,
- "timeout": 15000,
- "id": "p236215"
+ "action": "wait",
+ "ms": 1500,
+ "id": "p6ecee6"
 }
