@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-wallet-pending.png",
- "full": true,
- "timeout_s": 120,
- "id": "p6fde4d"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2500,
+ "until": "load",
+ "id": "pd5f157"
 }
