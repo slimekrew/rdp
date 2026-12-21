@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 800,
- "id": "p4a9652"
+ "action": "eval",
+ "js": "(() => { const f=document.querySelector('form[action=\"/logout\"]'); if(f) f.querySelector('button').click(); return !!f; })()",
+ "id": "p7e5fc7"
 }
