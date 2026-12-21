@@ -1,5 +1,5 @@
 {
  "action": "eval",
- "js": "(() => ({msg:document.querySelector('main')?.innerText.match(/[^\\n]*Drop[^\\n]*/g)?.slice(0,4), body:document.querySelector('main')?.innerText.slice(0,260)}))()",
- "id": "pf0edf3"
+ "js": "(() => { const f=document.querySelector('form[action=\"?/spawn\"]'); const rb=f.querySelector('input[name=\"kind\"][value=\"gold\"]'); rb.click(); return {checked:rb.checked}; })()",
+ "id": "p7276b2"
 }
