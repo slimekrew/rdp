@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/wallet",
- "wait": 2200,
- "until": "load",
- "id": "p2af6e3"
+ "action": "eval",
+ "js": "(() => ({bal:document.body.innerText.match(/AVAILABLE\\n₱[\\d,]+/)?.[0], pend:document.body.innerText.match(/CASH-OUTS\\n[\\s\\S]{0,60}/)?.[0], hist:document.body.innerText.match(/PAYOUT HISTORY[\\s\\S]{0,180}/)?.[0]}))()",
+ "id": "p9e8caa"
 }
