@@ -1,22 +1,21 @@
 {
- "id": "p19747b",
+ "id": "p71ccc5",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/wheel",
-   "overflow": -17,
-   "sw": 751,
-   "iw": 768,
+  "shot": "padala-wheel-768.png",
+  "url": "https://padala.kenstaana503.workers.dev/wheel",
+  "title": "Lucky Drop — Padala",
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "scroll": {
+   "w": 751,
    "h": 2989,
-   "bad": [
-    "DIV.marquee-track",
-    "DIV.flex shrink-0 items-center",
-    "SPAN.mx-4 inline-flex items-center gap-2 text",
-    "SPAN.font-heading font-bold tracking-tight te",
-    "SPAN.text-paper/50"
-   ]
+   "iw": 768,
+   "ih": 1024
   }
  },
  "error": null,
- "at": "2026-12-21 18:13:34"
+ "at": "2026-12-21 18:13:40"
 }
