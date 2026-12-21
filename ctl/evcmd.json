@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, body:document.body.innerText.slice(0,420), alerts:[...document.querySelectorAll('[role=alert], .alert, [data-alert]')].map(e=>e.innerText)}))()",
- "id": "p64cb77"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2500,
+ "until": "load",
+ "id": "paba811"
 }
