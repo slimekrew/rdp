@@ -1,18 +1,20 @@
 {
- "id": "pa7139f",
+ "id": "pfc8205",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/wheel",
-   "bal": "BALANCE\n₱15,050",
-   "slots": [
-    "1 / 100",
-    "1 / 100",
-    "1 / 100"
-   ],
-   "recent": "YOUR SPINS\n\nRecent drops\n\nDiamond Drop\n\nDEC 21, 12:24 PM\n\n+₱1,000\n\nGold Drop\n\nDEC 21, 12:15 PM\n\n+₱300\n\nSilver Drop\n\nDEC 21, 12:13 PM\n\n+₱50\nHow the drop works\nThe dispatch desk spawns Silver, Gold and Diamond drops with a limited number of spins.\nEach spin costs the tier price from your wallet and claims one s"
+  "url": "https://padala.kenstaana503.workers.dev/wallet",
+  "title": "Wallet — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1744,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:27:13"
+ "at": "2026-12-21 17:28:00"
 }
