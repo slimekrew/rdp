@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "button:has-text(\"Spin Silver Drop\")",
- "wait": 120,
- "timeout": 15000,
- "id": "p429c9d"
+ "action": "eval",
+ "js": "async () => {\n  const g = document.querySelector('svg[role=img] g[transform^=\"rotate\"]');\n  const read = () => { const m = g.getAttribute('transform').match(/rotate\\(([-0-9.]+)/); return m ? parseFloat(m[1]) : null; };\n  const samples = [];\n  const t0 = performance.now();\n  for (let i=0;i<22;i++) { samples.push([Math.round(performance.now()-t0), Math.round(read())]); await new Promise(r=>setTimeout(r,250)); }\n  const btn = [...document.querySelectorAll('button')].find(b=>b.innerText.includes('Spin'));\n  return { samples, final: Math.round(read()), btnDisabled: btn?.disabled, btnText: btn?.innerText, cardText: document.querySelector('svg[role=img]')?.closest('div')?.parentElement?.innerText.slice(-400) };\n}",
+ "id": "pe39167"
 }
