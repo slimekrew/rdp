@@ -1,31 +1,20 @@
 {
- "id": "pb653f6",
+ "id": "pad93b2",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/dashboard",
-   "title": "Overview — Padala",
-   "nav": [
-    "/dashboard|Padala FLEET PAYOUT DESK",
-    "/dashboard|Overview",
-    "/fleet|Fleet",
-    "/wheel|Lucky Drop",
-    "/wallet|Wallet",
-    "/invite|Invite",
-    "/admin|Dispatch desk",
-    "/wallet|WALLET ₱200",
-    "/fleet|Fund a vehicle",
-    "/wallet|Cash out",
-    "/fleet|Add a ride",
-    "/fleet|Manage fleet",
-    "/fleet|Fund your first ride",
-    "/wallet|Full wallet",
-    "/invite|Invite page →"
-   ],
-   "greeting": "Good day, Rider One.",
-   "code": "PADECRLE"
+  "url": "https://padala.kenstaana503.workers.dev/fleet",
+  "title": "Fleet — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1446,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:03:05"
+ "at": "2026-12-21 17:04:14"
 }
