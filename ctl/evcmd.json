@@ -1,7 +1,6 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/admin",
- "wait": 2000,
- "until": "load",
- "id": "p3dcaad"
+ "action": "fill",
+ "selector": "form[action=\"?/highlight\"] input[name=name]",
+ "text": "Mama Lorna",
+ "id": "p89e433"
 }
