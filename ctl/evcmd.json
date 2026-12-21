@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/credit\"] input[name=email]",
- "text": "rider.one@example.com",
- "id": "p1b832e"
+ "selector": "form[action=\"?/credit\"] input[name=amount]",
+ "text": "25000",
+ "id": "p5a7e67"
 }
