@@ -1,20 +1,21 @@
 {
- "id": "p5a86f0",
+ "id": "p8c071d",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/wheel",
-   "main": "LUCKY DROP BOARD\n\nSpin the depot wheel.\n\nOne spin per rider, per drop. The pointer always slows for a main prize before it settles — so keep your eyes on the rim.\n\nBALANCE\n₱25,000\n\nSILVER TIER\n\nSilver Drop\n₱300\n\nThree hundred to spin. Ten grand or a car on the board.\n\n₱10,000\n1 Car\n+ cash fillers\nSLOTS USED\n0 / 100\n₱50₱10,000₱50₱100₱501 Car₱50₱60SILVER₱300\nSpin Silver Drop · ₱300\n\n100 of 100 slots still open.\n\nGOLD TIER\n\nGold Drop\n₱1,000\n\nA thousand to spin. Twenty-five grand, two cars or a bike up top.\n\n₱25,000\n2 Cars\n1 Bike\n+ cash fillers\nSLOTS USED\n0 / 100\n₱300₱25,000₱3002 Cars₱3001 Bike₱300₱500GOLD₱1,000\nSpin Gold Drop · ₱1,000\n\n100 of 100 slots still open.\n\nDIAMOND TIER\n\nDiamond Drop\n₱10,000\n\nTen thousand to spin. A hundred grand or one of every vehicle.\n\n₱100,000\nFull Fleet\n+ cash fillers\nSLOTS USED\n0 / 100\n₱1,000₱100,000₱1,000₱2,500₱1,000₱5,000₱1,000Full FleetDIAMOND₱10,000\nSpin Diamond Drop · ₱10,000\n\n100 of 100 slots still open.\n\nYOUR SPINS\n\nRecent drops\n\nYou haven't spun a drop yet. Open drops are above.\n\nHow the drop works\nThe dispatch desk spawns Silver, Gold and Diamond drops with a limited number of spins.\nEach spin costs the tier price from your wallet and claims one slot.\nThe wheel always teases a main prize and lands on the lowest cash filler beside it — silver ₱50, gold ₱300, diamond ₱1,000.\nPrizes are credited to your wallet the instant the pointer stops.",
-   "buttons": [
-    "0:",
-    "1:",
-    "2:Spin Silver Drop · ₱300",
-    "3:Spin Gold Drop · ₱1,000",
-    "4:Spin Diamond Drop · ₱10,000"
-   ],
-   "svgs": 15
+  "shot": "padala-wheel-1440.png",
+  "url": "https://padala.kenstaana503.workers.dev/wheel",
+  "title": "Lucky Drop — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 1340,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:11:50"
+ "at": "2026-12-21 17:11:56"
 }
