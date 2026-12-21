@@ -1,4 +1,8 @@
 {
  "action": "launch",
- "id": "p5fdb7e"
+ "viewport": {
+  "width": 1440,
+  "height": 1000
+ },
+ "id": "p1c2223"
 }
