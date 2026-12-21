@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => {\n const fonts=[...new Set([...document.fonts].filter(f=>f.status==='loaded').map(f=>f.family))];\n return {title:document.title, h1:document.querySelector('h1')?.innerText, overflowX:document.documentElement.scrollWidth-window.innerWidth, fonts, liveText:document.body.innerText.match(/Live depot feed[\\s\\S]{0,200}/)?.[0]||null, hasGcash:!!document.querySelector('img[src*=\"gcash\"]'), hasMaya:!!document.querySelector('img[src*=\"maya\"]'), hasGotyme:!!document.querySelector('img[src*=\"gotyme\"]')};\n})()",
- "id": "p2523f6"
+ "action": "viewport",
+ "width": 1440,
+ "height": 1000,
+ "wait": 900,
+ "id": "p5e7cbf"
 }
