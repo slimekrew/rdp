@@ -1,7 +1,9 @@
 {
- "action": "shot",
- "name": "padala-spin-gold-result.png",
- "full": true,
+ "action": "launch",
+ "viewport": {
+  "width": 1440,
+  "height": 1000
+ },
  "timeout_s": 120,
- "id": "p415f26"
+ "id": "pb6a222"
 }
