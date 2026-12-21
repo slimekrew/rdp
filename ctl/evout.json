@@ -1,21 +1,20 @@
 {
- "id": "pb662b9",
+ "id": "p7c26bb",
  "ok": true,
  "result": {
-  "shot": "padala-wheel-390.png",
-  "url": "https://padala.kenstaana503.workers.dev/wheel",
-  "title": "Lucky Drop — Padala",
+  "url": "https://padala.kenstaana503.workers.dev/wallet",
+  "title": "Wallet — Padala",
   "viewport": {
    "width": 390,
    "height": 844
   },
   "scroll": {
    "w": 373,
-   "h": 3188,
+   "h": 2424,
    "iw": 390,
    "ih": 844
   }
  },
  "error": null,
- "at": "2026-12-21 18:12:11"
+ "at": "2026-12-21 18:12:17"
 }
