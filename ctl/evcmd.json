@@ -1,6 +1,5 @@
 {
- "action": "click",
- "selector": "form[action=\"?/spawn\"] button[type=submit]",
- "wait": 2500,
- "id": "p34486d"
+ "action": "eval",
+ "js": "(() => ({msg:document.querySelector('main')?.innerText.match(/[^\\n]*Drop[^\\n]*/g)?.slice(0,4), body:document.querySelector('main')?.innerText.slice(0,260)}))()",
+ "id": "pf0edf3"
 }
