@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 1200,
- "id": "p27b96f"
+ "action": "eval",
+ "js": "(() => ({url:location.href, greeting:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0], nav:[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')).filter(Boolean).slice(0,14)}))()",
+ "id": "pbc9202"
 }
