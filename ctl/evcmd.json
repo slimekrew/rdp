@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/dashboard",
- "wait": 2000,
- "until": "load",
- "id": "p7a5dd6"
+ "action": "eval",
+ "js": "(() => { const f=document.querySelector('form[action=\"/logout\"]'); if(!f) return 'no form'; f.querySelector('button').click(); return 'clicked'; })()",
+ "id": "p57a692"
 }
