@@ -1,5 +1,5 @@
 {
- "action": "eval",
- "js": "(() => { const f=document.querySelector('form[action=\"/logout\"]'); if(f) f.querySelector('button').click(); return !!f; })()",
- "id": "pbc700a"
+ "action": "wait",
+ "ms": 2500,
+ "id": "p2e365d"
 }
