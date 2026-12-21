@@ -1,24 +1,9 @@
 {
- "id": "p31c6cc",
+ "id": "p7da078",
  "ok": true,
  "result": {
-  "eval": {
-   "methods": [
-    {
-     "v": "gcash",
-     "c": true
-    },
-    {
-     "v": "maya",
-     "c": false
-    },
-    {
-     "v": "gotyme",
-     "c": false
-    }
-   ]
-  }
+  "eval": true
  },
  "error": null,
- "at": "2026-12-21 17:28:59"
+ "at": "2026-12-21 17:29:06"
 }
