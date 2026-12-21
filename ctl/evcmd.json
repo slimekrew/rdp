@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,1800), buttons:[...document.querySelectorAll('button')].map((b,i)=>i+':'+b.innerText.trim().slice(0,60)), svgs:document.querySelectorAll('svg').length}))()",
- "id": "p5a86f0"
+ "action": "shot",
+ "name": "padala-wheel-1440.png",
+ "full": true,
+ "timeout_s": 120,
+ "id": "p8c071d"
 }
