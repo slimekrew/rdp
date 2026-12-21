@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 1200,
- "id": "pfcff5a"
+ "action": "eval",
+ "js": "(() => ({alerts:[...document.querySelectorAll('[role=alert]')].map(e=>e.innerText), ok:document.body.innerText.includes('Broadcast sent')}))()",
+ "id": "p102b01"
 }
