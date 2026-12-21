@@ -1,37 +1,20 @@
 {
- "id": "p4586ca",
+ "id": "pf1e420",
  "ok": true,
  "result": {
-  "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/login",
-   "inputs": [
-    {
-     "name": "email",
-     "id": "login-email",
-     "type": "email"
-    },
-    {
-     "name": "password",
-     "id": "login-password",
-     "type": "password"
-    },
-    {
-     "name": "cf-turnstile-response",
-     "id": "cf-chl-widget-kouho_response",
-     "type": "hidden"
-    },
-    {
-     "name": "cf-turnstile-response",
-     "id": "",
-     "type": "hidden"
-    }
-   ],
-   "token": [
-    666,
-    666
-   ]
+  "url": "https://padala.kenstaana503.workers.dev/login",
+  "title": "Log in — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1440,
+   "h": 1000,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:22:32"
+ "at": "2026-12-21 17:23:27"
 }
