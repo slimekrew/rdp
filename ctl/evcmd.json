@@ -1,7 +1,7 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/fleet",
- "wait": 2200,
- "until": "load",
- "id": "p098b0c"
+ "action": "click",
+ "selector": "button:has-text(\"Fund Bicycle\")",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p04b34d"
 }
