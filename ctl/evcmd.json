@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/broadcast\"] input[name=name]",
- "text": "Test Broadcaster",
- "id": "pb72690"
+ "selector": "form[action=\"?/broadcast\"] input[name=text]",
+ "text": "log check",
+ "id": "p0c396d"
 }
