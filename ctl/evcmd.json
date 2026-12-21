@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, greeting:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0], nav:[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')).filter(Boolean).slice(0,14)}))()",
- "id": "pbc9202"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/fleet",
+ "wait": 2200,
+ "until": "load",
+ "id": "p098b0c"
 }
