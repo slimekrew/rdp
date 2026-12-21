@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,700)}))()",
- "id": "pf698b4"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2500,
+ "until": "load",
+ "id": "p1060fc"
 }
