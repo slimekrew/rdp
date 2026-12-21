@@ -1,8 +1,7 @@
 {
- "id": "p8c071d",
+ "id": "p429c9d",
  "ok": true,
  "result": {
-  "shot": "padala-wheel-1440.png",
   "url": "https://padala.kenstaana503.workers.dev/wheel",
   "title": "Lucky Drop — Padala",
   "viewport": {
@@ -17,5 +16,5 @@
   }
  },
  "error": null,
- "at": "2026-12-21 17:11:56"
+ "at": "2026-12-21 17:13:32"
 }
