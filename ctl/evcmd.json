@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => { const s=document.querySelector('form[action=\"?/broadcast\"] select[name=kind]'); const o=[...s.options].find(o=>o.value.includes('win')); s.value=o.value; s.dispatchEvent(new Event('change',{bubbles:true})); return o.value; })()",
- "id": "p621913"
+ "action": "fill",
+ "selector": "form[action=\"?/broadcast\"] input[name=name]",
+ "text": "Mama Lorna",
+ "id": "p499e6e"
 }
