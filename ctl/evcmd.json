@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-dashboard-768.png",
- "full": true,
- "timeout_s": 120,
- "id": "p80eabc"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/wheel",
+ "wait": 2200,
+ "until": "load",
+ "id": "p83457a"
 }
