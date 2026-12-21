@@ -1,12 +1,7 @@
 {
- "id": "pf0edf3",
- "ok": true,
- "result": {
-  "eval": {
-   "msg": null,
-   "body": null
-  }
- },
- "error": null,
- "at": "2026-12-21 17:07:23"
+ "id": "p7276b2",
+ "ok": false,
+ "result": null,
+ "error": "Error: Page.evaluate: can't access property \"querySelector\", f is null\n@debugger eval code line 311 > eval:1:77\n@debugger eval code line 311 > eval:1:173\nevaluate@debugger eval code:311:30\n@debugger eval code:1:44\n@debugger eval code:1:3\n\n   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\_frame.py\", line 345, in evaluate\n    await self._channel.send(\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 76, in send\n    return await self._connection.wrap_api_call(\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\playwright\\_impl\\_connection.py\", line 632, in wrap_api_call\n    raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nplaywright._impl._errors.Error: Page.evaluate: can't access property \"querySelector\", f is null\n@debugger eval code line 311 > eval:1:77\n@debugger eval code line 311 > eval:1:173\nevaluate@debugger eval code:311:30\n@debugger eval code:1:44\n@debugger eval code:1:3\n\n",
+ "at": "2026-12-21 17:07:27"
 }
