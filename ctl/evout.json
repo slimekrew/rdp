@@ -1,21 +1,20 @@
 {
- "id": "p8b04eb",
+ "id": "pfe6b07",
  "ok": true,
  "result": {
-  "shot": "padala-dashboard-1440.png",
-  "url": "https://padala.kenstaana503.workers.dev/dashboard",
-  "title": "Overview — Padala",
+  "url": "https://padala.kenstaana503.workers.dev/register",
+  "title": "Create an account — Padala",
   "viewport": {
    "width": 1440,
    "height": 1000
   },
   "scroll": {
-   "w": 1423,
-   "h": 1689,
+   "w": 1440,
+   "h": 1000,
    "iw": 1440,
    "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 16:55:41"
+ "at": "2026-12-21 17:02:26"
 }
