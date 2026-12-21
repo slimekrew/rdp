@@ -1,5 +1,5 @@
 {
  "action": "eval",
- "js": "(() => ({main:document.querySelector('main')?.innerText.slice(0,500)}))()",
- "id": "pb48117"
+ "js": "(() => { const f=document.querySelector('form[action=\"?/spawn\"]'); return {html:f.innerHTML.slice(0,1200)}; })()",
+ "id": "p833a9e"
 }
