@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/admin",
- "wait": 2000,
- "until": "load",
- "id": "p775e96"
+ "action": "eval",
+ "js": "(() => (document.body.innerText.match(/PAYOUT QUEUE[\\s\\S]{0,260}/)?.[0]||''))()",
+ "id": "pa96e8d"
 }
