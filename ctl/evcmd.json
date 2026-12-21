@@ -1,5 +1,5 @@
 {
- "action": "wait",
- "ms": 1500,
- "id": "pd9a60b"
+ "action": "eval",
+ "js": "(() => ({url:location.href, body:document.body.innerText.slice(0,420), alerts:[...document.querySelectorAll('[role=alert], .alert, [data-alert]')].map(e=>e.innerText)}))()",
+ "id": "p64cb77"
 }
