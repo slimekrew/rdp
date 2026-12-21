@@ -1,6 +1,5 @@
 {
- "action": "fill",
- "selector": "form[action=\"?/highlight\"] input[name=prize]",
- "text": "₱10,000",
- "id": "pbf57e3"
+ "action": "eval",
+ "js": "(() => { const s=document.querySelector('form[action=\"?/highlight\"] select[name=wheel]'); if(!s) return 'no select'; const o=[...s.options].find(o=>o.value.includes('Silver')); s.value=o.value; s.dispatchEvent(new Event('change',{bubbles:true})); return o.value; })()",
+ "id": "p20e69e"
 }
