@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, body:document.body.innerText.slice(0,120)}))()",
- "id": "p37b380"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/register?ref=PADECRLE",
+ "wait": 9000,
+ "until": "load",
+ "id": "p3d4a56"
 }
