@@ -1,21 +1,10 @@
 {
- "id": "p415f26",
+ "id": "boot",
  "ok": true,
  "result": {
-  "shot": "padala-spin-gold-result.png",
-  "url": "https://padala.kenstaana503.workers.dev/wheel",
-  "title": "Lucky Drop — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1423,
-   "h": 1388,
-   "iw": 1440,
-   "ih": 1000
-  }
+  "msg": "daemon up v4 async",
+  "repo": "slimekrew/rdp"
  },
  "error": null,
- "at": "2026-12-21 17:15:17"
+ "at": "2026-12-21 17:16:38"
 }
