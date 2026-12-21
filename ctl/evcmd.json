@@ -1,7 +1,6 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/admin",
- "wait": 2200,
- "until": "load",
- "id": "pcd3f06"
+ "action": "fill",
+ "selector": "form[action=\"?/credit\"] input[name=email]",
+ "text": "rider.two@example.com",
+ "id": "pfc581e"
 }
