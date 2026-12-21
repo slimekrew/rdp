@@ -1,20 +1,69 @@
 {
- "id": "pe6a1bd",
+ "id": "p2efe14",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/register",
-  "title": "Create an account — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1440,
-   "h": 1000,
-   "iw": 1440,
-   "ih": 1000
+  "eval": {
+   "tokenLen": 688,
+   "iframe": null,
+   "inputs": [
+    {
+     "tag": "INPUT",
+     "type": "email",
+     "name": "email",
+     "id": "register-email",
+     "text": "",
+     "placeholder": "you@email.com",
+     "href": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "password",
+     "name": "password",
+     "id": "register-password",
+     "text": "",
+     "placeholder": "At least 8 characters",
+     "href": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "text",
+     "name": "ref",
+     "id": "register-ref",
+     "text": "",
+     "placeholder": "PADXXXXX",
+     "href": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "hidden",
+     "name": "cf-turnstile-response",
+     "id": "cf-chl-widget-bhzpj_response",
+     "text": "",
+     "placeholder": "",
+     "href": ""
+    },
+    {
+     "tag": "INPUT",
+     "type": "hidden",
+     "name": "cf-turnstile-response",
+     "id": "",
+     "text": "",
+     "placeholder": "",
+     "href": ""
+    },
+    {
+     "tag": "BUTTON",
+     "type": "submit",
+     "name": "",
+     "id": "",
+     "text": "Create account & claim ₱200",
+     "placeholder": "",
+     "href": ""
+    }
+   ],
+   "body": "Padala\nWELCOME CAPITAL\n₱200 to start.\nA fleet to\nbuild.\n\nEvery new rider lands with ₱200 — enough to put a Bicycle on the road right away. Fund more rides as your balance grows.\n\n24-hour payouts\nHuman-checked signup\n\nNEW RIDER\n\nOpen your depot.\n\nEmail and password is all it takes. Your first ₱200 is already on the house.\n\nEmail address\nPassword\n\nUse 8+ characters. Never reuse a password.\n\nInvite code\n(optional)\nCreate account & claim ₱200\n\nAlready riding with us? Log in"
   }
  },
  "error": null,
- "at": "2026-12-21 16:53:19"
+ "at": "2026-12-21 16:53:23"
 }
