@@ -1,6 +1,7 @@
 {
- "action": "viewport",
- "width": 1440,
- "height": 1000,
- "id": "pa4ecf5"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/register",
+ "wait": 11000,
+ "until": "load",
+ "id": "pe6a1bd"
 }
