@@ -1,5 +1,5 @@
 {
- "id": "pe1d260",
+ "id": "pe51b63",
  "ok": true,
  "result": {
   "url": "https://padala.kenstaana503.workers.dev/admin",
@@ -9,12 +9,12 @@
    "height": 1000
   },
   "scroll": {
-   "w": 1440,
-   "h": 1000,
+   "w": 1423,
+   "h": 2043,
    "iw": 1440,
    "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:10:01"
+ "at": "2026-12-21 17:10:09"
 }
