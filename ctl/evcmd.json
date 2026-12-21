@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => (document.body.innerText.match(/OPEN DROPS[\\s\\S]{0,30}/)?.[0]||'')+' | '+(document.body.innerText.match(/WHEEL BATCHES[\\s\\S]{0,420}/)?.[0]||''))()",
- "id": "p880b35"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/admin",
+ "wait": 2200,
+ "until": "load",
+ "id": "pc3236d"
 }
