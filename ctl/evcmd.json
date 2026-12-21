@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/cashout\"] input[name=account]",
- "text": "09179876543",
- "id": "pa7b69c"
+ "selector": "form[action=\"?/cashout\"] input[name=accountName]",
+ "text": "Rider Two",
+ "id": "p626700"
 }
