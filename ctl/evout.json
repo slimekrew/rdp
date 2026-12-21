@@ -1,20 +1,13 @@
 {
- "id": "p709e0e",
+ "id": "pfe87f3",
  "ok": true,
  "result": {
-  "url": "https://padala.kenstaana503.workers.dev/dashboard",
-  "title": "Overview — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1423,
-   "h": 1689,
-   "iw": 1440,
-   "ih": 1000
+  "eval": {
+   "url": "https://padala.kenstaana503.workers.dev/dashboard",
+   "greeting": "Good day, Rider One.",
+   "admin": true
   }
  },
  "error": null,
- "at": "2026-12-21 18:06:02"
+ "at": "2026-12-21 18:06:08"
 }
