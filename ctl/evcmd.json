@@ -1,7 +1,7 @@
 {
- "action": "viewport",
- "width": 768,
- "height": 1024,
- "wait": 500,
- "id": "p09935a"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/dashboard",
+ "wait": 2200,
+ "until": "load",
+ "id": "pbfb4c2"
 }
