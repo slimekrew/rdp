@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/invite",
- "wait": 2000,
- "until": "load",
- "id": "pc315a5"
+ "action": "eval",
+ "js": "(() => ({text:document.querySelector('main')?.innerText.slice(0,1100), links:[...document.querySelectorAll('a')].map(a=>a.href).filter(h=>h.includes('register')||h.includes('invite')), inputs:[...document.querySelectorAll('input')].map(i=>i.value)}))()",
+ "id": "p088d87"
 }
