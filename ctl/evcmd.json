@@ -1,5 +1,5 @@
 {
  "action": "eval",
- "js": "(() => ({bal:document.body.innerText.match(/AVAILABLE\\n₱[\\d,]+/)?.[0], pend:document.body.innerText.match(/CASH-OUTS\\n[\\s\\S]{0,60}/)?.[0], hist:document.body.innerText.match(/PAYOUT HISTORY[\\s\\S]{0,180}/)?.[0]}))()",
- "id": "p9e8caa"
+ "js": "(() => { const f=document.querySelector('form[action=\"/logout\"]'); if(f) f.querySelector('button').click(); return !!f; })()",
+ "id": "p5a0a63"
 }
