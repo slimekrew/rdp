@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "button:has-text(\"Fund Bicycle\")",
- "wait": 3000,
- "timeout": 15000,
- "id": "p74d2d0"
+ "action": "eval",
+ "js": "(() => ({url:location.href, main:document.querySelector('main')?.innerText.slice(0,700)}))()",
+ "id": "pf698b4"
 }
