@@ -1,6 +1,6 @@
 {
  "action": "fill",
- "selector": "form[action=\"?/broadcast\"] input[name=text]",
- "text": "won ₱10,000 on the Silver Drop",
- "id": "pd9c8e0"
+ "selector": "form[action=\"?/broadcast\"] input[name=amount]",
+ "text": "10000",
+ "id": "pa1e558"
 }
