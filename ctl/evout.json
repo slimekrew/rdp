@@ -1,21 +1,29 @@
 {
- "id": "p3b88c2",
+ "id": "p16bc2c",
  "ok": true,
  "result": {
-  "shot": "padala-after-register.png",
-  "url": "https://padala.kenstaana503.workers.dev/dashboard",
-  "title": "Overview — Padala",
-  "viewport": {
-   "width": 1440,
-   "height": 1000
-  },
-  "scroll": {
-   "w": 1423,
-   "h": 1689,
-   "iw": 1440,
-   "ih": 1000
+  "eval": {
+   "url": "https://padala.kenstaana503.workers.dev/dashboard",
+   "mainText": "DEPOT OVERVIEW\n\nGood day, Rider1.\n\nYour fleet has been settling while you were away. Here's where everything stands.\n\nFund a vehicle\n\nAVAILABLE BALANCE\n\n₱200\n\nFleet income is credited automatically every 24 hours. Cash out from ₱100 to GCash, Maya or GoTyme Bank.\n\nCash out\nAdd a ride\n\nFLEET INCOME\n\n₱0 / day\n\n0 units on the road\n\nTotal earned\n₱0\nInvite earnings\n₱0\n\nLucky Drop open now\n\nSilver Drop · 99 slots left\n\nOpen the wheel\n\nFLEET UNITS\n\n0\n\nacross 0 vehicle classes\n\nTOTAL EARNED\n\n₱0\n\nfleet + drops + invites\n\nINVITE EARNINGS\n\n₱0\n\n10% of invitee purchases\n\nTOTAL INVESTED\n\n₱0\n\nfunded into the fleet\n\nON THE ROAD\n\nYour fleet\nManage fleet\n\nNo vehicles on the road yet. Your ₱200 welcome capital covers a Bicycle.\n\nFund your first ride\n\nLEDGER\n\nRecent activity\nFull wallet\n\nWelcome bonus\n\nDEC 21, 11:55 AM\n\n+₱200\nLive depot feed\n\nWins and cash-outs from across the fleet.\n\nLIVE\n\nBea R. won ₱10,000 on the Silver Drop!\n\nJUST NOW\n\nTrisha L. tried the Diamond Drop and settled on ₱1,000\n\nJUST NOW\n\nKristine P. cashed out ₱4,200 via GCash\n\nJUST NOW\n\nJessa T. collected ₱1,000 from a Cargo Truck route\n\nJUST NOW\n\nJM Alvarez cashed out ₱850 via GCash\n\n1M AGO\n\nAndrea F. cashed out ₱850 via GCash\n\n1M AGO\n\nCarlo M. cashed out ₱850 via GCash\n\n2M AGO\n\nNica D. spun the Silver Drop and settled on ₱50\n\n2M AGO\n\nMark B. cashed out ₱12,000 via GCash\n\n3M AGO\n\nShare your code, earn 10%\n\nWhen a rider you invited funds a vehicle, 10% of the purchase is credited straight to your wallet.\n\nPADUDY4Q\nInvite page →",
+   "links": [
+    "/dashboard|Padala\nFLEET PAYOUT DESK",
+    "/dashboard|Overview",
+    "/fleet|Fleet",
+    "/wheel|Lucky Drop",
+    "/wallet|Wallet",
+    "/invite|Invite",
+    "/wallet|WALLET\n₱200",
+    "/fleet|Fund a vehicle",
+    "/wallet|Cash out",
+    "/fleet|Add a ride",
+    "/wheel|Open the wheel",
+    "/fleet|Manage fleet",
+    "/fleet|Fund your first ride",
+    "/wallet|Full wallet",
+    "/invite|Invite page →"
+   ]
   }
  },
  "error": null,
- "at": "2026-12-21 16:55:15"
+ "at": "2026-12-21 16:55:36"
 }
