@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, title:document.title, nav:[...document.querySelectorAll('a')].map(a=>a.getAttribute('href')+'|'+a.innerText.trim().replace(/\\s+/g,' ').slice(0,30)).filter(x=>x.includes('|')).slice(0,25), greeting:document.body.innerText.match(/Good (day|evening|morning), [^\\n]+/)?.[0]||null, code:document.body.innerText.match(/PAD[A-Z0-9]{5}/)?.[0]||null}))()",
- "id": "pb653f6"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/fleet",
+ "wait": 2500,
+ "until": "load",
+ "id": "pad93b2"
 }
