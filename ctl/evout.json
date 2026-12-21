@@ -1,34 +1,24 @@
 {
- "id": "pd71e1f",
+ "id": "p31c6cc",
  "ok": true,
  "result": {
   "eval": {
-   "url": "https://padala.kenstaana503.workers.dev/wallet",
-   "main": "WALLET & PAYOUTS\n\nSend it to your bank.\n\nCash out your balance to GCash, Maya or GoTyme Bank from ₱100. Requests land at the dispatch desk and show their status right here.\n\nAVAILABLE\n₱15,050\n\nAVAILABLE BALANCE\n\n₱15,050\n\nready to cash out or reinvest\n\nTOTAL EARNED\n\n₱1,350\n\nfleet, wheel and invite income\n\nCASH-OUTS\n\n₱0\n\npaid out · 0 pending requests\n\nRequest a cash-out\n\nBalance ₱15,050 · minimum ₱100 per request.\n\nPayout rail\nGCASH\nMAYA\nGOTYME BANK\nGCash mobile number\n\n11-digit mobile number starting with 09.\n\nGCash account name\nAmount (₱)\n\nWhole pesos only. Available: ₱15,050.\n\nRequest cash-out to GCash\n\nThe amount is held from your balance the moment you request it. If the request is rejected, it returns to your wallet automatically.\n\nPAYOUT HISTORY\n\nCash-out requests\n0 total\n\nNo cash-outs requested yet.\n\nYour first request will show up here with live status updates.\n\nMONEY TRAIL\n\nLedger\nLAST 9 ENTRIES\nENTRY\tWHEN\tAMOUNT\n\n\nDiamond Drop landed on ₱1,000\n\nWHEEL_PRIZE\n\n\tDec 21, 12:24 PM\t+₱1,000\n\n\nDiamond Drop spin\n\nWHEEL_FEE\n\n\tDec 21, 12:24 PM\t-₱10,000\n\n\nGold Drop landed on ₱300\n\nWHEEL_PRIZE\n\n\tDec 21, 12:15 PM\t+₱300\n\n\nGold Drop spin\n\nWHEEL_FEE\n\n\tDec 21, 12:15 PM\t-₱1,000\n\n\nSilver Drop landed on ₱50\n\nWHEEL_PRIZE\n\n\tDec 21, 12:13 PM\t+₱50\n\n\nSilver Drop spin\n\nWHEEL_FEE\n\n\tDec 21, 12:13 PM\t-₱300\n\n\nTest float\n\nADMIN\n\n\tDec 21, 12:06 PM\t+₱25,000\n\n\nBicycle added to your fleet\n\nPURCHASE\n\n\tDec 21, 12:05 PM\t-₱200\n\n\nWelcome bonus\n\nWELCOME\n\n\tDec 21, 12:02 PM\t+₱200",
-   "forms": [
+   "methods": [
     {
-     "action": "/logout",
-     "fields": [
-      ":BUTTON(submit)"
-     ]
+     "v": "gcash",
+     "c": true
     },
     {
-     "action": "?/cashout",
-     "fields": [
-      ":FIELDSET(fieldset)",
-      "method:INPUT(radio)",
-      "method:INPUT(radio)",
-      "method:INPUT(radio)",
-      "account:INPUT(text)",
-      "accountName:INPUT(text)",
-      "amount:INPUT(text)",
-      ":BUTTON(submit)"
-     ]
+     "v": "maya",
+     "c": false
+    },
+    {
+     "v": "gotyme",
+     "c": false
     }
-   ],
-   "opts": []
+   ]
   }
  },
  "error": null,
- "at": "2026-12-21 17:28:06"
+ "at": "2026-12-21 17:28:59"
 }
