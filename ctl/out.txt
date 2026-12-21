@@ -1,56 +1,14 @@
-# id: padsetup2
-# ran: 2026-12-21 16:25:02  elapsed: 58s  host: GitHub Actions 1000000152
+# id: padsetup3
+# ran: 2026-12-21 16:26:50  elapsed: 14s  host: GitHub Actions 1000000152
 
-PY=C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
-Python 3.12.10
-== pip install camoufox ==
-Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
-Downloading rich_click-1.9.9-py3-none-any.whl (71 kB)
-Downloading runs-1.3.0-py3-none-any.whl (6.4 kB)
-Downloading screeninfo-0.9.0-py3-none-any.whl (24 kB)
-Downloading ua_parser-1.0.2-py3-none-any.whl (31 kB)
-Downloading ua_parser_builtins-202610-py3-none-any.whl (90 kB)
-Downloading xmod-1.10.0-py3-none-any.whl (4.7 kB)
-Downloading zstandard-0.26.0-cp312-cp312-win_amd64.whl (541 kB)
-   ---------------------------------------- 541.8/541.8 kB 18.6 MB/s  0:00:00
-Installing collected packages: ansicon, zstandard, xmod, wcwidth, urllib3, ua-parser-builtins, typing_extensions, screeninfo, readchar, pyyaml, pysocks, pygments, orjson, numpy, mdurl, maxminddb, language-tags, jinxed, indexed-zstd, idna, h11, greenlet, charset_normalizer, certifi, ua_parser, runs, requests, pyee, markdown-it-py, httpcore, cursory, blessed, anyio, rich, playwright, myuri, httpx, editor, rich-click, inquirer, fpgen, camoucore, camoucat, camoufox
-
-Successfully installed ansicon-1.89.0 anyio-4.16.0 blessed-1.53.0 camoucat-0.5.12 camoucore-0.8.3 camoufox-0.5.11 certifi-2026.11.20 charset_normalizer-3.5.3 cursory-2.1.0 editor-2.0.1 fpgen-1.3.0 greenlet-3.5.6 h11-0.16.0 httpcore-1.0.9 httpx-0.29.0 idna-3.22 indexed-zstd-1.7.2 inquirer-3.4.1 jinxed-2.1.1 language-tags-1.3.2 markdown-it-py-4.4.0 maxminddb-3.3.0 mdurl-0.1.2 myuri-5.1.1 numpy-2.5.5 orjson-3.13.0 playwright-1.62.0 pyee-13.0.1 pygments-2.21.0 pysocks-1.7.1 pyyaml-6.0.5 readchar-4.2.2 requests-2.34.2 rich-15.0.0 rich-click-1.9.9 runs-1.3.0 screeninfo-0.9.0 typing_extensions-4.16.0 ua-parser-builtins-202610 ua_parser-1.0.2 urllib3-2.8.1 wcwidth-0.9.6 xmod-1.10.0 zstandard-0.26.0
-== camoufox fetch ==
-https://github.com/daijro/camoucat/releases/download/v159.0-beta.48/camoucat-15
-9.0-beta.48-win.x86_64.zip
-  Downloading ----------------------------------- 1.4/1.4 GB 177.8 MB/s 0:00:00
-Extracting Camoucat: 
-C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
-9.0-beta.48-680adb4f
-  Extracting ---------------------------------------- 100%
-
-Camoucat v159.0-beta.48 installed.
-Path: 
-C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
-9.0-beta.48-680adb4f
-  Downloading GeoIP AIO by daijro ------------- 54.3/54.3 MB 545.3 MB/s 0:00:00
-  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
-powershell.exe : Downloading fpgen model model-2/2026: 
-At D:\a\_temp\968fe4a0-9291-4049-8d09-ed6a19d5b3c6.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Downloading fpgen model model-2/2026: :String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
-== verify ==
-camoufox ok C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoufox\__init__.py
-python.exe : C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
-FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
-`import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
-now.
-At D:\a\_temp\order.ps1:11 char:1
-+ & $py -c "from camoufox.sync_api import Camoufox; import camoufox; pr ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+CREATED: 3596 0
+C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
-== cache ==
-
+env load err Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)
+boot start
+put_text ctl/evout.json
+put_text err HTTPError HTTP Error 401: Unauthorized
+put_text err HTTPError HTTP Error 401: Unauthorized
+put_text err HTTPError HTTP Error 401: Unauthorized
+put_text err HTTPError HTTP Error 401: Unauthorized
+boot done
