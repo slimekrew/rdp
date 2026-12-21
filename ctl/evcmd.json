@@ -1,5 +1,6 @@
 {
- "action": "eval",
- "js": "(() => ({url:location.href, title:document.title, text:document.body.innerText.slice(0,600), cookies:document.cookie}))()",
- "id": "p2a35da"
+ "action": "shot",
+ "name": "padala-after-register.png",
+ "timeout_s": 120,
+ "id": "p3b88c2"
 }
