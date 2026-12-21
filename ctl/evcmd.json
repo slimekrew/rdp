@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => (document.body.innerText.match(/CASH-OUTS[\\s\\S]{0,90}/)?.[0]||'')+' || '+(document.body.innerText.match(/PAYOUT HISTORY[\\s\\S]{0,300}/)?.[0]||''))()",
- "id": "p655b4b"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/invite",
+ "wait": 2000,
+ "until": "load",
+ "id": "pc315a5"
 }
