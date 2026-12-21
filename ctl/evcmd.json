@@ -1,7 +1,5 @@
 {
- "action": "click",
- "selector": "button[type=submit]",
- "wait": 3000,
- "timeout": 15000,
- "id": "p17d57c"
+ "action": "eval",
+ "js": "(() => ({url:location.href, title:document.title, err:document.querySelector('[role=alert]')?.innerText||null}))()",
+ "id": "p825593"
 }
