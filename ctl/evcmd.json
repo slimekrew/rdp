@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => { const t=document.querySelector('main')?.innerText||''; const f=[...document.querySelectorAll('form')].filter(f=>(f.getAttribute('action')||'').includes('withdraw')||(f.getAttribute('action')||'').includes('cash')||(f.getAttribute('action')||'').includes('payout')); return {queue:t.match(/PAYOUT QUEUE[\\s\\S]{0,600}/)?.[0], forms:[...document.querySelectorAll('form[action]')].map(f=>f.getAttribute('action')+' | '+f.innerText.trim().replace(/\\n/g,'/').slice(0,60))}; })()",
- "id": "p8bab99"
+ "action": "click",
+ "selector": "form[action=\"?/withdrawal\"]:has(button:has-text(\"Mark paid\")) button",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p012be6"
 }
