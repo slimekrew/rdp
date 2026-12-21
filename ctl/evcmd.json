@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-wheel-390.png",
- "full": true,
- "timeout_s": 120,
- "id": "pb662b9"
+ "action": "open",
+ "url": "https://padala.kenstaana503.workers.dev/wallet",
+ "wait": 2200,
+ "until": "load",
+ "id": "p7c26bb"
 }
