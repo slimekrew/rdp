@@ -1,21 +1,20 @@
 {
- "id": "p6fde4d",
+ "id": "pd5f157",
  "ok": true,
  "result": {
-  "shot": "padala-wallet-pending.png",
-  "url": "https://padala.kenstaana503.workers.dev/wallet",
-  "title": "Wallet — Padala",
+  "url": "https://padala.kenstaana503.workers.dev/admin",
+  "title": "Dispatch desk — Padala",
   "viewport": {
    "width": 1440,
    "height": 1000
   },
   "scroll": {
    "w": 1423,
-   "h": 1800,
+   "h": 2092,
    "iw": 1440,
    "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:30:43"
+ "at": "2026-12-21 17:33:51"
 }
