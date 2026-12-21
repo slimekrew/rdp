@@ -1,7 +1,6 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/admin",
- "wait": 2000,
- "until": "load",
- "id": "p6a4893"
+ "action": "fill",
+ "selector": "form[action=\"?/broadcast\"] input[name=name]",
+ "text": "Test Broadcaster",
+ "id": "p0f413a"
 }
