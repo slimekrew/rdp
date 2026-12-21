@@ -1,6 +1,7 @@
 {
- "action": "fill",
- "selector": "form[action=\"?/spawn\"] input[name=slots]",
- "text": "100",
- "id": "pa51643"
+ "action": "click",
+ "selector": "form[action=\"?/spawn\"] button[type=submit]",
+ "wait": 4000,
+ "timeout": 15000,
+ "id": "p4dad81"
 }
