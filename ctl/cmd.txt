@@ -1,20 +1,4 @@
-# id: padfix1
-$ErrorActionPreference = "Continue"
-$py = (Get-Command python -ErrorAction SilentlyContinue).Source
-if (-not $py) { $py = "C:/hostedtoolcache/windows/Python/3.12.10/x64/python.exe" }
-"PYB64=" + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($py))
-"EXISTS=" + (Test-Path $py)
-"SHOTS=" + ((Get-ChildItem C:/shots -ErrorAction SilentlyContinue | ForEach-Object { $_.Name + ":" + $_.Length }) -join ",")
-Get-CimInstance Win32_Process -Filter "Name='python.exe'" | ForEach-Object { "PROC=" + $_.ProcessId + " " + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes([string]$_.CommandLine)) }
-if (Test-Path C:/shots/ev_daemon.log) { "LOG=" + [Convert]::ToBase64String([IO.File]::ReadAllBytes("C:/shots/ev_daemon.log")) }
-Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like "*ev_daemon*" } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
-Start-Sleep -Seconds 2
-Remove-Item C:/shots/ev_daemon.log -ErrorAction SilentlyContinue
-$pyf = $py -replace "\\", "/"
-$inner = '"' + $pyf + '" -u C:/shots/ev_daemon.py > C:/shots/ev_daemon.log 2>&1'
-$cmdline = 'cmd.exe /c "' + $inner + '"'
-"CMDB64=" + [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($cmdline))
-$r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = $cmdline }
-"CREATED=" + $r.ProcessId + " rv=" + $r.ReturnValue
-Start-Sleep -Seconds 15
-"LOG2=" + [Convert]::ToBase64String([IO.File]::ReadAllBytes("C:/shots/ev_daemon.log"))
+# id: padlog2
+Get-CimInstance Win32_Process -Filter "Name='python.exe'" | ForEach-Object { "PROC=" + $_.ProcessId }
+"== LOGTEXT =="
+Get-Content C:/shots/ev_daemon.log -ErrorAction SilentlyContinue | Select-Object -Last 40 | ForEach-Object { [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes([string]$_)) }
