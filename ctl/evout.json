@@ -1,16 +1,20 @@
 {
- "id": "p088d87",
+ "id": "p3dcaad",
  "ok": true,
  "result": {
-  "eval": {
-   "text": "INVITE PROGRAM\n\nBring the barkada.\n\nShare your code or link. Every time someone you invited funds a vehicle, 10% of that purchase lands in your wallet instantly — with no cap.\n\nINVITE EARNINGS\n₱0\n\nRIDERS INVITED\n\n0\n\nsigned up with your code\n\nCOMMISSION RATE\n\n10%\n\nof every vehicle purchase\n\nINVITE EARNINGS\n\n₱0\n\ncredited straight to your wallet\n\nYOUR INVITE PASS\nOne code. Ten percent. Forever.\n\nDrop the link in a group chat or hand over the code. When your invitee funds a Bicycle, Car, Cargo Truck, Ship or Plane, your bonus is calculated on the spot.\n\nINVITE CODE\n\nPADECRLE\nCopy code\n\nINVITE LINK\n\nhttps://padala.kenstaana503.workers.dev/register?ref=PADECRLE\nCopy link\nShare\n\nYOUR CREW\n\nInvited riders\n0 joined\n\nNo one has used your code yet.\n\nShare your invite link to start earning 10% of every vehicle your crew funds.",
-   "links": [
-    "https://padala.kenstaana503.workers.dev/invite",
-    "https://wa.me/?text=Ride%20with%20Padala%20%E2%80%94%20fund%20a%20delivery%20bike%20and%20collect%20daily%20payouts.%20Use%20my%20invite%20code%20PADECRLE%3A%20https%3A%2F%2Fpadala.kenstaana503.workers.dev%2Fregister%3Fref%3DPADECRLE"
-   ],
-   "inputs": []
+  "url": "https://padala.kenstaana503.workers.dev/admin",
+  "title": "Dispatch desk — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 2092,
+   "iw": 1440,
+   "ih": 1000
   }
  },
  "error": null,
- "at": "2026-12-21 17:37:45"
+ "at": "2026-12-21 17:38:30"
 }
