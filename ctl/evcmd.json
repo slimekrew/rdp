@@ -1,5 +1,7 @@
 {
- "action": "eval",
- "js": "(() => { const s=document.querySelector('form[action=\"?/highlight\"] select[name=wheel]'); if(!s) return 'no select'; const o=[...s.options].find(o=>o.value.includes('Silver')); s.value=o.value; s.dispatchEvent(new Event('change',{bubbles:true})); return o.value; })()",
- "id": "p20e69e"
+ "action": "click",
+ "selector": "form[action=\"?/highlight\"] button[type=submit]",
+ "wait": 3000,
+ "timeout": 15000,
+ "id": "p9f318e"
 }
