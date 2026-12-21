@@ -1,9 +1,20 @@
 {
- "id": "p880b35",
+ "id": "pc3236d",
  "ok": true,
  "result": {
-  "eval": "OPEN DROPS\n\n2\n\nwheels accepting spins\n\nS | WHEEL BATCHES\n\nDrops control\n2 recent\nDROP\tTIER\tSLOTS USED\tSTATUS\tSPAWNED\tACTION\n#044075182\tGold Drop\t0 / 100\tOPEN\tDec 21, 12:09 PM\t\nClose\n\n#605fc872b\tSilver Drop\t0 / 100\tOPEN\tDec 21, 12:07 PM\t\nClose\n\nPAYOUT QUEUE\n\nCash-out requests\n0 pending\n\nNo cash-out requests yet.\n\nAdd a main-prize win\n\nPins a winner to the top marquee and pushes the same win to the live feed.\n\nWinner name\nPrize\nWheel\nStamp to marquee + feed\n\nCURRENT MARQUEE"
+  "url": "https://padala.kenstaana503.workers.dev/admin",
+  "title": "Dispatch desk — Padala",
+  "viewport": {
+   "width": 1440,
+   "height": 1000
+  },
+  "scroll": {
+   "w": 1423,
+   "h": 2043,
+   "iw": 1440,
+   "ih": 1000
+  }
  },
  "error": null,
- "at": "2026-12-21 17:10:17"
+ "at": "2026-12-21 17:10:24"
 }
