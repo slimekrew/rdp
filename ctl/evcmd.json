@@ -1,7 +1,5 @@
 {
- "action": "open",
- "url": "https://padala.kenstaana503.workers.dev/wallet",
- "wait": 2200,
- "until": "load",
- "id": "p95943e"
+ "action": "eval",
+ "js": "(() => { const rb=document.querySelector('input[name=\"method\"][value=\"maya\"]'); rb.click(); return rb.checked; })()",
+ "id": "p48ae6e"
 }
