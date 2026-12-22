@@ -1,8 +1,9 @@
 {
  "action": "clicktext",
- "text": "Check In",
+ "text": "Watch & Earn",
  "exact": true,
- "wait": 2000,
- "timeout_s": 40,
- "id": "a_chk2"
+ "nth": 0,
+ "wait": 2500,
+ "timeout_s": 50,
+ "id": "a_task1"
 }
