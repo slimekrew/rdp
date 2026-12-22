@@ -1,7 +1,13 @@
 {
- "id": "a_play1",
- "ok": false,
- "result": null,
- "error": "TimeoutError: Timeout 12000ms exceeded: click element is not enabled\nython\\3.12.10\\x64\\Lib\\concurrent\\futures\\_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"C:\\shots\\ev_daemon.py\", line 213, in dispatch\n    await loc.first.click(timeout=int(cmd.get(\"timeout\", 12000)))\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\myuri\\actions.py\", line 121, in run_async\n    item = flow.throw(error) if error is not None else flow.send(value)\n                                                       ^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\_humanize_playwright.py\", line 221, in _timed\n    return (yield from flow)\n            ^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\_humanize_playwright.py\", line 268, in flow\n    yield from _reach(actions, locator, name, params, timeout)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\_humanize_playwright.py\", line 251, in _reach\n    raise PlaywrightTimeoutError(f'Timeout {timeout:g}ms exceeded: {name} {missed}') from None\nplaywright._impl._errors.TimeoutError: Timeout 12000ms exceeded: click element is not enabled\n",
- "at": "2026-12-22 11:00:15"
+ "id": "a_mod2",
+ "ok": true,
+ "result": {
+  "eval": {
+   "text": "sored Ad\n\n2:10 · Toyota · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nCoca-Cola America250 Anthem — Sponsored Ad\n\n3:06 · Coca-Cola · Official Ad\n\n+₱58\nWatch & Earn\nSHORT VIDEO\nApple Holiday Film — Sponsored Ad\n\n3:56 · Apple · Official Ad\n\n+₱58\nWatch & Earn\nMaligayang Pasko!\nTasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\nStart Verified Watch Session\n0%\nWatch Retention: 0s / 90s\n3s Heartbeats Verified: 0 • Keep tab focused\nPress Play to Start Verification Timer",
+   "ifr": [],
+   "vid": []
+  }
+ },
+ "error": null,
+ "at": "2026-12-22 11:00:19"
 }
