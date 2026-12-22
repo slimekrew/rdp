@@ -1,7 +1,8 @@
 {
- "id": "a_home",
+ "id": "a_shot1",
  "ok": true,
  "result": {
+  "shot": "auro_dash1.png",
   "url": "https://aureoview.top/",
   "title": "AurumReel: Start with $15.00 & watch short videos",
   "viewport": {
@@ -23,5 +24,5 @@
   ]
  },
  "error": null,
- "at": "2026-12-22 10:56:18"
+ "at": "2026-12-22 10:56:24"
 }
