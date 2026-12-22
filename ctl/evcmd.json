@@ -1,1 +1,1 @@
-{"action": "frames", "id": "d37924791", "timeout_s": 90}
+{"action": "eval", "js": "()=>document.body.innerText.slice(-400)", "id": "d37928057", "timeout_s": 90}
