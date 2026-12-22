@@ -1,1 +1,1 @@
-{"action": "click", "selector": ".Dialog_sheet__SnlAz div.absolute button", "nth": 0, "wait": 5000, "id": "d37913284", "timeout_s": 90}
+{"action": "frames", "id": "d37924791", "timeout_s": 90}
