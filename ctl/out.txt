@@ -1,18 +1,36 @@
-# id: paddaemon6
-# ran: 2026-12-22 10:03:39  elapsed: 8s  host: GitHub Actions 1000000157
+# id: boot0101
+# ran: 2026-12-22 10:16:50  elapsed: 84s  host: GitHub Actions 1000000157
 
-powershell.exe : Exception calling "WriteAllBytes" with "2" argument(s): "Could not find a part of the path 
-'C:\shots\ev_daemon4.py'."
+PY: C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+Name: camoufox
+Version: 0.5.11
+Summary: Camoufox is now Camoucat: install camoucat instead
+== fetch ==
+Path: 
+C:\Users\runneradmin\AppData\Local\camoucat\camoucat\Cache\browsers\official\15
+9.0-beta.48-680adb4f
+  Downloading GeoIP AIO by daijro ------------- 54.3/54.3 MB 263.9 MB/s 0:00:00
+  Extracting GeoIP AIO by daijro  ---------------------------------------- 100%
+powershell.exe : Downloading fpgen model model-2/2026: 
 At D:\a\_temp\c668eb9d-baf5-4e7c-9d43-d61962c3b5c0.ps1:61 char:17
 + ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Exception calli...v_daemon4.py'.":String) [], RemoteException
+    + CategoryInfo          : NotSpecified: (Downloading fpgen model model-2/2026: :String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-At D:\a\_temp\order.ps1:5 char:1
-+ [IO.File]::WriteAllBytes("C:/shots/ev_daemon4.py", [Convert]::FromBas ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
-    + FullyQualifiedErrorId : DirectoryNotFoundException
+https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
+== smoke ==
+ver <module 'camoucore.camoucat.__version__' from 'C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\camoucat\\__version__.py'>
+python.exe : C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
+FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
+`import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
+now.
+At D:\a\_temp\order.ps1:23 char:1
++ & $py -u C:\shots\camo_smoke.py 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
  
-CREATED=4968
+  alias(globals(), "camoucore.camoucat")
+UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0
+URL: https://aureoview.top/ TITLE: AurumReel: Start with $15.00 & watch short videos COOKIES: ['_ui_a', 'ft_lp_vid']
