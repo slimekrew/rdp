@@ -1,6 +1,7 @@
 {
- "action": "eval",
- "js": "()=>{\n const t=document.body.innerText;\n const btns=Array.from(document.querySelectorAll('button')).map((b,i)=>i+':'+((b.innerText||'').trim().slice(0,40))+(b.getAttribute('aria-label')?('['+b.getAttribute('aria-label')+']'):''));\n const links=Array.from(document.querySelectorAll('a')).map((a,i)=>((a.innerText||'').trim().slice(0,30))+' -> '+(a.getAttribute('href')||''));\n return {text:t.slice(0,2500), btns:btns.slice(0,60), links:links.slice(0,40)};\n}",
- "timeout_s": 60,
- "id": "a_dump1"
+ "action": "click",
+ "selector": "button[aria-label=\"Close\"]",
+ "wait": 800,
+ "timeout_s": 40,
+ "id": "a_cls"
 }
