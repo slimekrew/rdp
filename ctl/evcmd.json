@@ -1,7 +1,7 @@
 {
- "action": "shot",
- "name": "padala-admin-768.png",
- "full": true,
- "timeout_s": 120,
- "id": "p9f1b05"
+ "action": "open",
+ "url": "https://aureoview.top/",
+ "wait": 4000,
+ "timeout_s": 90,
+ "id": "a_open"
 }
