@@ -1,6 +1,6 @@
 {
  "action": "eval",
- "js": "()=>({text:document.body.innerText.slice(-500), ifr:Array.from(document.querySelectorAll('iframe')).map(e=>e.src), vid:Array.from(document.querySelectorAll('video')).map(v=>({src:v.src,cur:v.currentTime,dur:v.duration,paused:v.paused}))})",
+ "js": "()=>{\n const d=document.querySelector('.Dialog_sheet__SnlAz')||document.querySelector('[class*=Dialog_sheet]');\n if(!d) return {none:true};\n const clone=d.cloneNode(true);\n return {html: clone.outerHTML.slice(0,9000)};\n}",
  "timeout_s": 40,
- "id": "a_mod2"
+ "id": "a_modhtml"
 }
