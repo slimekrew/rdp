@@ -1,11 +1,32 @@
 {
- "id": "a_modhtml",
+ "id": "a_play2",
  "ok": true,
  "result": {
-  "eval": {
-   "html": "<div class=\"card-clean-fintech site-modal-card Dialog_sheet__SnlAz Dialog_scroll__Ov4i_ max-w-lg space-y-4\"><button type=\"button\" aria-label=\"Close task modal\" class=\"Dialog_close__gxj6u\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-x w-5 h-5\"><path d=\"M18 6 6 18\"></path><path d=\"m6 6 12 12\"></path></svg></button><div class=\"Dialog_titleRow__aHcoy space-y-1\"><div class=\"flex flex-wrap items-center gap-2\"><span class=\"text-xs text-[var(--site-muted)]\">Tasks</span><span class=\"text-xs font-extrabold font-mono text-[var(--site-success)]\">+₱87</span></div><h2 id=\"_r_6_\" class=\"text-xl font-semibold leading-snug\">Samsung Galaxy A — Sponsored Ad</h2><p class=\"text-xs text-[var(--site-muted)]\">Samsung Nigeria · <a href=\"https://www.youtube.com/watch?v=Htxo7Rgw2Io\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline\">Source</a> · <a href=\"https://www.youtube.com/watch?v=Htxo7Rgw2Io\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"underline\">Public Video</a></p></div><div class=\"space-y-4\"><div class=\"space-y-3\"><div class=\"relative w-full rounded-2xl overflow-hidden bg-black aspect-video border border-[var(--site-border)]\"><img alt=\"Samsung Galaxy A — Sponsored Ad\" class=\"w-full h-full object-cover\" src=\"https://i.ytimg.com/vi/Htxo7Rgw2Io/hqdefault.jpg\"><div class=\"absolute inset-0 bg-black/50 flex flex-col items-center justify-center gap-2\"><button type=\"button\" class=\"w-16 h-16 rounded-full bg-[var(--site-primary)] text-[var(--site-on-primary)] flex items-center justify-center shadow-xl hover:scale-105 transition-transform\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-play w-7 h-7 ml-1\"><polygon points=\"6 3 20 12 6 21 6 3\"></polygon></svg></button><span class=\"text-xs text-white font-semibold\">Start Verified Watch Session</span></div></div><div class=\"p-3.5 rounded-xl bg-current/[0.04] border border-current/10 flex items-center justify-between gap-3\"><div class=\"flex items-center gap-3\"><div class=\"relative w-12 h-12 shrink-0 flex items-center justify-center\"><svg class=\"w-12 h-12 -rotate-90\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"42\" stroke=\"currentColor\" stroke-width=\"8\" fill=\"transparent\" class=\"opacity-15\"></circle><circle cx=\"50\" cy=\"50\" r=\"42\" stroke=\"var(--site-primary)\" stroke-width=\"8\" fill=\"transparent\" stroke-dasharray=\"263.89378290154264\" stroke-dashoffset=\"263.89378290154264\"></circle></svg><span class=\"absolute text-xs font-mono font-bold\">0%</span></div><div><div class=\"text-xs font-bold flex items-center gap-1.5\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-video w-3.5 h-3.5 text-[var(--site-primary)]\"><path d=\"m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5\"></path><rect x=\"2\" y=\"6\" width=\"14\" height=\"12\" rx=\"2\"></rect></svg><span>Watch Retention: 0s / 90s</span></div><div class=\"text-[11px] text-[var(--site-muted)]\">3s Heartbeats Verified: 0 • Keep tab focused</div></div></div></div></div><button type=\"button\" disabled=\"\" class=\"w-full py-3 text-sm flex items-center justify-center gap-2 bg-current/10 text-[var(--site-muted)] rounded-[var(--site-radius)] font-semibold cursor-not-allowed\"><span>Press Play to Start Verification Timer</span></button></div></div>"
-  }
+  "url": "https://aureoview.top/",
+  "title": "AurumReel: Start with $15.00 & watch short videos",
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "scroll": {
+   "w": 1349,
+   "h": 1298,
+   "iw": 1366,
+   "ih": 768,
+   "sy": 408
+  },
+  "cookies": [
+   "_ui_a",
+   "ft_lp_vid",
+   "_ft_u",
+   "_sr_pin",
+   "__Secure-YNID",
+   "YSC",
+   "__Secure-ROLLOUT_TOKEN",
+   "VISITOR_INFO1_LIVE",
+   "VISITOR_PRIVACY_METADATA"
+  ]
  },
  "error": null,
- "at": "2026-12-22 11:00:35"
+ "at": "2026-12-22 11:01:04"
 }
