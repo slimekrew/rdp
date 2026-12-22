@@ -1,34 +1,27 @@
 {
- "id": "a_dump2",
+ "id": "a_chk2",
  "ok": true,
  "result": {
-  "eval": {
-   "text": "AurumReel\nShort videos. Real rewards. Simple every day.\n0\n₱876\nh.a.r.ry.br.o.ok.s\nWatch\nPerks\nCashout\nSquad\nFeed\n2-Second Warmup\nClaim your ₱58 daily check-in bonus first\nClaim ₱58\nDaily Check-in\n0d\n\n+₱58\n\nCheck In\nD1\n+₱58\nD2\n+₱116\nD3\n+₱116\nD4\n+₱175\nD5\n+₱233\nD6\n+₱292\nD7\n+₱467\nRewards Account\nOpen offers\n0\nClaimed offers\n0\nCommunity offers\n\nNo open community offers right now.\n\nBONUS INCOME\nHIGH REWARD\nStory Income\nEarn up to / story\n₱5,840\n₱29.2 / view\n50+ views · from ₱1,460\n\nPost your dashboard on WhatsApp, Facebook, or Instagram Story and earn ₱29.2 per view (50+ views).\n\nWHATSAPP\nINSTAGRAM\nFACEBOOK\nEARN · ₱5,840\nReferral Plan\nUp to ₱58,400\nInvite friends, unlock ranks, and earn milestone rewards.\nMaligayang Pasko!",
-   "btns": [
-    "0:AurumReel\nShort videos. Real rewards. Si @flex items-center gap-2.5 min-w-0 text-s",
-    "1:₱876 @inline-flex items-center gap-1.5 rounded",
-    "2:h.a.r.ry.br.o.ok.s[h.a.r.ry.br.o.ok.s] @hidden sm:inline-flex items-center gap-1",
-    "3:Watch @inline-flex items-center gap-1.5 px-3.5 ",
-    "4:Perks @inline-flex items-center gap-1.5 px-3.5 ",
-    "5:Cashout @inline-flex items-center gap-1.5 px-3.5 ",
-    "6:Squad @inline-flex items-center gap-1.5 px-3.5 ",
-    "7:Feed @inline-flex items-center gap-1.5 px-3.5 ",
-    "8:Claim ₱58 @GuidanceMotion_ctaShimmer__DphJo  shrink",
-    "9:[Minimize] @p-1.5 rounded-lg text-[var(--site-muted)",
-    "10:Check In @rounded-full px-4 py-2 text-xs font-extr",
-    "11:BONUS INCOME\nHIGH REWARD\nStory Income\nEa @StoryIncomeEntry_entry__ITUHV card-clean",
-    "12:Referral Plan\nUp to ₱58,400\nInvite frien @ReferralPlan_entry__m_85m",
-    "13:Watch @flex flex-col items-center justify-cente",
-    "14:Perks @flex flex-col items-center justify-cente",
-    "15:Cashout @min-w-[54px] px-2 py-1.5 rounded-full bg",
-    "16:Squad @flex flex-col items-center justify-cente",
-    "17:Feed @flex flex-col items-center justify-cente",
-    "18:Maligayang Pasko! @HolidayAtmosphereOverlay_pendantTrigger_",
-    "19:[Play festive music] @HolidayAtmosphereOverlay_iconBtn__nneoV ",
-    "20:[Close festive atmosphere] @HolidayAtmosphereOverlay_iconBtn__nneoV"
-   ]
-  }
+  "url": "https://aureoview.top/",
+  "title": "AurumReel: Start with $15.00 & watch short videos",
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "scroll": {
+   "w": 1349,
+   "h": 1254,
+   "iw": 1366,
+   "ih": 768,
+   "sy": 0
+  },
+  "cookies": [
+   "_ui_a",
+   "ft_lp_vid",
+   "_ft_u",
+   "_sr_pin"
+  ]
  },
  "error": null,
- "at": "2026-12-22 10:57:52"
+ "at": "2026-12-22 10:58:09"
 }
