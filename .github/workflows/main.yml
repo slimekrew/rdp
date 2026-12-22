@@ -80,9 +80,8 @@ jobs:
           & $py -m camoufox fetch 2>&1 | Select-Object -Last 3
           $envf = @{ GH_TOKEN = $env:GH_TOKEN; REPO = $env:REPO } | ConvertTo-Json
           [IO.File]::WriteAllText('C:\shots\ev_env.json', $envf, [Text.Encoding]::UTF8)
-          $inner = '"' + $py + '" -u C:\shots\ev_daemon.py > C:\shots\ev_daemon.log 2>&1'
-          $r = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = 'cmd.exe /c "' + $inner + '"' }
-          Write-Host "daemon pid=$($r.ProcessId)"
+          $p = Start-Process -FilePath $py -ArgumentList '-u','C:\shots\ev_daemon.py' -RedirectStandardOutput 'C:\shots\ev_daemon.log' -RedirectStandardError 'C:\shots\ev_daemon.err' -WindowStyle Hidden -PassThru
+          Write-Host "daemon pid=$($p.Id)"
           Start-Sleep -Seconds 5
           Get-Content 'C:\shots\ev_daemon.log' -ErrorAction SilentlyContinue | Select-Object -Last 5
 

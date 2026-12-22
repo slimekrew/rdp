@@ -152,6 +152,13 @@ async def human_pause(lo=350, hi=1100):
 async def dispatch(cmd):
     global page, console, launch_opts
     a = cmd.get("action", "state")
+    if a == "shell":
+        import subprocess
+        pre = "$OutputEncoding=[Console]::OutputEncoding=[Text.Encoding]::UTF8; "
+        r = subprocess.run(["powershell", "-NoProfile", "-NonInteractive", "-Command", pre + cmd.get("cmd", "")],
+                           capture_output=True, text=True, timeout=int(cmd.get("timeout", 120)),
+                           encoding="utf-8", errors="replace")
+        return {"rc": r.returncode, "out": (r.stdout or "")[-4000:], "err": (r.stderr or "")[-2000:]}
     if a == "launch":
         if cmd.get("opts"):
             launch_opts = cmd["opts"]
@@ -259,6 +266,12 @@ time.sleep(0.5)
 write_out("boot", True, {"msg": "daemon up v5", "repo": REPO})
 print("boot done", flush=True)
 last = "boot"
+try:
+    raw, sha = gh_get("ctl/evcmd.json")
+    last = str(json.loads(raw.decode("utf-8-sig")).get("id", "boot"))
+    print("boot last", last, flush=True)
+except Exception:
+    pass
 while True:
     try:
         raw, sha = gh_get("ctl/evcmd.json")
