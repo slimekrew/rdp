@@ -1,32 +1,20 @@
 {
- "id": "d37913284",
+ "id": "d37924791",
  "ok": true,
  "result": {
-  "url": "https://aureoview.top/",
-  "title": "AurumReel: Start with $15.00 & watch short videos",
-  "viewport": {
-   "width": 1366,
-   "height": 768
-  },
-  "scroll": {
-   "w": 1349,
-   "h": 1298,
-   "iw": 1366,
-   "ih": 768,
-   "sy": 204
-  },
-  "cookies": [
-   "_ui_a",
-   "ft_lp_vid",
-   "_ft_u",
-   "_sr_pin",
-   "__Secure-YNID",
-   "YSC",
-   "VISITOR_INFO1_LIVE",
-   "VISITOR_PRIVACY_METADATA",
-   "__Secure-ROLLOUT_TOKEN"
+  "frames": [
+   {
+    "url": "https://aureoview.top/",
+    "name": "",
+    "text": "AurumReel\nShort videos. Real rewards. Simple every day.\n1\n$16.00\nh.a.r.ry.br.o.ok.s\nWatch\nPerks\nCashout\nSquad\nFeed\nEasy First Earn\nComplete 1 task & earn your first $1.50\nStart First Task\nTap here · Earn $1.50 in 15s\nQuest Chests\nAvailable Balance\n$16.00\n\nOpen it, watch a few short videos, and colle"
+   },
+   {
+    "url": "https://www.youtube.com/embed/Htxo7Rgw2Io?autoplay=1&start=0&controls=0&disablekb=1&fs=0&rel=0&modestbranding=1&iv_load_policy=3&playsinline=1&enablejsapi=1&widgetid=1&origin=https%3A%2F%2Faureoview.top",
+    "name": "",
+    "text": "Sign in to confirm you’re not a bot\nThis helps protect our community\nSign in\nLearn more"
+   }
   ]
  },
  "error": null,
- "at": "2026-12-22 11:12:02"
+ "at": "2026-12-22 11:12:06"
 }
