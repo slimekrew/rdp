@@ -1,32 +1,15 @@
 {
- "id": "a_play2",
+ "id": "a_mod3",
  "ok": true,
  "result": {
-  "url": "https://aureoview.top/",
-  "title": "AurumReel: Start with $15.00 & watch short videos",
-  "viewport": {
-   "width": 1366,
-   "height": 768
-  },
-  "scroll": {
-   "w": 1349,
-   "h": 1298,
-   "iw": 1366,
-   "ih": 768,
-   "sy": 408
-  },
-  "cookies": [
-   "_ui_a",
-   "ft_lp_vid",
-   "_ft_u",
-   "_sr_pin",
-   "__Secure-YNID",
-   "YSC",
-   "__Secure-ROLLOUT_TOKEN",
-   "VISITOR_INFO1_LIVE",
-   "VISITOR_PRIVACY_METADATA"
-  ]
+  "eval": {
+   "tail": "ial Ad\n\n+₱58\nWatch & Earn\nSHORT VIDEO\nApple Holiday Film — Sponsored Ad\n\n3:56 · Apple · Official Ad\n\n+₱58\nWatch & Earn\nMaligayang Pasko!\nTasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\n6%\nWatch Retention: 5s / 90s\n3s Heartbeats Verified: 1 • Keep tab focused\nPause\n\nYouTube requires playback confirmation. Tap inside the video to play/sign in, or retry below.\n\nRetry Player\nOpen on YouTube\nAuto-claiming in 76s...",
+   "ifr": [
+    "https://www.youtube.com/embed/Htxo7Rgw2Io?autoplay=1&start=0&controls=0&disablekb=1&fs=0&rel=0&modestbranding=1&iv_load_policy=3&playsinline=1&enablejsapi=1&widgetid=1&origin=https%3A%2F%2Faureoview.top"
+   ],
+   "vid": []
+  }
  },
  "error": null,
- "at": "2026-12-22 11:01:04"
+ "at": "2026-12-22 11:01:08"
 }
