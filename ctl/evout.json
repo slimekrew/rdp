@@ -1,13 +1,54 @@
 {
- "id": "a_dump5",
+ "id": "a_mod1",
  "ok": true,
  "result": {
   "eval": {
-   "text": "AurumReel\nShort videos. Real rewards. Simple every day.\n1\n₱934\nh.a.r.ry.br.o.ok.s\nWatch\nPerks\nCashout\nSquad\nFeed\nEasy First Earn\nComplete 1 task & earn your first ₱87\nStart First Task\nQuest Chests\nAvailable Balance\n₱934\n\nOpen it, watch a few short videos, and collect small rewards. Your ₱876 welcome bonus is already in the app.\n\nStart & Earn\nWithdraw\nAvailable\n8\nCompleted\n0\nStreak\n1d\nDaily Watch Streak\n0 / 5 (0%)\nAll\nFast (≤60s)\nTop Paying\nStandard Tasks (8)\nHigh-Reward Tasks (6)\nSHORT VIDEO\nSamsung Galaxy A — Sponsored Ad\n\n3:19 · Samsung · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nNike Running — Sponsored Ad\n\n2:15 · Nike · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nApple MacBook — Sponsore",
-   "tail": "ltra — Sponsored Ad\n\n3:32 · Samsung · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nNike Kaepernick — Sponsored Ad\n\n2:06 · Nike · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nToyota Mobility Concept — Sponsored Ad\n\n2:10 · Toyota · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nCoca-Cola America250 Anthem — Sponsored Ad\n\n3:06 · Coca-Cola · Official Ad\n\n+₱58\nWatch & Earn\nSHORT VIDEO\nApple Holiday Film — Sponsored Ad\n\n3:56 · Apple · Official Ad\n\n+₱58\nWatch & Earn\nMaligayang Pasko!\nTasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\nStart Verified Watch Session\n0%\nWatch Retention: 0s / 90s\n3s Heartbeats Verified: 0 • Keep tab focused\nPress Play to Start Verification Timer",
-   "html": []
+   "btns": [
+    "11:Withdraw",
+    "12:All",
+    "13:Fast (≤60s)",
+    "14:Top Paying",
+    "15:Standard Tasks (8)",
+    "16:High-Reward Tasks (6)",
+    "17:Watch & Earn",
+    "18:Watch & Earn",
+    "19:Watch & Earn",
+    "20:Watch & Earn",
+    "21:Watch & Earn",
+    "22:Watch & Earn",
+    "23:Watch & Earn",
+    "24:Watch & Earn",
+    "25:Watch",
+    "26:Perks",
+    "27:Cashout",
+    "28:Squad",
+    "29:Feed",
+    "30:Maligayang Pasko!",
+    "31:",
+    "32:",
+    "33:",
+    "34:",
+    "35:Press Play to Start Verification Timer"
+   ],
+   "dialogs": [
+    {
+     "tag": "DIV",
+     "cls": "lg:hidden fixed inset-x-0 bottom-0 z-40 max-w-full overflow-x-clip pointer-event",
+     "txt": "WatchPerksCashoutSquadFeed"
+    },
+    {
+     "tag": "DIV",
+     "cls": "Dialog_backdrop__zJaD2",
+     "txt": "Tasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\nStart Verified Watch Session\n0%\nWatch Retention: 0s / 90s\n3s Heartbeats Verified: 0 • Keep tab focused\nPress Play to Start Verification Timer"
+    },
+    {
+     "tag": "DIV",
+     "cls": "card-clean-fintech site-modal-card Dialog_sheet__SnlAz Dialog_scroll__Ov4i_ max-",
+     "txt": "Tasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\nStart Verified Watch Session\n0%\nWatch Retention: 0s / 90s\n3s Heartbeats Verified: 0 • Keep tab focused\nPress Play to Start Verification Timer"
+    }
+   ]
   }
  },
  "error": null,
- "at": "2026-12-22 10:59:29"
+ "at": "2026-12-22 10:59:46"
 }
