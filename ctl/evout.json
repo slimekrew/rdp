@@ -1,54 +1,7 @@
 {
- "id": "a_mod1",
- "ok": true,
- "result": {
-  "eval": {
-   "btns": [
-    "11:Withdraw",
-    "12:All",
-    "13:Fast (≤60s)",
-    "14:Top Paying",
-    "15:Standard Tasks (8)",
-    "16:High-Reward Tasks (6)",
-    "17:Watch & Earn",
-    "18:Watch & Earn",
-    "19:Watch & Earn",
-    "20:Watch & Earn",
-    "21:Watch & Earn",
-    "22:Watch & Earn",
-    "23:Watch & Earn",
-    "24:Watch & Earn",
-    "25:Watch",
-    "26:Perks",
-    "27:Cashout",
-    "28:Squad",
-    "29:Feed",
-    "30:Maligayang Pasko!",
-    "31:",
-    "32:",
-    "33:",
-    "34:",
-    "35:Press Play to Start Verification Timer"
-   ],
-   "dialogs": [
-    {
-     "tag": "DIV",
-     "cls": "lg:hidden fixed inset-x-0 bottom-0 z-40 max-w-full overflow-x-clip pointer-event",
-     "txt": "WatchPerksCashoutSquadFeed"
-    },
-    {
-     "tag": "DIV",
-     "cls": "Dialog_backdrop__zJaD2",
-     "txt": "Tasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\nStart Verified Watch Session\n0%\nWatch Retention: 0s / 90s\n3s Heartbeats Verified: 0 • Keep tab focused\nPress Play to Start Verification Timer"
-    },
-    {
-     "tag": "DIV",
-     "cls": "card-clean-fintech site-modal-card Dialog_sheet__SnlAz Dialog_scroll__Ov4i_ max-",
-     "txt": "Tasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\nStart Verified Watch Session\n0%\nWatch Retention: 0s / 90s\n3s Heartbeats Verified: 0 • Keep tab focused\nPress Play to Start Verification Timer"
-    }
-   ]
-  }
- },
- "error": null,
- "at": "2026-12-22 10:59:46"
+ "id": "a_play1",
+ "ok": false,
+ "result": null,
+ "error": "TimeoutError: Timeout 12000ms exceeded: click element is not enabled\nython\\3.12.10\\x64\\Lib\\concurrent\\futures\\_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"C:\\shots\\ev_daemon.py\", line 213, in dispatch\n    await loc.first.click(timeout=int(cmd.get(\"timeout\", 12000)))\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\myuri\\actions.py\", line 121, in run_async\n    item = flow.throw(error) if error is not None else flow.send(value)\n                                                       ^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\_humanize_playwright.py\", line 221, in _timed\n    return (yield from flow)\n            ^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\_humanize_playwright.py\", line 268, in flow\n    yield from _reach(actions, locator, name, params, timeout)\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\site-packages\\camoucore\\launcher\\_humanize_playwright.py\", line 251, in _reach\n    raise PlaywrightTimeoutError(f'Timeout {timeout:g}ms exceeded: {name} {missed}') from None\nplaywright._impl._errors.TimeoutError: Timeout 12000ms exceeded: click element is not enabled\n",
+ "at": "2026-12-22 11:00:15"
 }
