@@ -1,6 +1,5 @@
 {
- "action": "shell",
- "cmd": "Get-Date; Get-Process python,powershell,cmd -ErrorAction SilentlyContinue | Select-Object Id,ProcessName,StartTime | Format-Table -AutoSize",
- "timeout_s": 60,
- "id": "sh1"
+ "action": "frames",
+ "timeout_s": 30,
+ "id": "sh2"
 }
