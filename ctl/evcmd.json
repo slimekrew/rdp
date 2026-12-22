@@ -1,7 +1,6 @@
 {
- "action": "open",
- "url": "https://aureoview.top/",
- "wait": 7000,
+ "action": "shot",
+ "name": "auro_dash1.png",
  "timeout_s": 90,
- "id": "a_home"
+ "id": "a_shot1"
 }
