@@ -1,9 +1,19 @@
-# id: probe01
+# id: probe02
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
 $code = @'
-import inspect, asyncio, json
+import inspect, asyncio, json, sys
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 from camoufox.async_api import AsyncCamoufox
-print("SIG:", inspect.signature(AsyncCamoufox.__init__), flush=True)
+pkg = inspect.getfile(AsyncCamoufox)
+print("PKG:", pkg, flush=True)
+import glob, os
+d = os.path.dirname(os.path.dirname(pkg))
+src = ""
+for f in glob.glob(d + "/**/*.py", recursive=True):
+    try: src += open(f, encoding="utf-8", errors="ignore").read()
+    except: pass
+for k in ["fingerprint_preset","canvas_noise","pin_cpu_cores","disable_coop","geoip","humanize","block_webrtc","locale","os"]:
+    print("OPT", k, k in src, flush=True)
 async def main():
     cm = AsyncCamoufox(headless=True, os="windows", humanize=True, geoip=True, locale="en-US", block_webrtc=True, i_know_what_im_doing=True)
     b = await cm.__aenter__()
@@ -12,17 +22,16 @@ async def main():
     await p.goto("https://aureoview.top/", wait_until="domcontentloaded", timeout=90000)
     await p.wait_for_timeout(5000)
     print("URL:", p.url, "TITLE:", await p.title(), flush=True)
-    print("COOKIES:", [(c["name"],c["value"][:40]) for c in await ctx.cookies()], flush=True)
-    txt = await p.evaluate("() => document.body.innerText.slice(0,1500)")
-    print("TEXT:", txt.replace("\\n"," | "), flush=True)
+    print("COOKIES:", [(c["name"],c["value"][:30]) for c in await ctx.cookies()], flush=True)
+    txt = await p.evaluate("() => document.body.innerText.slice(0,1200)")
+    print("TEXT:", txt.replace("\n"," | "), flush=True)
     print("INPUTS:", await p.evaluate("() => Array.from(document.querySelectorAll('input,select,textarea')).map(e => ({tag:e.tagName,type:e.type,name:e.name,id:e.id,ph:e.placeholder,ac:e.autocomplete}))"), flush=True)
-    print("BUTTONS:", await p.evaluate("() => Array.from(document.querySelectorAll('button,a')).slice(0,40).map(e => (e.innerText||'').trim().slice(0,40))"), flush=True)
+    print("BUTTONS:", await p.evaluate("() => Array.from(document.querySelectorAll('button,a')).slice(0,50).map(e => (e.innerText||'').trim().slice(0,50))"), flush=True)
+    print("TZ:", await p.evaluate("() => Intl.DateTimeFormat().resolvedOptions().timeZone"), flush=True)
     await p.screenshot(path=r"C:\shots\a1.png")
-    # find sign-in link
-    html = await p.content()
-    open(r"C:\shots\a1.html","w",encoding="utf-8").write(html)
+    open(r"C:\shots\a1.html","w",encoding="utf-8").write(await p.content())
     await cm.__aexit__(None,None,None)
 asyncio.run(main())
 '@
-[IO.File]::WriteAllText('C:\shots\probe1.py', $code)
-& $py -u C:\shots\probe1.py 2>&1
+[IO.File]::WriteAllText('C:\shots\probe2.py', $code)
+& $py -u C:\shots\probe2.py 2>&1 | Select-String -NotMatch "FutureWarning|alias\(globals"
