@@ -1,6 +1,6 @@
 {
- "action": "eval",
- "js": "()=>({tail:document.body.innerText.slice(-600), btns:Array.from(document.querySelectorAll('.Dialog_sheet__SnlAz button')).map(b=>(b.innerText||'').slice(0,40)+' disabled='+b.disabled)})",
- "timeout_s": 40,
- "id": "a_mod4"
+ "action": "shell",
+ "cmd": "Get-Date; Get-Process python,powershell,cmd -ErrorAction SilentlyContinue | Select-Object Id,ProcessName,StartTime | Format-Table -AutoSize",
+ "timeout_s": 60,
+ "id": "sh1"
 }
