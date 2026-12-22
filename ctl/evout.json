@@ -1,25 +1,12 @@
 {
- "id": "a_open",
+ "id": "a_tok",
  "ok": true,
  "result": {
-  "url": "https://aureoview.top/",
-  "title": "AurumReel: Start with $15.00 & watch short videos",
-  "viewport": {
-   "width": 1366,
-   "height": 768
-  },
-  "scroll": {
-   "w": 1349,
-   "h": 3017,
-   "iw": 1366,
-   "ih": 768,
-   "sy": 0
-  },
-  "cookies": [
-   "_ui_a",
-   "ft_lp_vid"
+  "eval": [
+   "ft_sr_cfg_v1:28a98990-fd2e-457a-9e73-a6666ba09fb5",
+   "ft_token_28a98990-fd2e-457a-9e73-a6666ba09fb5"
   ]
  },
  "error": null,
- "at": "2026-12-22 10:55:43"
+ "at": "2026-12-22 10:56:00"
 }
