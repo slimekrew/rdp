@@ -1,62 +1,27 @@
 {
- "id": "a_dump4",
+ "id": "a_task1b",
  "ok": true,
  "result": {
-  "eval": {
-   "btns": [
-    "3:Watch",
-    "4:Perks",
-    "5:Cashout",
-    "6:Squad",
-    "7:Feed",
-    "8:Start First Task",
-    "9:",
-    "10:Start & Earn",
-    "11:Withdraw",
-    "12:All",
-    "13:Fast (≤60s)",
-    "14:Top Paying",
-    "15:Standard Tasks (8)",
-    "16:High-Reward Tasks (6)",
-    "17:Watch & Earn",
-    "18:Watch & Earn",
-    "19:Watch & Earn",
-    "20:Watch & Earn",
-    "21:Watch & Earn",
-    "22:Watch & Earn",
-    "23:Watch & Earn",
-    "24:Watch & Earn",
-    "25:Watch",
-    "26:Perks",
-    "27:Cashout",
-    "28:Squad",
-    "29:Feed",
-    "30:EN",
-    "31:",
-    "32:EN English",
-    "33:ZH 中文",
-    "34:ES Español",
-    "35:PT Português",
-    "36:FR Français",
-    "37:DE Deutsch",
-    "38:JA 日本語",
-    "39:KO 한국어",
-    "40:ID Indonesia",
-    "41:VI Tiếng Việt",
-    "42:TH ไทย",
-    "43:HI हिन्दी",
-    "44:AR العربية",
-    "45:RU Русский",
-    "46:TR Türkçe",
-    "47:IT Italiano",
-    "48:NL Nederlands",
-    "49:PL Polski",
-    "50:UK Українська",
-    "51:RO Română",
-    "52:CS Čeština"
-   ]
-  }
+  "url": "https://aureoview.top/",
+  "title": "AurumReel: Start with $15.00 & watch short videos",
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "scroll": {
+   "w": 1349,
+   "h": 1298,
+   "iw": 1366,
+   "ih": 768,
+   "sy": 408
+  },
+  "cookies": [
+   "_ui_a",
+   "ft_lp_vid",
+   "_ft_u",
+   "_sr_pin"
+  ]
  },
  "error": null,
- "at": "2026-12-22 10:59:04"
+ "at": "2026-12-22 10:59:23"
 }
