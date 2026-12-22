@@ -1,8 +1,6 @@
 {
- "action": "clicktext",
- "text": "Claim ₱58",
- "exact": false,
- "wait": 1500,
+ "action": "eval",
+ "js": "()=>{\n const t=document.body.innerText;\n const btns=Array.from(document.querySelectorAll('button')).map((b,i)=>i+':'+((b.innerText||'').trim().slice(0,40))+(b.getAttribute('aria-label')?('['+b.getAttribute('aria-label')+']'):'')+(' @'+(b.className||'').toString().slice(0,40)));\n return {text:t.slice(-1500), btns:btns.slice(0,60)};\n}",
  "timeout_s": 40,
- "id": "a_chk"
+ "id": "a_dump2"
 }
