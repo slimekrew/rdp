@@ -1,5 +1,6 @@
 {
- "action": "frames",
- "timeout_s": 30,
- "id": "sh2"
+ "action": "shell",
+ "cmd": "$py='C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe'\nInvoke-WebRequest -Uri \"https://raw.githubusercontent.com/slimekrew/rdp/main/scripts/ev_daemon.py?t=$([DateTime]::UtcNow.Ticks)\" -OutFile 'C:\\shots\\ev_daemon.py' -UseBasicParsing\n& $py -c \"import subprocess,os; f=open(r'C:\\shots\\ev_daemon.log','a'); subprocess.Popen([r'C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe','-u',r'C:\\shots\\ev_daemon.py'], creationflags=0x00000008|0x00000200, close_fds=True, stdout=f, stderr=subprocess.STDOUT); print('spawned')\"\nStart-Sleep -Seconds 2\n$me = (Get-CimInstance Win32_Process -Filter \"ProcessId=$PID\").ParentProcessId\nStop-Process -Id $me -Force -ErrorAction SilentlyContinue\n\"bye\"",
+ "timeout": 25,
+ "id": "sh3"
 }
