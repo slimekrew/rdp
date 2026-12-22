@@ -1,1 +1,1 @@
-{"action": "click", "selector": "button[aria-label=\"Close\"]", "wait": 600, "id": "d37898556", "timeout_s": 90}
+{"action": "clicktext", "text": "Watch & Earn", "exact": true, "nth": 0, "wait": 2000, "id": "d37904968", "timeout_s": 90}
