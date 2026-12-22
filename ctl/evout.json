@@ -1,15 +1,25 @@
 {
- "id": "sh4",
+ "id": "d37853848",
  "ok": true,
  "result": {
-  "frames": [
-   {
-    "url": "about:blank",
-    "name": "",
-    "text": ""
-   }
+  "url": "https://aureoview.top/",
+  "title": "AurumReel: Start with $15.00 & watch short videos",
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "scroll": {
+   "w": 1349,
+   "h": 3017,
+   "iw": 1366,
+   "ih": 768,
+   "sy": 0
+  },
+  "cookies": [
+   "_ui_a",
+   "ft_lp_vid"
   ]
  },
  "error": null,
- "at": "2026-12-22 11:10:31"
+ "at": "2026-12-22 11:10:59"
 }
