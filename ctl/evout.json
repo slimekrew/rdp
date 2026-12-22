@@ -1,23 +1,10 @@
 {
- "id": "p9f1b05",
+ "id": "boot",
  "ok": true,
  "result": {
-  "shot": "padala-admin-768.png",
-  "url": "about:blank",
-  "title": "",
-  "viewport": {
-   "width": 1366,
-   "height": 768
-  },
-  "scroll": {
-   "w": 1366,
-   "h": 8,
-   "iw": 1366,
-   "ih": 768,
-   "sy": 0
-  },
-  "cookies": []
+  "msg": "daemon up v5",
+  "repo": "slimekrew/rdp"
  },
  "error": null,
- "at": "2026-12-22 10:26:26"
+ "at": "2026-12-22 10:35:11"
 }
