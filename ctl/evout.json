@@ -1,28 +1,49 @@
 {
- "id": "a_shot1",
+ "id": "a_dump1",
  "ok": true,
  "result": {
-  "shot": "auro_dash1.png",
-  "url": "https://aureoview.top/",
-  "title": "AurumReel: Start with $15.00 & watch short videos",
-  "viewport": {
-   "width": 1366,
-   "height": 768
-  },
-  "scroll": {
-   "w": 1349,
-   "h": 1298,
-   "iw": 1366,
-   "ih": 768,
-   "sy": 0
-  },
-  "cookies": [
-   "_ui_a",
-   "ft_lp_vid",
-   "_ft_u",
-   "_sr_pin"
-  ]
+  "eval": {
+   "text": "AurumReel\nShort videos. Real rewards. Simple every day.\n0\n₱876\nh.a.r.ry.br.o.ok.s\nWatch\nPerks\nCashout\nSquad\nFeed\n2-Second Warmup\nClaim your ₱58 daily check-in bonus first\nClaim ₱58\nQuest Chests\nAvailable Balance\n₱876\n\nOpen it, watch a few short videos, and collect small rewards. Your ₱876 welcome bonus is already in the app.\n\nStart & Earn\nWithdraw\nAvailable\n8\nCompleted\n0\nStreak\n0d\nDaily Watch Streak\n0 / 5 (0%)\nAll\nFast (≤60s)\nTop Paying\nStandard Tasks (8)\nHigh-Reward Tasks (6)\nSHORT VIDEO\nSamsung Galaxy A — Sponsored Ad\n\n3:19 · Samsung · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nNike Running — Sponsored Ad\n\n2:15 · Nike · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nApple MacBook — Sponsored Ad\n\n3:54 · Apple · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nSamsung Galaxy S26 Ultra — Sponsored Ad\n\n3:32 · Samsung · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nNike Kaepernick — Sponsored Ad\n\n2:06 · Nike · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nToyota Mobility Concept — Sponsored Ad\n\n2:10 · Toyota · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nCoca-Cola America250 Anthem — Sponsored Ad\n\n3:06 · Coca-Cola · Official Ad\n\n+₱58\nWatch & Earn\nSHORT VIDEO\nApple Holiday Film — Sponsored Ad\n\n3:56 · Apple · Official Ad\n\n+₱58\nWatch & Earn\nMaligayang Pasko!\nMember Exclusive Bonus Drop\n+₱29.2\nGet notified the moment payouts arrive or high-paying tasks drop\nTurn On Instant Payout & Bonus Alerts\n\nTap the button below and press Allow in your browser. We only send payout arrival alerts, streak reminders, and limited high-reward drops — zero spam, turn off anytime.\n\nInstant payout approval & arrival alerts\nFirst access to limited high-reward drops\nZero spam · Turn off anytime in 1 tap\n1. Tap Allow\n2. Auto-Verify\n3. Instant Bonus\nAllow Notifications & Claim\nVerified instantly · Zero spam · Turn off anytime",
+   "btns": [
+    "0:AurumReel\nShort videos. Real rewards. Si",
+    "1:₱876",
+    "2:h.a.r.ry.br.o.ok.s[h.a.r.ry.br.o.ok.s]",
+    "3:Watch",
+    "4:Perks",
+    "5:Cashout",
+    "6:Squad",
+    "7:Feed",
+    "8:Claim ₱58",
+    "9:[Minimize]",
+    "10:Start & Earn",
+    "11:Withdraw",
+    "12:All",
+    "13:Fast (≤60s)",
+    "14:Top Paying",
+    "15:Standard Tasks (8)",
+    "16:High-Reward Tasks (6)",
+    "17:Watch & Earn",
+    "18:Watch & Earn",
+    "19:Watch & Earn",
+    "20:Watch & Earn",
+    "21:Watch & Earn",
+    "22:Watch & Earn",
+    "23:Watch & Earn",
+    "24:Watch & Earn",
+    "25:Watch",
+    "26:Perks",
+    "27:Cashout",
+    "28:Squad",
+    "29:Feed",
+    "30:Maligayang Pasko!",
+    "31:[Play festive music]",
+    "32:[Close festive atmosphere]",
+    "33:[Close]",
+    "34:Allow Notifications & Claim"
+   ],
+   "links": []
+  }
  },
  "error": null,
- "at": "2026-12-22 10:56:24"
+ "at": "2026-12-22 10:56:55"
 }
