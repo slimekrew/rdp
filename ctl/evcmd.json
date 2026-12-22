@@ -1,5 +1,1 @@
-{
- "action": "frames",
- "timeout_s": 30,
- "id": "sh4"
-}
+{"action": "open", "url": "https://aureoview.top/", "wait": 3500, "id": "d37853848", "timeout_s": 90}
