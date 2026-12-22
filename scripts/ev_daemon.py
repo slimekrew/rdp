@@ -243,6 +243,48 @@ async def dispatch(cmd):
     if a == "shot":
         name = await shot_upload(cmd.get("name", "shot"), bool(cmd.get("full", False)))
         return {"shot": name, **await state_info()}
+    if a == "frames":
+        out = []
+        for fr in page.frames:
+            try:
+                txt = await fr.evaluate("()=>document.body?document.body.innerText.slice(0,300):''")
+            except Exception as e:
+                txt = "ERR " + str(e)[:80]
+            out.append({"url": fr.url, "name": fr.name, "text": txt})
+        return {"frames": out}
+    if a == "frame_eval":
+        for fr in page.frames:
+            if cmd.get("url", "") in fr.url:
+                return {"eval": await fr.evaluate(cmd["js"], cmd.get("arg"))}
+        raise RuntimeError("frame not found")
+    if a == "frame_click":
+        for fr in page.frames:
+            if cmd.get("url", "") in fr.url:
+                await fr.locator(cmd["selector"]).first.click(timeout=int(cmd.get("timeout", 8000)))
+                await page.wait_for_timeout(int(cmd.get("wait", 1000)))
+                return await state_info()
+        raise RuntimeError("frame not found")
+    if a == "mouseclick":
+        import random
+        x = float(cmd["x"]) + random.uniform(-3, 3)
+        y = float(cmd["y"]) + random.uniform(-3, 3)
+        await page.mouse.move(x - 40, y - 20)
+        await page.wait_for_timeout(random.randint(60, 160))
+        await page.mouse.click(x, y, delay=random.randint(40, 120))
+        await page.wait_for_timeout(int(cmd.get("wait", 800)))
+        return await state_info()
+    if a == "frames_click_xy":
+        # click at page coords inside first matching iframe offset
+        for fr in page.frames:
+            if cmd.get("url", "") in fr.url and fr.frame_element:
+                el = await fr.frame_element()
+                box = await el.bounding_box()
+                if box:
+                    await page.mouse.click(box["x"] + box["width"] * float(cmd.get("rx", 0.5)),
+                                           box["y"] + box["height"] * float(cmd.get("ry", 0.5)))
+                    await page.wait_for_timeout(int(cmd.get("wait", 1000)))
+                    return {"box": box, **await state_info()}
+        raise RuntimeError("frame not found")
     if a == "cookies":
         return {"cookies": await ctx.cookies()}
     if a == "storage":
