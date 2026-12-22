@@ -1,8 +1,6 @@
 {
- "action": "click",
- "selector": ".Dialog_sheet__SnlAz div.absolute button, button:has(svg.lucide-play)",
- "nth": 0,
- "wait": 7000,
+ "action": "eval",
+ "js": "()=>({tail:document.body.innerText.slice(-450), ifr:Array.from(document.querySelectorAll('iframe')).map(e=>e.src), vid:Array.from(document.querySelectorAll('video')).map(v=>({src:v.src,cur:v.currentTime,dur:v.duration,paused:v.paused}))})",
  "timeout_s": 40,
- "id": "a_play2"
+ "id": "a_mod3"
 }
