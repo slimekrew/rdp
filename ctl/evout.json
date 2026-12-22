@@ -1,17 +1,10 @@
 {
- "id": "a_mod4",
+ "id": "boot",
  "ok": true,
  "result": {
-  "eval": {
-   "tail": "oncept — Sponsored Ad\n\n2:10 · Toyota · Official Ad\n\n+₱87\nWatch & Earn\nSHORT VIDEO\nCoca-Cola America250 Anthem — Sponsored Ad\n\n3:06 · Coca-Cola · Official Ad\n\n+₱58\nWatch & Earn\nSHORT VIDEO\nApple Holiday Film — Sponsored Ad\n\n3:56 · Apple · Official Ad\n\n+₱58\nWatch & Earn\nMaligayang Pasko!\nTasks\n+₱87\nSamsung Galaxy A — Sponsored Ad\n\nSamsung Nigeria · Source · Public Video\n\n6%\nWatch Retention: 5s / 90s\n3s Heartbeats Verified: 1 • Keep tab focused\nPause\n\nYouTube requires playback confirmation. Tap inside the video to play/sign in, or retry below.\n\nRetry Player\nOpen on YouTube\nAuto-claiming in 76s...",
-   "btns": [
-    " disabled=false",
-    "Pause disabled=false",
-    "Retry Player disabled=false",
-    "Auto-claiming in 76s... disabled=true"
-   ]
-  }
+  "msg": "daemon up v5",
+  "repo": "slimekrew/rdp"
  },
  "error": null,
- "at": "2026-12-22 11:02:49"
+ "at": "2026-12-22 11:04:17"
 }
