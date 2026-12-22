@@ -1,1 +1,1 @@
-{"action": "eval", "js": "()=>Array.from(document.querySelectorAll('button[aria-label]')).map(b=>b.getAttribute('aria-label')).join('|')", "id": "d37875437", "timeout_s": 90}
+{"action": "click", "selector": "button[aria-label=\"Close\"]", "wait": 600, "id": "d37898556", "timeout_s": 90}
