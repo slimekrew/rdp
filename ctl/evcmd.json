@@ -1,7 +1,8 @@
 {
- "action": "click",
- "selector": "button[aria-label=\"Close\"]",
- "wait": 800,
+ "action": "clicktext",
+ "text": "Claim ₱58",
+ "exact": false,
+ "wait": 1500,
  "timeout_s": 40,
- "id": "a_cls"
+ "id": "a_chk"
 }
