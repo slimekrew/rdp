@@ -1,6 +1,8 @@
 {
- "action": "eval",
- "js": "()=>{\n const d=document.querySelector('.Dialog_sheet__SnlAz')||document.querySelector('[class*=Dialog_sheet]');\n if(!d) return {none:true};\n const clone=d.cloneNode(true);\n return {html: clone.outerHTML.slice(0,9000)};\n}",
+ "action": "click",
+ "selector": ".Dialog_sheet__SnlAz div.absolute button, button:has(svg.lucide-play)",
+ "nth": 0,
+ "wait": 7000,
  "timeout_s": 40,
- "id": "a_modhtml"
+ "id": "a_play2"
 }
