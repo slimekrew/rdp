@@ -1,6 +1,8 @@
 {
- "action": "eval",
- "js": "()=>{\n const all=Array.from(document.querySelectorAll('button')).map((b,i)=>i+':'+(b.innerText||'').trim().slice(0,60));\n // find the modal container: nearest fixed/absolute dialog\n const dialogs=Array.from(document.querySelectorAll('[role=dialog],[class*=fixed],[class*=modal]')).map(d=>({tag:d.tagName,cls:(d.className||'').toString().slice(0,80),txt:(d.innerText||'').slice(0,400)}));\n return {btns:all.slice(-25), dialogs:dialogs.slice(-6)};\n}",
- "timeout_s": 40,
- "id": "a_mod1"
+ "action": "clicktext",
+ "text": "Press Play to Start Verification Timer",
+ "exact": false,
+ "wait": 6000,
+ "timeout_s": 50,
+ "id": "a_play1"
 }
