@@ -1,6 +1,9 @@
 {
- "action": "eval",
- "js": "()=>{\n const t=document.body.innerText;\n const btns=Array.from(document.querySelectorAll('button,iframe,video')).map((b,i)=>i+':'+b.tagName+':'+((b.innerText||'').trim().slice(0,50))+(b.getAttribute('aria-label')?('['+b.getAttribute('aria-label')+']'):''));\n return {text:t.slice(0,600), tail:t.slice(-1200), els:btns.slice(-40)};\n}",
+ "action": "clicktext",
+ "text": "Watch",
+ "exact": true,
+ "nth": 0,
+ "wait": 1500,
  "timeout_s": 40,
- "id": "a_dump3"
+ "id": "a_watchtab"
 }
