@@ -1,7 +1,10 @@
 {
- "id": "sh2",
- "ok": false,
- "result": null,
- "error": "RuntimeError: unknown action frames\nTraceback (most recent call last):\n  File \"C:\\shots\\ev_daemon.py\", line 285, in <module>\n    res = fut.result(timeout=float(cmd.get(\"timeout_s\", 240)))\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\concurrent\\futures\\_base.py\", line 456, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\Lib\\concurrent\\futures\\_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"C:\\shots\\ev_daemon.py\", line 250, in dispatch\n    raise RuntimeError(\"unknown action \" + a)\nRuntimeError: unknown action frames\n",
- "at": "2026-12-22 11:08:58"
+ "id": "boot",
+ "ok": true,
+ "result": {
+  "msg": "daemon up v5",
+  "repo": "slimekrew/rdp"
+ },
+ "error": null,
+ "at": "2026-12-22 11:09:26"
 }
