@@ -1,1 +1,1 @@
-{"action": "open", "url": "https://aureoview.top/", "wait": 5000, "id": "d37867267", "timeout_s": 90}
+{"action": "eval", "js": "()=>Array.from(document.querySelectorAll('button[aria-label]')).map(b=>b.getAttribute('aria-label')).join('|')", "id": "d37875437", "timeout_s": 90}
