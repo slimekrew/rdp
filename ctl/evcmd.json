@@ -1,6 +1,9 @@
 {
- "action": "eval",
- "js": "()=>({btns:Array.from(document.querySelectorAll('button')).map((b,i)=>i+':'+(b.innerText||'').trim().slice(0,45)).filter(s=>!/AurumReel|₱\\d+$|^\\d+:h\\.a\\.r|Minimize|Maligayang|festive/.test(s)).slice(0,50)})",
- "timeout_s": 40,
- "id": "a_dump4"
+ "action": "clicktext",
+ "text": "Watch & Earn",
+ "exact": true,
+ "nth": 0,
+ "wait": 2500,
+ "timeout_s": 50,
+ "id": "a_task1b"
 }
