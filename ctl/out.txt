@@ -1,51 +1,39 @@
-# id: probe01
-# ran: 2026-12-22 10:21:32  elapsed: 14s  host: GitHub Actions 1000000157
+# id: probe02
+# ran: 2026-12-22 10:22:40  elapsed: 15s  host: GitHub Actions 1000000157
 
-SIG: (self, **launch_options: Any)
-powershell.exe : python.exe : 
-C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoufox\__init__.py:6: 
-At D:\a\_temp\c668eb9d-baf5-4e7c-9d43-d61962c3b5c0.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (python.exe : C:...__init__.py:6: :String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: 
-`import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for 
-now.
-At D:\a\_temp\order.ps1:27 char:1
-+ & $py -u C:\shots\probe1.py 2>&1
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (C:\hostedtoolca... works for now.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-  alias(globals(), "camoucore.camoucat")
+
+PKG: C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\async_api.py
+OPT fingerprint_preset True
+OPT canvas_noise True
+OPT pin_cpu_cores True
+OPT disable_coop True
+OPT geoip True
+OPT humanize True
+OPT block_webrtc True
+OPT locale True
+OPT os True
 URL: https://aureoview.top/ TITLE: AurumReel: Start with $15.00 & watch short videos
-COOKIES: [('_ui_a', '1'), ('ft_lp_vid', '004ebf6b00277b307a78')]
-Traceback (most recent call last):
-  File "C:\shots\probe1.py", line 22, in <module>
-    asyncio.run(main())
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\runners.py", line 195, in run
-    return runner.run(main)
-           ^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\runners.py", line 118, in run
-    return self._loop.run_until_complete(task)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\base_events.py", line 691, in run_until_complete
-    return future.result()
-           ^^^^^^^^^^^^^^^
-  File "C:\shots\probe1.py", line 14, in main
-    print("TEXT:", txt.replace("\\n"," | "), flush=True)
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\encodings\cp1252.py", line 19, in encode
-    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 520: character maps to <undefined>
-Exception ignored in: <function BaseSubprocessTransport.__del__ at 0x000001F3320DFC40>
-Traceback (most recent call last):
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\base_subprocess.py", line 126, in __del__
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\base_subprocess.py", line 104, in close
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\proactor_events.py", line 109, in close
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\base_events.py", line 799, in call_soon
-  File "C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\asyncio\base_events.py", line 545, in _check_closed
-RuntimeError: Event loop is closed
-TEXT: 
+COOKIES: [('_ui_a', '1'), ('ft_lp_vid', 'f0ef73b237efdd40b5be')]
+TEXT: AurumReel | Short videos. Real rewards. Simple every day. | Google 1-Tap | QUICK NOTE · $15.00 GIFT | Short 
+videos. Real rewards. Your $15.00 is ready. |  | Open it, watch a few short videos, and collect small rewards. Your 
+$15.00 welcome bonus is already in the app. |  | Watch short videos and earn small rewards | Your $15.00 welcome bonus 
+is ready | No card needed to start | No card, no spam — just short videos and small rewards. | 4.8/5 (10) | INSTANT 
+FREE ACCESS | +$15.00 | Continue with Google 1-Tap | Or continue with email | ✓ Welcome pass auto-applied · Invite 
+Code | Open my $15.00 | Verified Recent Payouts | Verified · US | 🇺🇸 | Valken*** | $123.00 | 🇺🇸 | Bar*** | $71.00 
+| 🇺🇸 | Bri*** | $124.50 | 🇺🇸 | Nat*** | $110.00 | 🇺🇸 | Sonja*** | $105.00 | 🇺🇸 | Agg*** | $77.00 | 🇺🇸 | 
+Coo*** | $141.50 | 🇺🇸 | Eric*** | $126.50 | 🇺🇸 | Jadey*** | $112.50 | 🇺🇸 | Laura*** | $114.00 |  | Watch short 
+videos and earn small rewards |  | Your $15.00 welcome bonus is ready |  | No card needed to start |  | Featured Tasks 
+|  | Preview real activities waiting inside your dashboard right after you join. |  | All Tasks | VIDEO | +$1.50 | 
+Samsung Galaxy A — Sponsored Ad |  | Samsung · Official Ad |  | Unlock & Earn | VIDEO | +$1.50 | Nike Running — 
+Sponsored Ad |  | Nike · Official Ad |  | Unlock & Earn | VIDEO | +$1.50 | Apple MacBook 
+INPUTS: [{'tag': 'INPUT', 'type': 'email', 'name': '', 'id': '', 'ph': 'Email Address', 'ac': ''}, {'tag': 'INPUT', 
+'type': 'password', 'name': '', 'id': '', 'ph': 'Password (Minimum 6 characters)', 'ac': ''}]
+BUTTONS: ['AurumReel\nShort videos. Real rewards. Simple every', 'Google 1-Tap', 'Continue with Google 1-Tap', '✓ 
+Welcome pass auto-applied · Invite Code', 'Open my $15.00', 'All Tasks', 'VIDEO\n+$1.50\nSamsung Galaxy A — Sponsored 
+Ad\n\nSams', 'VIDEO\n+$1.50\nNike Running — Sponsored Ad\n\nNike · O', 'VIDEO\n+$1.50\nApple MacBook — Sponsored 
+Ad\n\nApple ·', 'VIDEO\n+$1.50\nSamsung Galaxy S26 Ultra — Sponsored ', 'View All 10 Verified Reviews', 'How does this 
+actually work?', 'How fast can I start?', 'Do I need a card? Is it free?', 'How do I get my money out?', 'Do I need 
+friends to join too?', 'Open my $15.00', 'Continue with Google 1-Tap']
+TZ: America/New_York
+
+
