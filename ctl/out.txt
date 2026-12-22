@@ -1,39 +1,7 @@
-# id: probe02
-# ran: 2026-12-22 10:22:40  elapsed: 15s  host: GitHub Actions 1000000157
+# id: evdstart1
+# ran: 2026-12-22 10:35:31  elapsed: 8s  host: GitHub Actions 1000000158
 
-
-PKG: C:\hostedtoolcache\windows\Python\3.12.10\x64\Lib\site-packages\camoucore\camoucat\async_api.py
-OPT fingerprint_preset True
-OPT canvas_noise True
-OPT pin_cpu_cores True
-OPT disable_coop True
-OPT geoip True
-OPT humanize True
-OPT block_webrtc True
-OPT locale True
-OPT os True
-URL: https://aureoview.top/ TITLE: AurumReel: Start with $15.00 & watch short videos
-COOKIES: [('_ui_a', '1'), ('ft_lp_vid', 'f0ef73b237efdd40b5be')]
-TEXT: AurumReel | Short videos. Real rewards. Simple every day. | Google 1-Tap | QUICK NOTE · $15.00 GIFT | Short 
-videos. Real rewards. Your $15.00 is ready. |  | Open it, watch a few short videos, and collect small rewards. Your 
-$15.00 welcome bonus is already in the app. |  | Watch short videos and earn small rewards | Your $15.00 welcome bonus 
-is ready | No card needed to start | No card, no spam — just short videos and small rewards. | 4.8/5 (10) | INSTANT 
-FREE ACCESS | +$15.00 | Continue with Google 1-Tap | Or continue with email | ✓ Welcome pass auto-applied · Invite 
-Code | Open my $15.00 | Verified Recent Payouts | Verified · US | 🇺🇸 | Valken*** | $123.00 | 🇺🇸 | Bar*** | $71.00 
-| 🇺🇸 | Bri*** | $124.50 | 🇺🇸 | Nat*** | $110.00 | 🇺🇸 | Sonja*** | $105.00 | 🇺🇸 | Agg*** | $77.00 | 🇺🇸 | 
-Coo*** | $141.50 | 🇺🇸 | Eric*** | $126.50 | 🇺🇸 | Jadey*** | $112.50 | 🇺🇸 | Laura*** | $114.00 |  | Watch short 
-videos and earn small rewards |  | Your $15.00 welcome bonus is ready |  | No card needed to start |  | Featured Tasks 
-|  | Preview real activities waiting inside your dashboard right after you join. |  | All Tasks | VIDEO | +$1.50 | 
-Samsung Galaxy A — Sponsored Ad |  | Samsung · Official Ad |  | Unlock & Earn | VIDEO | +$1.50 | Nike Running — 
-Sponsored Ad |  | Nike · Official Ad |  | Unlock & Earn | VIDEO | +$1.50 | Apple MacBook 
-INPUTS: [{'tag': 'INPUT', 'type': 'email', 'name': '', 'id': '', 'ph': 'Email Address', 'ac': ''}, {'tag': 'INPUT', 
-'type': 'password', 'name': '', 'id': '', 'ph': 'Password (Minimum 6 characters)', 'ac': ''}]
-BUTTONS: ['AurumReel\nShort videos. Real rewards. Simple every', 'Google 1-Tap', 'Continue with Google 1-Tap', '✓ 
-Welcome pass auto-applied · Invite Code', 'Open my $15.00', 'All Tasks', 'VIDEO\n+$1.50\nSamsung Galaxy A — Sponsored 
-Ad\n\nSams', 'VIDEO\n+$1.50\nNike Running — Sponsored Ad\n\nNike · O', 'VIDEO\n+$1.50\nApple MacBook — Sponsored 
-Ad\n\nApple ·', 'VIDEO\n+$1.50\nSamsung Galaxy S26 Ultra — Sponsored ', 'View All 10 Verified Reviews', 'How does this 
-actually work?', 'How fast can I start?', 'Do I need a card? Is it free?', 'How do I get my money out?', 'Do I need 
-friends to join too?', 'Open my $15.00', 'Continue with Google 1-Tap']
-TZ: America/New_York
-
-
+PID=6984
+boot start v5
+boot done
+boot last p9f1b05
