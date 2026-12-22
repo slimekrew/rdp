@@ -1,8 +1,6 @@
 {
- "action": "clicktext",
- "text": "Press Play to Start Verification Timer",
- "exact": false,
- "wait": 6000,
- "timeout_s": 50,
- "id": "a_play1"
+ "action": "eval",
+ "js": "()=>({text:document.body.innerText.slice(-500), ifr:Array.from(document.querySelectorAll('iframe')).map(e=>e.src), vid:Array.from(document.querySelectorAll('video')).map(v=>({src:v.src,cur:v.currentTime,dur:v.duration,paused:v.paused}))})",
+ "timeout_s": 40,
+ "id": "a_mod2"
 }
