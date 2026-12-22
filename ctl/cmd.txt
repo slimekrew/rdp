@@ -1,24 +1,28 @@
-# id: boot0101
-$ErrorActionPreference = "Continue"
+# id: probe01
 $py = "C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe"
-if (-not (Test-Path $py)) { $py = (Get-Command python).Source }
-"PY: $py"
-New-Item -ItemType Directory -Force -Path C:\shots | Out-Null
-& $py -m pip install --upgrade --quiet "camoufox[geoip]" 2>&1 | Select-Object -Last 4
-& $py -m pip show camoufox 2>&1 | Select-Object -First 3
-"== fetch =="
-& $py -m camoufox fetch 2>&1 | Select-Object -Last 6
-"== smoke =="
 $code = @'
-from camoufox.sync_api import Camoufox
-import camoufox
-print("ver", getattr(camoufox, "__version__", "?"), flush=True)
-with Camoufox(headless=True, os="windows", humanize=True, geoip=False, i_know_what_im_doing=True) as b:
-    p = b.new_page()
-    print("UA:", p.evaluate("navigator.userAgent"), flush=True)
-    p.goto("https://aureoview.top/", wait_until="domcontentloaded", timeout=90000)
-    p.wait_for_timeout(6000)
-    print("URL:", p.url, "TITLE:", p.title(), "COOKIES:", [c["name"] for c in p.context.cookies()], flush=True)
+import inspect, asyncio, json
+from camoufox.async_api import AsyncCamoufox
+print("SIG:", inspect.signature(AsyncCamoufox.__init__), flush=True)
+async def main():
+    cm = AsyncCamoufox(headless=True, os="windows", humanize=True, geoip=True, locale="en-US", block_webrtc=True, i_know_what_im_doing=True)
+    b = await cm.__aenter__()
+    ctx = await b.new_context(viewport={"width":1366,"height":768}, reduced_motion="no-preference")
+    p = await ctx.new_page()
+    await p.goto("https://aureoview.top/", wait_until="domcontentloaded", timeout=90000)
+    await p.wait_for_timeout(5000)
+    print("URL:", p.url, "TITLE:", await p.title(), flush=True)
+    print("COOKIES:", [(c["name"],c["value"][:40]) for c in await ctx.cookies()], flush=True)
+    txt = await p.evaluate("() => document.body.innerText.slice(0,1500)")
+    print("TEXT:", txt.replace("\\n"," | "), flush=True)
+    print("INPUTS:", await p.evaluate("() => Array.from(document.querySelectorAll('input,select,textarea')).map(e => ({tag:e.tagName,type:e.type,name:e.name,id:e.id,ph:e.placeholder,ac:e.autocomplete}))"), flush=True)
+    print("BUTTONS:", await p.evaluate("() => Array.from(document.querySelectorAll('button,a')).slice(0,40).map(e => (e.innerText||'').trim().slice(0,40))"), flush=True)
+    await p.screenshot(path=r"C:\shots\a1.png")
+    # find sign-in link
+    html = await p.content()
+    open(r"C:\shots\a1.html","w",encoding="utf-8").write(html)
+    await cm.__aexit__(None,None,None)
+asyncio.run(main())
 '@
-[IO.File]::WriteAllText('C:\shots\camo_smoke.py', $code)
-& $py -u C:\shots\camo_smoke.py 2>&1
+[IO.File]::WriteAllText('C:\shots\probe1.py', $code)
+& $py -u C:\shots\probe1.py 2>&1
