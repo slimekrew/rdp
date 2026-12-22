@@ -1,9 +1,6 @@
 {
- "action": "clicktext",
- "text": "Watch & Earn",
- "exact": true,
- "nth": 0,
- "wait": 2500,
- "timeout_s": 50,
- "id": "a_task1b"
+ "action": "eval",
+ "js": "()=>({text:document.body.innerText.slice(0,700), tail:document.body.innerText.slice(-700), html:Array.from(document.querySelectorAll('iframe,video')).map(e=>e.tagName+' '+(e.src||e.getAttribute('src')||''))})",
+ "timeout_s": 40,
+ "id": "a_dump5"
 }
