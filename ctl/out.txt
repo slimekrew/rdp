@@ -1,7 +1,19 @@
-# id: evdrestart2
-# ran: 2026-12-22 11:09:28  elapsed: 313s  host: GitHub Actions 1000000158
+# id: bench-net1
+# ran: 2026-12-26 04:57:08  elapsed: 2s  host: GitHub Actions 1000000181
 
-PID=6184
-boot start v5
-boot done
-boot last a_mod4
+whoami=runnervm4wwbs\runneradmin
+host=GitHub Actions 1000000181
+2026-12-26T04:57:06.9189502+00:00
+
+  Id ProcessName StartTime            
+  -- ----------- ---------            
+ 728 RustDesk    12/26/2026 4:55:15 AM
+3972 RustDesk    12/26/2026 4:55:14 AM
+6260 RustDesk    12/26/2026 4:55:15 AM
+
+
+
+sortiqo_http=200
+{"code":0,"data":{"phoneAreaCode":63,"phoneDigit":10,"minWithdrawNum":10000,"maxWithdrawNum":1000000,"withdrawFeePercent":0.0,"payAddr":"TEN8wEkXBrTvVT5V2WXHjZ2kc8FyoGdJUX","promotionOrderProfitRate":"37,3,1,1","currencySymbol":"â±","officialUrl":"h
+ip={"ip":"128.24.125.192"}
+github_http=200
