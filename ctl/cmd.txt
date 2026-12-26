@@ -1,27 +1,17 @@
-# id: bench-proxy1
+# id: bench-proxy2
 $ErrorActionPreference='Continue'
 $py = 'C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe'
 if (-not (Test-Path $py)) { $py = (Get-Command python).Source }
-$key = 'bp-' + ([Guid]::NewGuid().ToString('N').Substring(0,16))
-New-Item -ItemType Directory -Force -Path C:\shots | Out-Null
-Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/slimekrew/rdp/main/scripts/bench_proxy.py?t=' + [DateTime]::UtcNow.Ticks -OutFile 'C:\shots\bench_proxy.py' -UseBasicParsing
-if (-not (Test-Path 'C:\shots\cloudflared.exe')) {
-  Invoke-WebRequest -Uri 'https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-windows-amd64.exe' -OutFile 'C:\shots\cloudflared.exe' -UseBasicParsing
-}
+$key = 'bp-139170bd4d764bad'
+$u = 'https://raw.githubusercontent.com/slimekrew/rdp/main/scripts/bench_proxy.py?t=' + [DateTime]::UtcNow.Ticks
+Invoke-WebRequest -Uri $u -OutFile 'C:\shots\bench_proxy.py' -UseBasicParsing
+Write-Output ('script_bytes=' + (Get-Item 'C:\shots\bench_proxy.py').Length)
+Get-CimInstance Win32_Process -Filter "Name='python.exe'" | Where-Object { $_.CommandLine -like '*bench_proxy*' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }
 Set-Content -Path 'C:\shots\proxy.bat' -Encoding ascii -Value "@echo off`r`n`"$py`" -u `"C:\shots\bench_proxy.py`" 8123 $key > C:\shots\bench_proxy.out 2>&1"
-Set-Content -Path 'C:\shots\cf.bat' -Encoding ascii -Value "@echo off`r`n`"C:\shots\cloudflared.exe`" tunnel --url http://127.0.0.1:8123 --no-autoupdate > C:\shots\cf.log 2>&1"
 $r1 = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = 'cmd.exe /c C:\shots\proxy.bat' }
-$r2 = Invoke-CimMethod -ClassName Win32_Process -MethodName Create -Arguments @{ CommandLine = 'cmd.exe /c C:\shots\cf.bat' }
-Start-Sleep -Seconds 18
-Write-Output ("proxy_pid=" + $r1.ProcessId + " cf_pid=" + $r2.ProcessId)
-Write-Output ("key=" + $key)
+Start-Sleep -Seconds 4
+Write-Output ("proxy_pid=" + $r1.ProcessId + " key=" + $key)
 try { $h = Invoke-WebRequest -Uri 'http://127.0.0.1:8123/health' -UseBasicParsing -TimeoutSec 10; Write-Output ("local_health=" + $h.Content) } catch { Write-Output ("local_health_err=" + $_.Exception.Message) }
-$url = $null
-if (Test-Path 'C:\shots\cf.log') {
-  $cf = Get-Content 'C:\shots\cf.log' -Raw -ErrorAction SilentlyContinue
-  $m = [regex]::Match($cf, 'https://[a-zA-Z0-9-]+\.trycloudflare\.com')
-  if ($m.Success) { $url = $m.Value }
-  Write-Output ('cf_tail=' + ($cf -split "`n" | Select-Object -Last 10 | Out-String))
-}
-Write-Output ("TUNNEL_URL=" + $url)
-if ($url) { try { $h2 = Invoke-WebRequest -Uri ($url + '/health') -UseBasicParsing -TimeoutSec 30; Write-Output ("tunnel_health=" + $h2.Content) } catch { Write-Output ("tunnel_health_err=" + $_.Exception.Message) } }
+$url = 'https://pairs-rain-coaching-accountability.trycloudflare.com'
+try { $h2 = Invoke-WebRequest -Uri ($url + '/health') -UseBasicParsing -TimeoutSec 30; Write-Output ("tunnel_health=" + $h2.Content) } catch { Write-Output ("tunnel_health_err=" + $_.Exception.Message) }
+if (Test-Path 'C:\shots\bench_proxy.out') { Write-Output ('proxy_out=' + (Get-Content 'C:\shots\bench_proxy.out' -Raw)) }
