@@ -1,32 +1,8 @@
-# id: bench-proxy1
-# ran: 2026-12-26 05:00:12  elapsed: 71s  host: GitHub Actions 1000000181
+# id: bench-proxy2
+# ran: 2026-12-26 05:00:50  elapsed: 5s  host: GitHub Actions 1000000181
 
-powershell.exe : Invoke-WebRequest : A positional parameter cannot be found that accepts argument '+'.
-At D:\a\_temp\f0d5db4a-a7af-4340-beb0-9931788e253c.ps1:61 char:17
-+ ...     $out = (& powershell -NoProfile -NonInteractive -ExecutionPolicy  ...
-+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Invoke-WebReque...s argument '+'.:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-At D:\a\_temp\order.ps1:6 char:1
-+ Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/slimekrew/r ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : InvalidArgument: (:) [Invoke-WebRequest], ParameterBindingException
-    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
- 
-proxy_pid=2196 cf_pid=7908
-key=bp-139170bd4d764bad
-local_health_err=Unable to connect to the remote server
-cf_tail=2026-12-26T04:59:55Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 status=pass target=region1.v2.argotunnel.com
-2026-12-26T04:59:55Z INF precheck component="DNS Resolution" details="DNS Resolved successfully" run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 status=pass target=region2.v2.argotunnel.com
-2026-12-26T04:59:55Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 status=pass target=region1.v2.argotunnel.com
-2026-12-26T04:59:55Z INF precheck component="UDP Connectivity" details="QUIC connection successful" run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 status=pass target=region2.v2.argotunnel.com
-2026-12-26T04:59:55Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 status=pass target=region1.v2.argotunnel.com
-2026-12-26T04:59:55Z INF precheck component="TCP Connectivity" details="HTTP/2 connection successful" run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 status=pass target=region2.v2.argotunnel.com
-2026-12-26T04:59:55Z INF precheck component="Cloudflare API" details="API is reachable" run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 status=pass target=api.cloudflare.com:443
-2026-12-26T04:59:55Z INF precheck complete hard_fail=false run_id=09d9e070-3e6b-43dc-828e-acca2e1190d7 suggested_protocol=quic
-2026-12-26T04:59:55Z INF Registered tunnel connection connIndex=0 connection=29e93c56-c58a-4785-b3fe-b087157f1504 event=0 ip=198.41.192.37 key_exchange=X25519MLKEM768 location=iad10 protocol=quic signature_algorithm=ECDSA
-
-
-TUNNEL_URL=https://pairs-rain-coaching-accountability.trycloudflare.com
-tunnel_health_err=The remote server returned an error: (502) Bad Gateway.
+script_bytes=3252
+proxy_pid=1488 key=bp-139170bd4d764bad
+local_health={"ok": true, "port": 8123}
+tunnel_health={"ok": true, "port": 8123}
+proxy_out=
