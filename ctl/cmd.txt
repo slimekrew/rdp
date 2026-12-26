@@ -1,22 +1,8 @@
-# id: bench-warp1
+# id: bench-info1
 $ErrorActionPreference='Continue'
-$msi='C:\shots\warp.msi'
-$found = Get-ChildItem 'C:\Program Files\Cloudflare' -Recurse -Filter 'warp-cli.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
-if (-not $found) {
-  Write-Output 'downloading warp msi'
-  Invoke-WebRequest -Uri 'https://downloads.cloudflareclient.com/v1/download/windows/ga' -OutFile $msi -UseBasicParsing -TimeoutSec 240
-  Write-Output ('warp_msi=' + (Get-Item $msi).Length)
-  $p = Start-Process msiexec.exe -ArgumentList '/i', $msi, '/qn', '/norestart' -Wait -PassThru
-  Write-Output ('msi_exit=' + $p.ExitCode)
-  Start-Sleep -Seconds 5
-}
-$cli = Get-ChildItem 'C:\Program Files\Cloudflare' -Recurse -Filter 'warp-cli.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
-if (-not $cli) { $cli = Get-ChildItem 'C:\Program Files' -Recurse -Filter 'warp-cli.exe' -ErrorAction SilentlyContinue | Select-Object -First 1 }
-if (-not $cli) { Write-Output 'warp-cli not found'; exit }
-Write-Output ('warp_cli=' + $cli.FullName)
-& $cli.FullName --accept-tos registration new 2>&1 | Out-String | Write-Output
-Start-Sleep -Seconds 2
-& $cli.FullName connect 2>&1 | Out-String | Write-Output
-Start-Sleep -Seconds 12
-& $cli.FullName status 2>&1 | Out-String | Write-Output
-try { Write-Output ('ip_after=' + (Invoke-WebRequest -Uri 'https://api.ipify.org?format=json' -UseBasicParsing -TimeoutSec 25).Content) } catch { Write-Output ('ip_err=' + $_.Exception.Message) }
+$rd='C:\Program Files\RustDesk\rustdesk.exe'
+if (Test-Path $rd) { Write-Output ('rustdesk_id=' + ((& $rd --get-id 2>$null | Select-Object -First 1) -join '').Trim()) }
+$wc='C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe'
+if (Test-Path $wc) { & $wc status 2>&1 | Out-String | Write-Output }
+try { Write-Output ('egress=' + (Invoke-WebRequest 'https://api.ipify.org?format=json' -UseBasicParsing -TimeoutSec 20).Content) } catch { Write-Output ('egress_err=' + $_.Exception.Message) }
+Write-Output ('utc=' + (Get-Date).ToUniversalTime().ToString('o'))
