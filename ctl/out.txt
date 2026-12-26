@@ -1,15 +1,9 @@
-# id: bench-warp1
-# ran: 2026-12-26 05:05:58  elapsed: 217s  host: GitHub Actions 1000000181
+# id: bench-info1
+# ran: 2026-12-26 05:49:58  elapsed: 0s  host: GitHub Actions 1000000181
 
-downloading warp msi
-warp_msi=68591616
-msi_exit=0
-warp_cli=C:\Program Files\Cloudflare\Cloudflare WARP\warp-cli.exe
-Success
-
-Success
-
+rustdesk_id=314852055
 Status update: Connected
 Network: healthy
 
-ip_after={"ip":"104.28.210.136"}
+egress={"ip":"104.28.210.136"}
+utc=2026-12-26T05:49:58.2558541Z
