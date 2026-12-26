@@ -1,3 +1,3 @@
-alive 2026-12-22T12:35:30.6287387+00:00
-lastAck evdrestart2
-seen evdrestart2
+alive 2026-12-26T05:00:14.0099850+00:00
+lastAck bench-proxy1
+seen bench-proxy1
