@@ -1,6 +1,6 @@
 # id: bench-info1
-# ran: 2026-12-28 06:38:10  elapsed: 0s  host: GitHub Actions 1000000193
+# ran: 2026-12-28 20:53:20  elapsed: 1s  host: GitHub Actions 1000000195
 
-rustdesk_id=502310950
-egress={"ip":"172.174.191.0"}
-utc=2026-12-28T06:38:10.0429108Z
+rustdesk_id=86321827
+egress={"ip":"128.203.190.122"}
+utc=2026-12-28T20:53:20.6634018Z
